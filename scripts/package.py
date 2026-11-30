@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib
 import json
+import unicodedata
 import zipfile
 
 root = Path(__file__).resolve().parents[1]
@@ -13,12 +14,13 @@ files = [file for file in root.rglob('*') if file.is_file()
 required = ['index.html', 'prototipo.html', 'notas.html', 'README.md',
             'Presentacion-Sodimac.pdf', '.github/workflows/pages.yml',
             'scripts/serve.py', 'Abrir presentación.command', '.nojekyll']
+normalized_files = {unicodedata.normalize('NFC', str(file.relative_to(root))) for file in files}
 for name in required:
-    if not (root / name).is_file():
+    if name not in normalized_files:
         raise SystemExit('Falta un archivo requerido: ' + name)
 with zipfile.ZipFile(target, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
     for file in sorted(files):
-        archive.write(file, Path(root.name) / file.relative_to(root))
+        archive.write(file, Path(root.name) / unicodedata.normalize('NFC', str(file.relative_to(root))))
 with zipfile.ZipFile(target) as archive:
     if archive.testzip() is not None:
         raise SystemExit('No se pudo verificar la integridad del ZIP')
