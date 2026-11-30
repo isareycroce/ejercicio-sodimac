@@ -21,7 +21,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Preparar ZIP de entrega
         run: |
-          chmod +x "Abrir presentación.command"
+          chmod +x *.command
           python3 scripts/package.py
           cp ../ejercicio-sodimac.zip ./ejercicio-sodimac.zip
       - uses: actions/upload-pages-artifact@v4
