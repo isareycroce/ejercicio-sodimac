@@ -1,0 +1,131 @@
+/* Ajustes de relato y composición solicitados por Isabel, 29/11/2026. */
+.cover-art{margin-right:0;min-height:440px;height:min(560px,65dvh);padding:0}
+.cover-art .screen-shot{width:47%;height:auto;aspect-ratio:402/874;left:13%;top:7%;transform:none}
+.cover-art .screen-shot.front{width:47%;height:auto;aspect-ratio:402/874;left:41%;top:15%;transform:none}
+.footer-spacer{min-width:100px}
+.methodology-detail{display:grid;grid-template-columns:.85fr 1.15fr;gap:8%;margin-top:56px;flex:1;align-content:center}
+.methodology-detail article{border-top:1px solid var(--line);padding-top:26px}
+.methodology-detail h2{font-size:30px;line-height:1.2;margin:0 0 22px}
+.methodology-detail p{font-size:24px;line-height:1.5;max-width:38ch;margin:0;color:#575761}
+.methodology .slide-sources{margin-top:44px}
+.priority-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;margin-top:30px}
+.priority-grid article{border-top:1px solid var(--line);padding-top:16px}
+.priority-grid h2{font-size:25px;line-height:1.2;margin:0 0 12px}
+.priority-grid p{font-size:18px;line-height:1.45;margin:10px 0 0;color:#575761}
+.priority-grid p.priority-criterion{color:var(--ink);font-size:20px}
+.priority-extra{display:inline-block;font-size:13px;margin-top:8px}
+.priority-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 18px}
+.priorities .slide-body{font-size:17px;line-height:1.45;margin-top:26px;max-width:95ch}
+.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;margin-top:32px}
+.scope-item{border-top:1px solid var(--line);padding-top:18px}
+.scope-item h2{font-size:25px;line-height:1.2;margin:0 0 12px}
+.scope-item p{font-size:20px;line-height:1.45;margin:0;color:#575761}
+.scope-0{grid-column:1;grid-row:1}.scope-1{grid-column:1;grid-row:2}
+.scope-2{grid-column:2;grid-row:1}.scope-3{grid-column:2;grid-row:2}
+.ai .item-row{grid-template-columns:minmax(180px,.36fr) 1fr;padding:17px 0}
+.ai .item-row p{font-size:19px}
+.homes-visual.scenarios{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:12px}
+.scenario-screen{position:relative;aspect-ratio:402/874;width:min(100%,180px);overflow:hidden;margin:0;border-radius:16px;box-shadow:0 7px 24px #1c1c2414;background:#f4f5f6;isolation:isolate}
+.scenario-screen img{position:absolute;top:0;left:0;width:100%;height:auto;display:block}
+.scenario-interest{z-index:2;animation:interest-to-home 10s cubic-bezier(.16,1,.3,1) infinite}
+.scenario-home{z-index:1;animation:home-from-interest 10s cubic-bezier(.16,1,.3,1) infinite}
+.scenarios figcaption{font-size:22px;line-height:1.2;margin-top:16px}
+.scenarios small{font-size:16px;line-height:1.4;margin-top:8px}
+.motion-suspended .scenarios img{animation-play-state:paused!important}
+@keyframes interest-to-home{0%,32%{opacity:1;transform:translateX(0)}38%,94%{opacity:0;transform:translateX(-12%)}100%{opacity:1;transform:translateX(0)}}
+@keyframes home-from-interest{0%,32%{transform:translateX(12%)}38%,94%{transform:translateX(0)}100%{transform:translateX(12%)}}
+.demo-slide .demo-full{margin-top:24px}
+@media(min-width:741px) and (max-height:850px){
+ .methodology-detail{margin-top:34px}.methodology-detail h2{font-size:25px}.methodology-detail p{font-size:20px}
+ .priority-grid{gap:20px 40px;margin-top:24px}.priority-grid h2{font-size:22px}.priority-grid p,.priority-grid p.priority-criterion{font-size:17px}.priorities .slide-body{font-size:15px;margin-top:20px}
+ .ai .item-row{padding:12px 0}.ai .item-row h2{font-size:21px}.ai .item-row p{font-size:17px}
+ .scope-grid{gap:22px 40px}.scope-item h2{font-size:23px}.scope-item p{font-size:18px}
+ .scenario-screen{width:155px}.scenarios figcaption{font-size:20px}.scenarios small{font-size:15px}
+}
+@media(max-width:740px){
+ .cover-art{margin:0;min-height:360px;height:360px}
+ .cover-art .screen-shot{width:45%;left:13%;top:5%}.cover-art .screen-shot.front{width:45%;left:42%;top:13%}
+ .footer-spacer{display:none}
+ .methodology-detail{grid-template-columns:1fr;gap:34px;margin-top:30px}
+ .methodology-detail h2{font-size:25px;margin-bottom:16px}.methodology-detail p{font-size:20px;max-width:none}
+ .priority-grid,.scope-grid{grid-template-columns:1fr;gap:28px;margin-top:26px}
+ .priority-grid h2,.scope-item h2{font-size:24px}.priority-grid p,.priority-grid p.priority-criterion,.scope-item p{font-size:18px}
+ .scope-item{grid-column:auto;grid-row:auto}.scope-1{order:3}.scope-2{order:2}.scope-3{order:4}
+ .ai .item-row{display:block}.ai .item-row p{font-size:18px}
+ .homes-visual.scenarios{display:grid;grid-template-columns:1fr 1fr;overflow:visible;margin-right:0;padding:0;gap:28px 20px}
+ .scenario-screen{width:100%;border-radius:12px}.scenarios figure{width:auto;min-width:0}.scenarios figcaption{font-size:20px}.scenarios small{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ .scenario-screen img{animation:none!important}.scenario-interest{display:none!important}
+}
+@media print{
+ .print-slides .cover-art{margin:0;height:470px}.print-slides .cover-art .screen-shot{top:6%;width:47%;left:13%}.print-slides .cover-art .screen-shot.front{top:15%;left:41%}
+ .print-slides .methodology-detail{margin-top:36px;gap:8%}.print-slides .methodology-detail h2{font-size:26px}.print-slides .methodology-detail p{font-size:20px}
+ .print-slides .priority-grid{gap:22px 40px;margin-top:24px}.print-slides .priority-grid h2{font-size:21px}.print-slides .priority-grid p,.print-slides .priority-grid p.priority-criterion{font-size:16px}.print-slides .priority-extra{font-size:11px}.print-slides .priorities .slide-body{font-size:14px;margin-top:20px}
+ .print-slides .scope-grid{margin-top:26px}.print-slides .scope-item h2{font-size:23px}.print-slides .scope-item p{font-size:17px}
+ .print-slides .ai .item-row{padding:12px 0}.print-slides .ai .item-row p{font-size:16px}
+ .print-slides .homes-visual.scenarios{gap:24px;margin-top:24px}
+ .print-slides .scenario-screen{width:145px}.print-slides .scenario-interest{display:none}.print-slides .scenario-home{animation:none;transform:none}
+ .print-slides .scenarios figcaption{font-size:19px}.print-slides .scenarios small{font-size:14px}
+}
+
+/* Ajuste de altura tras revisar el relato completo a 1280 × 720. */
+@media(min-width:741px) and (max-height:850px){
+ .priority-grid{gap:16px 40px}.priority-grid article{padding-top:12px}.priority-grid h2{margin-bottom:8px}.priority-grid p{margin-top:8px}.priorities .slide-body{margin-top:16px}
+ .initiatives .initiative-table{margin-top:20px}.initiatives .initiative-table tbody th,.initiatives .initiative-table td{padding-top:10px;padding-bottom:10px}
+ .design-slide .two-column .item-row{padding:8px 0}.design-slide .two-column{margin-top:22px}.design-slide .slide-sources{padding-top:18px}
+ .homes{padding-top:24px;padding-bottom:24px}.homes .slide-lead{font-size:19px}.scenario-screen{width:128px}.scenarios small{font-size:14px;line-height:1.35}.scenarios figcaption{margin-top:12px}.homes .slide-sources{padding-top:16px;font-size:12px}
+ .demo-slide{grid-template-columns:minmax(0,1fr) 240px}.demo-device{width:240px;height:522px}.demo-device iframe{transform:scale(.597015)}
+}
+
+@media(min-width:741px) and (max-height:850px){.slide.initiatives,.slide.design-slide{padding-bottom:12px}}
+
+.scenario-screen img{animation-play-state:paused}.scenario-screen.motion-visible img{animation-play-state:running}
+
+@media screen{
+ .demo-device{height:min(700px,calc(100dvh - 200px));width:min(322px,calc((100dvh - 200px)*.459954));max-height:none;justify-self:end}
+ .demo-device iframe{width:100%;height:100%;transform:none}
+}
+
+/* Flujo de registro: misma alineación con los textos que en los escenarios. */
+.flow-screens .phone-image{margin-left:0;margin-right:0}
+.priorities .slide-body,.priorities .priority-grid p,
+.print-slides .priorities .slide-body,.print-slides .priorities .priority-grid p{font-size:15px}
+
+/* Fuentes del diagnóstico debajo del párrafo de cada metodología. */
+.method-grid .method-source{margin-top:0;padding-top:12px}
+
+/* Criterios: repartir las dos filas en el alto disponible tras retirar los ejemplos. */
+@media screen and (min-width:741px){
+ .priorities .priority-grid{flex:1;align-content:space-evenly;row-gap:32px;margin-top:24px}
+}
+@media print{
+ .print-slides .priorities .priority-grid{flex:1;align-content:space-evenly;row-gap:32px;margin-top:24px}
+}
+
+/* Portada de Isabel · referencia del 30/11/2026, 1017 × 556 CSS px a 2×. */
+.cover-open .signature-detail{display:none}
+.cover-open .slide-content{min-height:0}
+.slide.cover{max-width:none;margin:0;padding:0;grid-template-columns:53.44% 46.56%;gap:0;align-items:stretch;height:calc(100dvh - 150px);min-height:0}
+.cover-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:0 2vw 0 4.82vw;transform:translateY(-6px)}
+.cover h1{letter-spacing:-.015em}
+.cover .cover-art{height:100%;min-height:0;margin:0;padding:0;background:var(--lime);container-type:size}
+.cover .cover-art .screen-shot{width:max(42%,46cqh);height:auto;aspect-ratio:402/874;left:16%;top:4.1%;transform:none}
+.cover .cover-art .screen-shot.front{left:41%;top:12.4%;transform:none}
+@media(max-height:800px) and (min-width:741px){
+ .slide.cover{height:calc(100dvh - 125px)}
+ .cover .slide-lead{font-size:22.5px}
+}
+@media(max-width:740px){
+ .slide.cover{display:flex;flex-direction:column;height:auto;min-height:calc(100dvh - 160px);gap:28px}
+ .cover-copy{padding:30px 24px 0;transform:none}
+ .cover .cover-art{height:400px;min-height:400px}
+ .cover .cover-art .screen-shot{width:42%}
+}
+@media print{
+ .print-slides .slide.cover{width:320mm;height:180mm;min-height:0;padding:0;display:grid;grid-template-columns:53.44% 46.56%;gap:0}
+ .print-slides .cover-copy{padding:0 6mm 0 15.4mm}
+ .print-slides .cover-art{height:100%;min-height:0;margin:0}
+ .print-slides .cover-art .screen-shot{height:100%;width:auto;aspect-ratio:402/874;left:16%;top:4.1%}
+ .print-slides .cover-art .screen-shot.front{height:100%;width:auto;left:41%;top:12.4%}
+}
