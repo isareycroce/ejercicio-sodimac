@@ -1,0 +1,170 @@
+{
+  "count": 24,
+  "minutes": 40,
+  "layout": [
+    {
+      "id": "inicio",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "caso-closet",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "estrategia",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "diagnostico",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "recorrido",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "hallazgos",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "voz-usuario",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "benchmark",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "limites",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "priorizacion",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "cinco-apuestas",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "eleccion-home",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "hipotesis",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "iteraciones",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "flujo-entrada",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "decision-jerarquia",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "decision-contexto",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "decision-continuidad",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "decision-retail",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "decision-sistema",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "medicion",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "experimento",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "ia-verificacion",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    },
+    {
+      "id": "demo",
+      "overflow": false,
+      "broken": [],
+      "height": 810
+    }
+  ],
+  "browserErrors": [],
+  "flows": [
+    "registration-validation",
+    "registration",
+    "interests",
+    "empty-home",
+    "product",
+    "add-to-cart",
+    "quantity",
+    "favorites",
+    "all-profiles",
+    "black-friday",
+    "store-search",
+    "store-location",
+    "store-scan",
+    "store-product",
+    "presentation-keyboard",
+    "index",
+    "speaker-notes"
+  ]
+}

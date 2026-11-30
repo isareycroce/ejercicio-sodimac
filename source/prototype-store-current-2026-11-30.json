@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/Santiago",
+  "version": 19,
+  "origin": "Chat del storytelling final; pedido de Isabel de actualizar el prototipo según los cambios de Modo Tienda en la página final",
+  "source": "source/figma-store-current-2026-11-30.json",
+  "figmaEdited": false,
+  "referenceScreens": 6,
+  "newSourceMenu": "583:11939",
+  "sharedHeader": "552:2099",
+  "assetManifest": [
+    {
+      "id": "291:3177",
+      "file": "assets/references/291-3177.png",
+      "raw": false,
+      "beforeSha256": "d01b13a0dbc28ab002a147db7a0d98fa15eca56a0acb184455fe8a3378e71958",
+      "afterSha256": "d01b13a0dbc28ab002a147db7a0d98fa15eca56a0acb184455fe8a3378e71958",
+      "bytes": 408140
+    },
+    {
+      "id": "291:3206",
+      "file": "assets/references/291-3206.png",
+      "raw": false,
+      "beforeSha256": "125a1b0e6d3f04f11a799d2f027bce28c79162e6c10d79fcefce63cc46d97638",
+      "afterSha256": "125a1b0e6d3f04f11a799d2f027bce28c79162e6c10d79fcefce63cc46d97638",
+      "bytes": 274765
+    },
+    {
+      "id": "319:3919",
+      "file": "assets/references/319-3919.png",
+      "raw": false,
+      "beforeSha256": "e704a30ea65f26ebab6cb24703fd90b2c89cacfb01e43401a89f1dc84d3c6439",
+      "afterSha256": "dadc64051891380d4fba88c9277db3f9d92c65a4fdc2ec7b065e593a4d5aa044",
+      "bytes": 63609
+    },
+    {
+      "id": "427:5864",
+      "file": "assets/references/427-5864.png",
+      "raw": false,
+      "beforeSha256": "0ad7a403b6515e50348b25f64280e78bffd0ca8cce0ef95349c7f5d92d15dc7e",
+      "afterSha256": "acb40c65365b54332e848e55e864360e3c5c4681f91857f0e20dfe5610db38d4",
+      "bytes": 381338
+    },
+    {
+      "id": "319:4146",
+      "file": "assets/references/319-4146.png",
+      "raw": false,
+      "beforeSha256": "70eec7f3632cba34c7a48f0326437e0af0cf7989c3e7c87f8fa1343276fd2b36",
+      "afterSha256": "e7200f9edf7800e79e69ddac779175e0d8cc964902c05a6e49ed250c8ad16713",
+      "bytes": 116312
+    },
+    {
+      "id": "583:11939",
+      "file": "assets/references/583-11939.png",
+      "raw": false,
+      "beforeSha256": null,
+      "afterSha256": "2f103f2323b0ce45296cd8d96c8b929af2b87acbeed8d0cc99b9cb6d7a1eafdb",
+      "bytes": 65236
+    },
+    {
+      "id": "319:3992",
+      "file": "assets/store-map-current.png",
+      "raw": false,
+      "beforeSha256": "320a68adf9da35fe4630acc700dabc4b67fdc9b968afcca4ee9ace0a4f09b053",
+      "afterSha256": "320a68adf9da35fe4630acc700dabc4b67fdc9b968afcca4ee9ace0a4f09b053",
+      "bytes": 12038
+    },
+    {
+      "id": "5cba35bfc230c84cb9345fb8bbe72043a6ae2a37",
+      "file": "assets/figma/5cba35bfc230c84cb9345fb8bbe72043a6ae2a37.png",
+      "raw": true,
+      "beforeSha256": "04bbf044eed9ce944be0374c83f51252755918a9c29b611240d25f0a5a56ef2c",
+      "afterSha256": "04bbf044eed9ce944be0374c83f51252755918a9c29b611240d25f0a5a56ef2c",
+      "bytes": 1579720
+    },
+    {
+      "id": "9ee3e604b418e4f21dc54127c8b9f5da25b945e3",
+      "file": "assets/figma/9ee3e604b418e4f21dc54127c8b9f5da25b945e3.png",
+      "raw": true,
+      "beforeSha256": "7c44f4e0fa0c40d313a23856b4b09bfc3209e7db4a80fb5178f7b98a634a72d0",
+      "afterSha256": "7c44f4e0fa0c40d313a23856b4b09bfc3209e7db4a80fb5178f7b98a634a72d0",
+      "bytes": 1464411
+    },
+    {
+      "id": "1232d054da95498a57850219e47ae277b5782360",
+      "file": "assets/figma/1232d054da95498a57850219e47ae277b5782360.png",
+      "raw": true,
+      "beforeSha256": "42caa7f6e3571cff4d4c32864a8c4ec6c5e2eb3e1029f469bb4e446cb102a3f2",
+      "afterSha256": "42caa7f6e3571cff4d4c32864a8c4ec6c5e2eb3e1029f469bb4e446cb102a3f2",
+      "bytes": 1460990
+    },
+    {
+      "id": "8d2a1db111fbd62eeca82b2c26221d11b3ff57e4",
+      "file": "assets/figma/8d2a1db111fbd62eeca82b2c26221d11b3ff57e4.png",
+      "raw": true,
+      "beforeSha256": "9d39cbb136f0fda40c867c842f7236aa79c29dec352ea6dc13c9a8cac9b7a808",
+      "afterSha256": "9d39cbb136f0fda40c867c842f7236aa79c29dec352ea6dc13c9a8cac9b7a808",
+      "bytes": 1343500
+    },
+    {
+      "id": "4213a5e8bb22466c9e2e0e4c180f74f8c6d40ae7",
+      "file": "assets/figma/4213a5e8bb22466c9e2e0e4c180f74f8c6d40ae7.png",
+      "raw": true,
+      "beforeSha256": "5e922f6ecc9be31220cc39faf9e2324d9ecec19d28cb949912a43bc88db4bc31",
+      "afterSha256": "5e922f6ecc9be31220cc39faf9e2324d9ecec19d28cb949912a43bc88db4bc31",
+      "bytes": 1302802
+    },
+    {
+      "id": "45b0d1d1b17159a965c1a07e9fdb87a2f7195b30",
+      "file": "assets/figma/45b0d1d1b17159a965c1a07e9fdb87a2f7195b30.png",
+      "raw": true,
+      "beforeSha256": "d23eed494c70e64769fd2cacac331b6cdcc103e8376ea07a162cf8774768c0e6",
+      "afterSha256": "d23eed494c70e64769fd2cacac331b6cdcc103e8376ea07a162cf8774768c0e6",
+      "bytes": 2267498
+    },
+    {
+      "id": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b",
+      "file": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png",
+      "raw": true,
+      "beforeSha256": "4366a4e273914f21bf804e4fd50095348636a75f4c492ce447810dc8ef26c4c9",
+      "afterSha256": "4366a4e273914f21bf804e4fd50095348636a75f4c492ce447810dc8ef26c4c9",
+      "bytes": 967121
+    }
+  ],
+  "originalImageFilesAudited": 7,
+  "originalImageBytesChanged": 0,
+  "changes": [
+    "Encabezado con Cambiar y Más en búsqueda, cámara y ficha",
+    "Menú Más con los tres accesos visibles de la página final",
+    "Plano con área 354 × 354 conforme al recurso exportado",
+    "Capturas de referencia renovadas y caché del prototipo 20261130-1"
+  ],
+  "interactionScope": "Más abre y cierra el panel. Cambiar y los tres accesos sin vista de destino en 12:874 conservan aria-disabled y el aviso de alcance existente. No se incorporan destinos de Ideación.",
+  "browser": {
+    "name": "Chrome real",
+    "pushToSearch": "319:3919",
+    "scan": "427:5864",
+    "product": "319:4146",
+    "bannerReturn": "store-home",
+    "menuOpenCloseInSearch": true,
+    "menuOpenCloseInCamera": true,
+    "menuEscapeClose": true,
+    "focusRestored": true,
+    "tabWrapBothDirections": true,
+    "backgroundInert": true,
+    "panelHeight": 408,
+    "mapSize": [
+      354,
+      354
+    ],
+    "brokenImagesObserved": 0,
+    "warningsErrorsObserved": 0,
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "phoneBottom": 836,
+      "panelBottom": 836,
+      "wholePhoneAndPanelVisible": true
+    }
+  },
+  "verification": "Pruebas de recorrido y teclado en navegador, sin ejecutar el runner CLI anterior. node --check correcto.",
+  "preservedPresentationV16Hashes": {
+    "presentation.js": true,
+    "storytelling.css": true,
+    "slides-data.js": true,
+    "index.html": true,
+    "notas.html": true,
+    "Presentacion-Sodimac.pdf": true
+  },
+  "presentationAndPdfChanged": false,
+  "localUrl": "http://localhost:4173/prototipo.html?version=modo-tienda-20261130",
+  "server": "Servidor local reanudado en 4173; sin caché",
+  "files": [
+    "prototype.js",
+    "prototype-current.css",
+    "prototipo.html",
+    "assets/ASSETS.json",
+    "assets/store-payment-icon.svg",
+    "assets/store-map-current.png",
+    "assets/references/291-3177.png",
+    "assets/references/291-3206.png",
+    "assets/references/319-3919.png",
+    "assets/references/427-5864.png",
+    "assets/references/319-4146.png",
+    "assets/references/583-11939.png",
+    "source/figma-store-current-2026-11-30.json",
+    "README.md",
+    "PRODUCT.md",
+    "DESIGN.md"
+  ],
+  "sha256": {
+    "prototype.js": "516dac6ac9377c69154b92e4fb406a0bd4a8d19df4a3327de00c5bd4e6dcf63e",
+    "prototype-current.css": "0a10ed8b197ce85ef7be717107b37a646da77056c3ea97d2afddc8c025225ca3",
+    "prototipo.html": "63718b87de527f9338fa69f177944eaa660a92ade1ac850119f13ce71809fcb8",
+    "assets/ASSETS.json": "6a581f48baeb3ced7a469d2569548319618f93814e1c2e5516fca97509068e95",
+    "assets/store-payment-icon.svg": "ba04a6a55fd2b6a07dd6ef138b06f74e2ecefd3c0d6fbee67557914b286af76e",
+    "assets/store-map-current.png": "320a68adf9da35fe4630acc700dabc4b67fdc9b968afcca4ee9ace0a4f09b053",
+    "assets/references/291-3177.png": "d01b13a0dbc28ab002a147db7a0d98fa15eca56a0acb184455fe8a3378e71958",
+    "assets/references/291-3206.png": "125a1b0e6d3f04f11a799d2f027bce28c79162e6c10d79fcefce63cc46d97638",
+    "assets/references/319-3919.png": "dadc64051891380d4fba88c9277db3f9d92c65a4fdc2ec7b065e593a4d5aa044",
+    "assets/references/427-5864.png": "acb40c65365b54332e848e55e864360e3c5c4681f91857f0e20dfe5610db38d4",
+    "assets/references/319-4146.png": "e7200f9edf7800e79e69ddac779175e0d8cc964902c05a6e49ed250c8ad16713",
+    "assets/references/583-11939.png": "2f103f2323b0ce45296cd8d96c8b929af2b87acbeed8d0cc99b9cb6d7a1eafdb",
+    "source/figma-store-current-2026-11-30.json": "9663eef56c8e66a1838947131a664efaab08d3b88c488f7a70ea3a6eceb0b095",
+    "README.md": "fefc838d0718badaf773a512326f6f84710edb1446940489b731c276e321126c",
+    "PRODUCT.md": "ffd85dc2bd45450bb3cd0bb9287bae6b9b133edcfd77dd16ee61d04fee45e6c9",
+    "DESIGN.md": "a4cd246b8267ae4fae0e69d07bf6a6b6d8226d37bee81bff50fd40d4ac52e9d1"
+  }
+}

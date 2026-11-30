@@ -1,0 +1,25 @@
+{
+  "baseline": "v22 ZIP, prior to repack",
+  "unchangedFileCount": 201,
+  "changedExistingFiles": [
+    ".impeccable/design.json",
+    "DESIGN.md",
+    "Presentacion-Sodimac.pdf",
+    "README.md",
+    "index.html",
+    "presentation.js",
+    "storytelling.css"
+  ],
+  "presentationRendererOnlyCoverChanges": true,
+  "unchangedCriticalHashes": {
+    "prototype.js": "8229faf0ba1a68502dc2aecf1ed9d5d465c6c252e9ca7e598daa05777af56c6f",
+    "prototype.css": "269b27039b1dcfb30ee52fa283da51bade647dfdf2a945977ffa24fbd445e1b6",
+    "prototype-current.css": "38abf3b35d4da9b1675e0be66f5632555f4ca75d132efc8188d67ea94f0702f7",
+    "prototipo.html": "4faafbbf6a726471643c7e5ba5f9f76c8f5fb3f0f74c0dd4e5838128a37598f4",
+    "slides-data.js": "0030dc34806da8ba9ecf38314fec15c0d0a4ebd45b5d91f20e8163e272e94c47",
+    "presentation.css": "38ca3b3e7b95cbcb32568d6f0f2e608f6e6728f28d626fb867b009375e6c138e",
+    "notas.html": "5aa98022c33c51a7f8f8d795441d7125bd2d31736f49c687ead993c7382b55c0",
+    "notes.js": "a04be1f48d71e95fd9e4471ac60b7059cfdd9d5d951bfeae35b0d940d5554128"
+  },
+  "allReferenceImagesUnchanged": true
+}

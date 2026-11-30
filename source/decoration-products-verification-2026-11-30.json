@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-30",
+  "version": "v30",
+  "historyEntry": "H134",
+  "status": "Completado",
+  "request": "Corregir las dos cards repetidas del Home de la slide 15 y homologarlas en Figma.",
+  "figmaSession": "d54cc2c8-dd1d-4304-ad33-1f3fc6bcedb5",
+  "figmaFrame": "223:120",
+  "figmaInstance": "223:121",
+  "figmaProducts": [
+    {
+      "sku": "152521847",
+      "name": "Silla Windsor de madera",
+      "price": 39990,
+      "discount": "33% OFF",
+      "photo": "assets/products/152521847.jpg",
+      "imageHash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0"
+    },
+    {
+      "sku": "151522269",
+      "name": "Mesa lateral Bruges blanca",
+      "price": 9990,
+      "discount": "23% OFF",
+      "photo": "assets/products/151522269.jpg",
+      "imageHash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763"
+    }
+  ],
+  "cardsPreserveDimensions": [
+    187,
+    273
+  ],
+  "photosPreserveDimensions": [
+    171,
+    128
+  ],
+  "fontsPreserved": "Lato 13 Regular / 16 Bold / 11 SemiBold / 15 SemiBold",
+  "preservation": {
+    "count": 254,
+    "characters": 86819,
+    "signature": "4c9689cc",
+    "excluded": [
+      "I223:121;222:23782",
+      "I223:121;222:23804"
+    ]
+  },
+  "preservationMatches": true,
+  "mainComponentDefinitionsUnchanged": true,
+  "temporaryAssetFramesRemoved": true,
+  "nativeHomeDescendants": {
+    "width": 402,
+    "height": 2151,
+    "descendantCount": 294,
+    "types": {
+      "INSTANCE": 37,
+      "FRAME": 112,
+      "TEXT": 71,
+      "VECTOR": 45,
+      "RECTANGLE": 27,
+      "GROUP": 1,
+      "ELLIPSE": 1
+    }
+  },
+  "photoBytesMatchFigmaHashes": true,
+  "canonicalReference": {
+    "path": "assets/references/223-120.png",
+    "size": [
+      402,
+      2151
+    ],
+    "sha256": "6033d3c9708c769b70216277e6dcb653965d914881728819e1b7cdab58298527",
+    "sameBytesAsExport": true
+  },
+  "browser": {
+    "routes": [
+      "#flujo-entrada",
+      "#decision-contexto"
+    ],
+    "referenceCache": "20261130-30",
+    "imageNaturalSize": [
+      402,
+      2151
+    ],
+    "brokenImagesObserved": 0,
+    "horizontalOverflowInFlow": false,
+    "captionPreserved": "Ver contenido acorde a la selección previa.",
+    "flowScreenshotPixels": [
+      713,
+      630
+    ]
+  },
+  "pdf": {
+    "pages": 18,
+    "clipping": [],
+    "pagesRenderedAndReviewed": [
+      15,
+      16
+    ]
+  },
+  "prototypeRuntimeAndSlideContentUnchanged": true,
+  "unchangedCriticalHashes": {
+    "slides-data.js": "f20708ce10ceecd425a3e4df583c946678efdda315c28cc52ca49dbaa32df380",
+    "prototype.js": "8a7aa87f2a876f4cdd6cec49aac3533b617592809647b297a4ae409abb9c47ae",
+    "prototype.css": "269b27039b1dcfb30ee52fa283da51bade647dfdf2a945977ffa24fbd445e1b6",
+    "prototype-current.css": "38abf3b35d4da9b1675e0be66f5632555f4ca75d132efc8188d67ea94f0702f7",
+    "prototipo.html": "797582163c9599c58e3ad7b1e99b0bb7973d2a56ed79d2275ab6a59fbad15862",
+    "presentation.css": "38ca3b3e7b95cbcb32568d6f0f2e608f6e6728f28d626fb867b009375e6c138e",
+    "storytelling.css": "6e0b3e9e2749c6762d28733aec4b296107de77f6024849a507010dae7eddf9a3",
+    "notas.html": "5aa98022c33c51a7f8f8d795441d7125bd2d31736f49c687ead993c7382b55c0",
+    "assets-map.js": "145407ce7f0916b74e614066f147a63b55e0740aaaaddff9ad30c01c4cacdedf",
+    "assets/products/152521847.jpg": "dd2986bc47598c1e8985404965074fd8ee454e9085a28425ceddde40945e343e",
+    "assets/products/151522269.jpg": "e6bb626fd454ccb006d4d3e1459f5c15da037801885f29bcf57ad718d1ebf884"
+  },
+  "otherReferenceImagesUnchanged": 18,
+  "pricesSource": "source/catalog-products-2026-11-30.json, observación del 30/11 ya utilizada en el prototipo. No se revalidó precio o stock de tienda.",
+  "photosGenerated": false,
+  "figmaAiCreditsUsed": false,
+  "cacheVersionPresentation": "20261130-30",
+  "cacheVersionPrototype": "20261130-24",
+  "delivery": "Local, sin publicación."
+}

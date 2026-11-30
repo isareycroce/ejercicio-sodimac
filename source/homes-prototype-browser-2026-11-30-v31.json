@@ -1,0 +1,235 @@
+[
+  {
+    "case": "Camila · Diseño y decoración",
+    "products": [
+      {
+        "id": "chair",
+        "img": "assets/products/152521847.jpg",
+        "loaded": true,
+        "name": "Silla Windsor de madera",
+        "price": "$39.990",
+        "sku": "152521847"
+      },
+      {
+        "id": "sideTable",
+        "img": "assets/products/151522269.jpg",
+        "loaded": true,
+        "name": "Mesa lateral Bruges blanca",
+        "price": "$9.990",
+        "sku": "151522269"
+      },
+      {
+        "id": "lamp",
+        "img": "assets/products/110108917.jpg",
+        "loaded": true,
+        "name": "Lámpara de mesa Ankara 40 cm",
+        "price": "$9.990",
+        "sku": "110108917"
+      },
+      {
+        "id": "rioTable",
+        "img": "assets/products/146582011.jpg",
+        "loaded": true,
+        "name": "Mesa auxiliar Rio natural y negro",
+        "price": "$29.990",
+        "sku": "146582011"
+      },
+      {
+        "id": "touchLamp",
+        "img": "assets/products/110132226.jpg",
+        "loaded": true,
+        "name": "Lámpara Touch Harlow 38 cm",
+        "price": "$11.990",
+        "sku": "110132226"
+      }
+    ]
+  },
+  {
+    "case": "Diego · Compras cotidianas",
+    "products": [
+      {
+        "id": "box",
+        "img": "assets/products/110226030.jpg",
+        "loaded": true,
+        "name": "Caja organizadora Wenco 45 L",
+        "price": "$5.990",
+        "sku": "110226030"
+      },
+      {
+        "id": "trunk",
+        "img": "assets/products/110256773.jpg",
+        "loaded": true,
+        "name": "Baúl organizador Wenco 100 L",
+        "price": "$14.990",
+        "sku": "110256773"
+      },
+      {
+        "id": "drawers",
+        "img": "assets/products/110602382.jpg",
+        "loaded": true,
+        "name": "Cajonera organizadora 11 L",
+        "price": "$24.990",
+        "sku": "110602382"
+      },
+      {
+        "id": "planters",
+        "img": "assets/products/110385417.jpg",
+        "loaded": true,
+        "name": "Set de 2 maceteros Himba",
+        "price": "$14.990",
+        "sku": "110385417"
+      },
+      {
+        "id": "basket",
+        "img": "assets/products/148172827.jpg",
+        "loaded": true,
+        "name": "Canasto de mimbre 34 × 34 cm",
+        "price": "$14.990",
+        "sku": "148172827"
+      }
+    ]
+  },
+  {
+    "case": "Matías · Construcción y oficio",
+    "products": [
+      {
+        "id": "drill",
+        "img": "assets/products/117733600.jpg",
+        "loaded": true,
+        "name": "Taladro percutor Bosch 18 V",
+        "price": "$94.990",
+        "sku": "117733600"
+      },
+      {
+        "id": "toolkit",
+        "img": "assets/products/131706406.jpg",
+        "loaded": true,
+        "name": "Kit de herramientas Bauker 39 piezas",
+        "price": "$9.990",
+        "sku": "131706406"
+      },
+      {
+        "id": "tileCutter",
+        "img": "assets/products/141031537.jpg",
+        "loaded": true,
+        "name": "Cortadora de revestimientos 60 cm",
+        "price": "$59.052",
+        "sku": "141031537"
+      },
+      {
+        "id": "wedges",
+        "img": "assets/products/141032003.jpg",
+        "loaded": true,
+        "name": "Cuñas niveladoras 100 unidades",
+        "price": "$2.990",
+        "sku": "141032003"
+      },
+      {
+        "id": "tools250",
+        "img": "assets/products/130607595.jpg",
+        "loaded": true,
+        "name": "Set de herramientas Bauker 250 piezas",
+        "price": "$57.990",
+        "sku": "130607595"
+      }
+    ]
+  },
+  {
+    "case": "Diego · Black Friday",
+    "products": [
+      {
+        "id": "box",
+        "img": "assets/products/110226030.jpg",
+        "loaded": true,
+        "name": "Caja organizadora Wenco 45 L",
+        "price": "$5.990",
+        "sku": "110226030"
+      },
+      {
+        "id": "trunk",
+        "img": "assets/products/110256773.jpg",
+        "loaded": true,
+        "name": "Baúl organizador Wenco 100 L",
+        "price": "$14.990",
+        "sku": "110256773"
+      },
+      {
+        "id": "chair",
+        "img": "assets/products/152521847.jpg",
+        "loaded": true,
+        "name": "Silla Windsor de madera",
+        "price": "$39.990",
+        "sku": "152521847"
+      },
+      {
+        "id": "planters",
+        "img": "assets/products/110385417.jpg",
+        "loaded": true,
+        "name": "Set de 2 maceteros Himba",
+        "price": "$14.990",
+        "sku": "110385417"
+      },
+      {
+        "id": "drill",
+        "img": "assets/products/117733600.jpg",
+        "loaded": true,
+        "name": "Taladro percutor Bosch 18 V",
+        "price": "$94.990",
+        "sku": "117733600"
+      },
+      {
+        "id": "toolkit",
+        "img": "assets/products/131706406.jpg",
+        "loaded": true,
+        "name": "Kit de herramientas Bauker 39 piezas",
+        "price": "$9.990",
+        "sku": "131706406"
+      }
+    ]
+  },
+  {
+    "case": "Camila · Modo Tienda · Home",
+    "products": [
+      {
+        "id": "chair",
+        "img": "assets/products/152521847.jpg",
+        "loaded": true,
+        "name": "Silla Windsor de madera",
+        "price": "$39.990",
+        "sku": "152521847"
+      },
+      {
+        "id": "sideTable",
+        "img": "assets/products/151522269.jpg",
+        "loaded": true,
+        "name": "Mesa lateral Bruges blanca",
+        "price": "$9.990",
+        "sku": "151522269"
+      },
+      {
+        "id": "lamp",
+        "img": "assets/products/110108917.jpg",
+        "loaded": true,
+        "name": "Lámpara de mesa Ankara 40 cm",
+        "price": "$9.990",
+        "sku": "110108917"
+      },
+      {
+        "id": "rioTable",
+        "img": "assets/products/146582011.jpg",
+        "loaded": true,
+        "name": "Mesa auxiliar Rio natural y negro",
+        "price": "$29.990",
+        "sku": "146582011"
+      },
+      {
+        "id": "touchLamp",
+        "img": "assets/products/110132226.jpg",
+        "loaded": true,
+        "name": "Lámpara Touch Harlow 38 cm",
+        "price": "$11.990",
+        "sku": "110132226"
+      }
+    ]
+  }
+]

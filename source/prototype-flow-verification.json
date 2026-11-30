@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-28",
+  "scope": "Pantallas del Flujo final y conexiones de Modo Tienda",
+  "checks": [
+    {
+      "label": "Modo Tienda comienza en la push",
+      "node": "291:3177"
+    },
+    {
+      "label": "Push → mapa",
+      "node": "319:3919"
+    },
+    {
+      "label": "Mapa → escáner",
+      "node": "319:4062"
+    },
+    {
+      "label": "Escanear → ficha",
+      "node": "319:4146"
+    },
+    {
+      "label": "Ficha → escáner",
+      "node": "319:4062"
+    },
+    {
+      "label": "Escáner → mapa",
+      "node": "319:3919"
+    },
+    {
+      "label": "Mapa → entrada por push",
+      "node": "291:3177"
+    },
+    {
+      "label": "Entrada desde Home",
+      "node": "291:3206"
+    },
+    {
+      "label": "Banner Home → mapa",
+      "node": "319:3919"
+    },
+    {
+      "label": "Mapa → entrada desde Home",
+      "node": "291:3206"
+    },
+    {
+      "label": "Home cotidiano",
+      "node": "223:735"
+    },
+    {
+      "label": "Sin pantalla adicional: .search-trigger",
+      "node": "223:735"
+    },
+    {
+      "label": "Sin pantalla adicional: .cart-trigger",
+      "node": "223:735"
+    },
+    {
+      "label": "Sin pantalla adicional: .project-link",
+      "node": "223:735"
+    },
+    {
+      "label": "Sin pantalla adicional: .category",
+      "node": "223:735"
+    },
+    {
+      "label": "Sin pantalla adicional: .product-open",
+      "node": "223:735"
+    },
+    {
+      "label": "Sin pantalla adicional: [data-action=\"lists\"]",
+      "node": "223:735"
+    },
+    {
+      "label": "CTA Escanear del Home → escáner",
+      "node": "319:4062"
+    },
+    {
+      "label": "deco",
+      "node": "223:120"
+    },
+    {
+      "label": "pro",
+      "node": "223:1277"
+    },
+    {
+      "label": "bf",
+      "node": "273:31225"
+    },
+    {
+      "label": "Crear cuenta",
+      "node": "223:2"
+    },
+    {
+      "label": "Datos esenciales",
+      "node": "223:12"
+    },
+    {
+      "label": "Motivo de visita",
+      "node": "223:30"
+    },
+    {
+      "label": "Intereses: Quiero diseñar y decorar",
+      "node": "223:57"
+    },
+    {
+      "label": "Home: Quiero diseñar y decorar",
+      "node": "223:120"
+    },
+    {
+      "label": "Entrada simulada hacia intención",
+      "node": "223:30"
+    },
+    {
+      "label": "Intereses: Busco cosas para mi casa",
+      "node": "223:78"
+    },
+    {
+      "label": "Home: Busco cosas para mi casa",
+      "node": "223:735"
+    },
+    {
+      "label": "Entrada simulada hacia intención",
+      "node": "223:30"
+    },
+    {
+      "label": "Intereses: Trabajo en construcción",
+      "node": "223:99"
+    },
+    {
+      "label": "Home: Trabajo en construcción",
+      "node": "223:1277"
+    }
+  ],
+  "allowedScreenIds": [
+    "223:2",
+    "223:12",
+    "223:30",
+    "223:57",
+    "223:78",
+    "223:99",
+    "223:120",
+    "223:735",
+    "223:1277",
+    "223:1819",
+    "273:31225",
+    "235:2564",
+    "291:3177",
+    "291:3206",
+    "319:3919",
+    "319:4062",
+    "319:4146"
+  ],
+  "errors": [],
+  "viewports": [
+    "402 × 874",
+    "1440 × 960",
+    "390 × 844"
+  ],
+  "auxiliaryPanels": 0
+}

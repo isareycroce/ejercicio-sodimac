@@ -1,0 +1,2585 @@
+{
+  "screens": [
+    {
+      "id": "223:120",
+      "w": 402,
+      "h": 2474,
+      "root": "223:120",
+      "rootType": "FRAME",
+      "descendants": 336,
+      "cards": [
+        {
+          "id": "648:1378",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I648:1378;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:1378;219:22592",
+              "text": "Silla Windsor de madera",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I648:1378;219:22593",
+              "text": "$39.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:1378;219:22595",
+              "text": "33% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:1378;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "648:1377",
+          "parentH": 273,
+          "children": 2
+        },
+        {
+          "id": "648:1379",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "23% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Mesa lateral Bruges blanca"
+          },
+          "photo": {
+            "id": "I648:1379;219:22581",
+            "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:1379;219:22592",
+              "text": "Mesa lateral Bruges blanca",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I648:1379;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:1379;219:22595",
+              "text": "23% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:1379;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 199,
+          "y": 0,
+          "parent": "648:1377",
+          "parentH": 273,
+          "children": 2
+        },
+        {
+          "id": "648:1391",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Lámpara de mesa Ankara 40 cm"
+          },
+          "photo": {
+            "id": "I648:1391;219:22581",
+            "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:1391;219:22592",
+              "text": "Lámpara de mesa Ankara 40 cm",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:1391;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:1391;219:22595",
+              "text": "44% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:1391;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 222,
+          "parent": "648:1389",
+          "parentH": 717,
+          "children": 2
+        },
+        {
+          "id": "648:1394",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "25% OFF",
+            "Precio": "$29.990",
+            "Nombre": "Mesa auxiliar Rio natural y negro"
+          },
+          "photo": {
+            "id": "I648:1394;219:22581",
+            "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:1394;219:22592",
+              "text": "Mesa auxiliar Rio natural y negro",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:1394;219:22593",
+              "text": "$29.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:1394;219:22595",
+              "text": "25% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:1394;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "648:1393",
+          "parentH": 1042,
+          "children": 2
+        },
+        {
+          "id": "650:72",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "25% OFF",
+            "Precio": "$29.990",
+            "Nombre": "Mesa auxiliar Rio natural y negro"
+          },
+          "photo": {
+            "id": "I650:72;219:22581",
+            "hash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I650:72;219:22592",
+              "text": "Mesa auxiliar Rio natural y negro",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I650:72;219:22593",
+              "text": "$29.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I650:72;219:22595",
+              "text": "25% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I650:72;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 752,
+          "parent": "648:1393",
+          "parentH": 1042,
+          "children": 2
+        }
+      ]
+    },
+    {
+      "id": "223:735",
+      "w": 402,
+      "h": 2457,
+      "root": "223:735",
+      "rootType": "FRAME",
+      "descendants": 336,
+      "cards": [
+        {
+          "id": "648:2302",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I648:2302;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:2302;219:22592",
+              "text": "Caja organizadora Wenco 45 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:2302;219:22593",
+              "text": "$5.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:2302;219:22595",
+              "text": "45% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:2302;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "648:2301",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "648:2303",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I648:2303;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:2303;219:22592",
+              "text": "Baúl organizador Wenco 100 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:2303;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:2303;219:22595",
+              "text": "40% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:2303;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 199,
+          "y": 0,
+          "parent": "648:2301",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "648:2315",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "Precio online",
+            "Precio": "$24.990",
+            "Nombre": "Cajonera organizadora 11 L"
+          },
+          "photo": {
+            "id": "I648:2315;219:22581",
+            "hash": "7c0189794e5c8f6f2f1b16815b83715802a923e0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:2315;219:22592",
+              "text": "Cajonera organizadora 11 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I648:2315;219:22593",
+              "text": "$24.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:2315;219:22595",
+              "text": "Precio online",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 64,
+              "h": 14
+            },
+            {
+              "id": "I648:2315;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 205,
+          "parent": "648:2313",
+          "parentH": 683,
+          "children": 2
+        },
+        {
+          "id": "648:2318",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I648:2318;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:2318;219:22592",
+              "text": "Set de 2 maceteros Himba",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I648:2318;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:2318;219:22595",
+              "text": "53% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:2318;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "648:2317",
+          "parentH": 1008,
+          "children": 2
+        },
+        {
+          "id": "650:94",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I650:94;219:22581",
+            "hash": "ba1aaa85ad34363173989c5e055f3d04562adf98",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I650:94;219:22592",
+              "text": "Set de 2 maceteros Himba",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I650:94;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I650:94;219:22595",
+              "text": "53% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I650:94;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 735,
+          "parent": "648:2317",
+          "parentH": 1008,
+          "children": 2
+        }
+      ]
+    },
+    {
+      "id": "223:1277",
+      "w": 402,
+      "h": 2491,
+      "root": "223:1277",
+      "rootType": "FRAME",
+      "descendants": 336,
+      "cards": [
+        {
+          "id": "648:3226",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I648:3226;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:3226;219:22592",
+              "text": "Taladro percutor Bosch 18 V",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I648:3226;219:22593",
+              "text": "$94.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:3226;219:22595",
+              "text": "41% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:3226;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "648:3225",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "648:3227",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I648:3227;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:3227;219:22592",
+              "text": "Kit de herramientas Bauker 39 piezas",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:3227;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:3227;219:22595",
+              "text": "44% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:3227;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 199,
+          "y": 0,
+          "parent": "648:3225",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "648:3239",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "Precio online",
+            "Precio": "$59.052",
+            "Nombre": "Cortadora de revestimientos 60 cm"
+          },
+          "photo": {
+            "id": "I648:3239;219:22581",
+            "hash": "cdb6e9ec6d71b1345379887d75d01ae43051a9da",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:3239;219:22592",
+              "text": "Cortadora de revestimientos 60 cm",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:3239;219:22593",
+              "text": "$59.052",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:3239;219:22595",
+              "text": "Precio online",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 64,
+              "h": 14
+            },
+            {
+              "id": "I648:3239;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 205,
+          "parent": "648:3237",
+          "parentH": 717,
+          "children": 2
+        },
+        {
+          "id": "648:3242",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "46% OFF",
+            "Precio": "$2.990",
+            "Nombre": "Cuñas niveladoras 100 unidades"
+          },
+          "photo": {
+            "id": "I648:3242;219:22581",
+            "hash": "12b5fea579f60124a25a1fa8016d790036b368a4",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I648:3242;219:22592",
+              "text": "Cuñas niveladoras 100 unidades",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I648:3242;219:22593",
+              "text": "$2.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I648:3242;219:22595",
+              "text": "46% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I648:3242;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "648:3241",
+          "parentH": 1042,
+          "children": 2
+        },
+        {
+          "id": "650:116",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "46% OFF",
+            "Precio": "$2.990",
+            "Nombre": "Cuñas niveladoras 100 unidades"
+          },
+          "photo": {
+            "id": "I650:116;219:22581",
+            "hash": "ecd8a950e4750dd43b672c6896db5e8511972a6c",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I650:116;219:22592",
+              "text": "Cuñas niveladoras 100 unidades",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I650:116;219:22593",
+              "text": "$2.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I650:116;219:22595",
+              "text": "46% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I650:116;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 752,
+          "parent": "648:3241",
+          "parentH": 1042,
+          "children": 2
+        }
+      ]
+    },
+    {
+      "id": "223:1819",
+      "w": 402,
+      "h": 2611,
+      "root": "223:1820",
+      "rootType": "INSTANCE",
+      "descendants": 363,
+      "cards": [
+        {
+          "id": "I223:1820;222:24257",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I223:1820;222:24257;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I223:1820;222:24257;219:22592",
+              "text": "Caja organizadora Wenco 45 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I223:1820;222:24257;219:22593",
+              "text": "$5.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I223:1820;222:24257;219:22595",
+              "text": "45% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I223:1820;222:24257;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "I223:1820;222:23343",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "I223:1820;222:24279",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I223:1820;222:24279;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I223:1820;222:24279;219:22592",
+              "text": "Baúl organizador Wenco 100 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I223:1820;222:24279;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I223:1820;222:24279;219:22595",
+              "text": "40% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I223:1820;222:24279;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 199,
+          "y": 0,
+          "parent": "I223:1820;222:23343",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "I223:1820;222:24301",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I223:1820;222:24301;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I223:1820;222:24301;219:22592",
+              "text": "Silla Windsor de madera",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I223:1820;222:24301;219:22593",
+              "text": "$39.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I223:1820;222:24301;219:22595",
+              "text": "33% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I223:1820;222:24301;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 215,
+          "parent": "I223:1820;222:23393",
+          "parentH": 992,
+          "children": 2
+        },
+        {
+          "id": "I223:1820;222:24345",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I223:1820;222:24345;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I223:1820;222:24345;219:22592",
+              "text": "Set de 2 maceteros Himba",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I223:1820;222:24345;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I223:1820;222:24345;219:22595",
+              "text": "53% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I223:1820;222:24345;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 504,
+          "parent": "I223:1820;222:23393",
+          "parentH": 992,
+          "children": 2
+        },
+        {
+          "id": "I223:1820;222:24323",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I223:1820;222:24323;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I223:1820;222:24323;219:22592",
+              "text": "Taladro percutor Bosch 18 V",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I223:1820;222:24323;219:22593",
+              "text": "$94.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I223:1820;222:24323;219:22595",
+              "text": "41% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I223:1820;222:24323;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "I223:1820;222:23416",
+          "parentH": 1062,
+          "children": 2
+        },
+        {
+          "id": "I223:1820;222:24367",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I223:1820;222:24367;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I223:1820;222:24367;219:22592",
+              "text": "Kit de herramientas Bauker 39 piezas",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I223:1820;222:24367;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I223:1820;222:24367;219:22595",
+              "text": "44% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I223:1820;222:24367;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 289,
+          "parent": "I223:1820;222:23416",
+          "parentH": 1062,
+          "children": 2
+        }
+      ]
+    },
+    {
+      "id": "235:2564",
+      "w": 402,
+      "h": 2611,
+      "root": "235:2564",
+      "rootType": "FRAME",
+      "descendants": 390,
+      "cards": [
+        {
+          "id": "254:30837",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I254:30837;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I254:30837;219:22592",
+              "text": "Caja organizadora Wenco 45 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I254:30837;219:22593",
+              "text": "$5.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I254:30837;219:22595",
+              "text": "45% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I254:30837;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "254:30836",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "254:30838",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I254:30838;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I254:30838;219:22592",
+              "text": "Baúl organizador Wenco 100 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I254:30838;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I254:30838;219:22595",
+              "text": "40% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I254:30838;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 199,
+          "y": 0,
+          "parent": "254:30836",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "254:30851",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I254:30851;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I254:30851;219:22592",
+              "text": "Silla Windsor de madera",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I254:30851;219:22593",
+              "text": "$39.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I254:30851;219:22595",
+              "text": "33% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I254:30851;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 215,
+          "parent": "254:30849",
+          "parentH": 992,
+          "children": 2
+        },
+        {
+          "id": "254:30852",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I254:30852;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I254:30852;219:22592",
+              "text": "Set de 2 maceteros Himba",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I254:30852;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I254:30852;219:22595",
+              "text": "53% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I254:30852;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 504,
+          "parent": "254:30849",
+          "parentH": 992,
+          "children": 2
+        },
+        {
+          "id": "254:30855",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I254:30855;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I254:30855;219:22592",
+              "text": "Taladro percutor Bosch 18 V",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I254:30855;219:22593",
+              "text": "$94.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I254:30855;219:22595",
+              "text": "41% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I254:30855;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "254:30854",
+          "parentH": 1062,
+          "children": 2
+        },
+        {
+          "id": "254:30856",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I254:30856;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I254:30856;219:22592",
+              "text": "Kit de herramientas Bauker 39 piezas",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I254:30856;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I254:30856;219:22595",
+              "text": "44% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I254:30856;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 289,
+          "parent": "254:30854",
+          "parentH": 1062,
+          "children": 2
+        }
+      ]
+    },
+    {
+      "id": "273:31225",
+      "w": 402,
+      "h": 2611,
+      "root": "273:31225",
+      "rootType": "FRAME",
+      "descendants": 388,
+      "cards": [
+        {
+          "id": "273:31729",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I273:31729;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I273:31729;219:22592",
+              "text": "Caja organizadora Wenco 45 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I273:31729;219:22593",
+              "text": "$5.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I273:31729;219:22595",
+              "text": "45% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I273:31729;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "273:31728",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "273:31730",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I273:31730;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I273:31730;219:22592",
+              "text": "Baúl organizador Wenco 100 L",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I273:31730;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I273:31730;219:22595",
+              "text": "40% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I273:31730;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 199,
+          "y": 0,
+          "parent": "273:31728",
+          "parentH": 290,
+          "children": 2
+        },
+        {
+          "id": "273:31743",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I273:31743;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I273:31743;219:22592",
+              "text": "Silla Windsor de madera",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I273:31743;219:22593",
+              "text": "$39.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I273:31743;219:22595",
+              "text": "33% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I273:31743;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 215,
+          "parent": "273:31741",
+          "parentH": 992,
+          "children": 2
+        },
+        {
+          "id": "273:31744",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I273:31744;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I273:31744;219:22592",
+              "text": "Set de 2 maceteros Himba",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I273:31744;219:22593",
+              "text": "$14.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I273:31744;219:22595",
+              "text": "53% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I273:31744;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 504,
+          "parent": "273:31741",
+          "parentH": 992,
+          "children": 2
+        },
+        {
+          "id": "273:31747",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I273:31747;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I273:31747;219:22592",
+              "text": "Taladro percutor Bosch 18 V",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I273:31747;219:22593",
+              "text": "$94.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I273:31747;219:22595",
+              "text": "41% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I273:31747;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "273:31746",
+          "parentH": 1062,
+          "children": 2
+        },
+        {
+          "id": "273:31748",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I273:31748;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I273:31748;219:22592",
+              "text": "Kit de herramientas Bauker 39 piezas",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I273:31748;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I273:31748;219:22595",
+              "text": "44% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I273:31748;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 289,
+          "parent": "273:31746",
+          "parentH": 1062,
+          "children": 2
+        }
+      ]
+    },
+    {
+      "id": "291:3206",
+      "w": 402,
+      "h": 874,
+      "root": "291:3206",
+      "rootType": "FRAME",
+      "descendants": 334,
+      "cards": [
+        {
+          "id": "291:3330",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I291:3330;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I291:3330;219:22592",
+              "text": "Silla Windsor de madera",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I291:3330;219:22593",
+              "text": "$39.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I291:3330;219:22595",
+              "text": "33% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I291:3330;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 0,
+          "parent": "291:3329",
+          "parentH": 273,
+          "children": 2
+        },
+        {
+          "id": "291:3331",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "23% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Mesa lateral Bruges blanca"
+          },
+          "photo": {
+            "id": "I291:3331;219:22581",
+            "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I291:3331;219:22592",
+              "text": "Mesa lateral Bruges blanca",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I291:3331;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I291:3331;219:22595",
+              "text": "23% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I291:3331;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 199,
+          "y": 0,
+          "parent": "291:3329",
+          "parentH": 273,
+          "children": 2
+        },
+        {
+          "id": "291:3339",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Lámpara de mesa Ankara 40 cm"
+          },
+          "photo": {
+            "id": "I291:3339;219:22581",
+            "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I291:3339;219:22592",
+              "text": "Lámpara de mesa Ankara 40 cm",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I291:3339;219:22593",
+              "text": "$9.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I291:3339;219:22595",
+              "text": "44% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I291:3339;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 222,
+          "parent": "291:3337",
+          "parentH": 717,
+          "children": 2
+        },
+        {
+          "id": "291:3342",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "25% OFF",
+            "Precio": "$29.990",
+            "Nombre": "Mesa auxiliar Rio natural y negro"
+          },
+          "photo": {
+            "id": "I291:3342;219:22581",
+            "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I291:3342;219:22592",
+              "text": "Mesa auxiliar Rio natural y negro",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 34
+            },
+            {
+              "id": "I291:3342;219:22593",
+              "text": "$29.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I291:3342;219:22595",
+              "text": "25% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I291:3342;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 290,
+          "x": 0,
+          "y": 0,
+          "parent": "291:3341",
+          "parentH": 1025,
+          "children": 2
+        },
+        {
+          "id": "636:2811",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$11.990",
+            "Nombre": "Lámpara Touch Harlow 38 cm"
+          },
+          "photo": {
+            "id": "I636:2811;219:22581",
+            "hash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "texts": [
+            {
+              "id": "I636:2811;219:22592",
+              "text": "Lámpara Touch Harlow 38 cm",
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "w": 171,
+              "h": 17
+            },
+            {
+              "id": "I636:2811;219:22593",
+              "text": "$11.990",
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "w": 171,
+              "h": 20
+            },
+            {
+              "id": "I636:2811;219:22595",
+              "text": "33% OFF",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 46,
+              "h": 14
+            },
+            {
+              "id": "I636:2811;219:22659;219:22578",
+              "text": "Agregar",
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "w": 53,
+              "h": 20
+            }
+          ],
+          "w": 187,
+          "h": 273,
+          "x": 0,
+          "y": 752,
+          "parent": "291:3341",
+          "parentH": 1025,
+          "children": 2
+        }
+      ]
+    }
+  ],
+  "status": "intermediate_invalidated",
+  "supersededBy": "homes-final-cards-2026-11-30-v33.json",
+  "note": "Lectura intermedia anterior al cierre; no representa el estado final comprobado."
+}

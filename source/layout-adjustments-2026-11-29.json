@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-29",
+  "scope": [
+    "Hover de títulos en slide 8",
+    "Prototipo completo al alto disponible",
+    "Slide 16 alineada a la izquierda y sin pausa"
+  ],
+  "hover": {
+    "observed": true,
+    "color": "rgb(0, 87, 168)",
+    "underline": "2px",
+    "cursor": "pointer"
+  },
+  "fitChecks": [
+    {
+      "viewport": [
+        1175,
+        714
+      ],
+      "phoneTop": 16,
+      "phoneBottom": 698,
+      "pageHeight": 714
+    },
+    {
+      "viewport": [
+        1024,
+        500
+      ],
+      "phoneTop": 16,
+      "phoneBottom": 484,
+      "pageHeight": 500
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "phoneTop": 246.2265625,
+      "phoneBottom": 836,
+      "pageHeight": 844
+    }
+  ],
+  "embedded": {
+    "viewport": [
+      1175,
+      714
+    ],
+    "containerTop": 101.5,
+    "containerBottom": 615.5,
+    "height": 514,
+    "width": 236.4140625,
+    "fullPhoneVisible": true
+  },
+  "scenarioAlignment": [
+    {
+      "screenLeft": 70.5,
+      "textLeft": 70.5
+    },
+    {
+      "screenLeft": 336,
+      "textLeft": 336
+    },
+    {
+      "screenLeft": 601.5,
+      "textLeft": 601.5
+    },
+    {
+      "screenLeft": 867,
+      "textLeft": 867
+    }
+  ],
+  "pauseButtons": 0,
+  "figmaEdited": false
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-29",
+  "reported": "Presentación vacía en Chrome: solo cabecera y pie",
+  "observedError": "TypeError: Cannot read properties of null (reading addEventListener) at presentation.js:48:449",
+  "cause": "Chrome cargó la versión anterior de presentation.js, que aún enlazaba el botón Atajos retirado.",
+  "change": [
+    "Parámetro de versión en JS/CSS de index, prototipo y notas",
+    "Cache-Control: no-store y GET sin validación por If-Modified-Since/If-None-Match en servidor local",
+    "Servidor reiniciado en 127.0.0.1:4173"
+  ],
+  "verified": [
+    "Pestaña real de Chrome recargada con portada 1 / 18 visible",
+    "Siguiente abre Objetivos del ejercicio y Anterior vuelve a portada",
+    "Acceso Ver prototipo muestra pantalla de ingreso vigente",
+    "Solicitud condicional recibe HTTP 200 y no-store"
+  ],
+  "pdf": "Sin cambios visuales: se conserva el PDF de 18 páginas."
+}

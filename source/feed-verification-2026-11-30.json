@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-30",
+  "version": "v21",
+  "origin": "Pedido de Isabel: segunda publicidad sobre el primer pin, producto extra al final y catálogo real sin repeticiones, con videos según los intereses.",
+  "scope": "Prototipo HTML local",
+  "catalog": {
+    "products": 15,
+    "uniqueSku": 15,
+    "source": "source/catalog-products-2026-11-30.json",
+    "images": "assets/products/",
+    "pricing": "Precios públicos de internet sin condición CMR, observados el 30/11/2026. Se retiran las rebajas ficticias específicas de Black Friday; badges del catálogo o Precio online."
+  },
+  "media": {
+    "distinctClips": 6,
+    "distinctPosters": 6,
+    "source": "source/feed-media-2026-11-30.json",
+    "poster": "Fotograma del mismo clip a 0,5 s; los seis archivos MP4 se decodificaron localmente.",
+    "license": "https://www.pexels.com/license/",
+    "simulatedAds": true,
+    "autoplay": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "pauseOffscreen": true
+  },
+  "layout": {
+    "regularProfiles": "Dos visitados y tres productos en el feed; cinco SKU distintos por Home y quince distintos entre los tres perfiles.",
+    "firstColumn": [
+      "Publicidad nueva",
+      "Primer pin existente",
+      "Producto",
+      "Segundo pin existente"
+    ],
+    "secondColumn": [
+      "Producto",
+      "Tercer pin existente",
+      "Segunda publicidad",
+      "Producto nuevo"
+    ],
+    "blackFriday": "Dos visitados y cuatro productos distintos en el feed; dos videos correspondientes a los intereses de Diego, junto a las cards comerciales existentes."
+  },
+  "browser": {
+    "tool": "CUA en Chrome real",
+    "desktopViewport": [
+      1309,
+      656
+    ],
+    "mobileViewport": [
+      390,
+      844
+    ],
+    "cases": [
+      {
+        "name": "Diseño y decoración",
+        "productCards": 5,
+        "unique": true,
+        "topics": [
+          "Cocina",
+          "Decoración"
+        ],
+        "brokenImages": []
+      },
+      {
+        "name": "Compras cotidianas",
+        "productCards": 5,
+        "unique": true,
+        "topics": [
+          "Organización",
+          "Jardín"
+        ],
+        "brokenImages": []
+      },
+      {
+        "name": "Construcción y oficio",
+        "productCards": 5,
+        "unique": true,
+        "topics": [
+          "Herramientas",
+          "Terminaciones"
+        ],
+        "brokenImages": []
+      },
+      {
+        "name": "Black Friday",
+        "productCards": 6,
+        "unique": true,
+        "topics": [
+          "Organización",
+          "Jardín"
+        ],
+        "brokenImages": []
+      },
+      {
+        "name": "Modo Tienda · Home",
+        "productCards": 5,
+        "unique": true,
+        "topics": [
+          "Cocina",
+          "Decoración"
+        ],
+        "brokenImages": []
+      },
+      {
+        "name": "Primer ingreso como invitado",
+        "productCards": 3,
+        "unique": true,
+        "topics": [
+          "Organización",
+          "Jardín"
+        ],
+        "brokenImages": []
+      }
+    ],
+    "playbackObserved": [
+      {
+        "clip": "deco-kitchen",
+        "time": 2.5569,
+        "pausedAfterLeavingView": true
+      },
+      {
+        "clip": "interior-living",
+        "time": 0.007502,
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "clip": "pro-drilling",
+        "time": 0.0169,
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "clip": "general-organization",
+        "time": 8.7819,
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "clip": "general-garden",
+        "time": 0.013,
+        "paused": false,
+        "readyState": 4
+      }
+    ],
+    "videoBoxes": [
+      187,
+      168
+    ],
+    "phoneMobile": {
+      "x": 59.3672,
+      "y": 246.2266,
+      "width": 271.2688,
+      "height": 589.7734,
+      "insideViewport": true
+    },
+    "horizontalOverflowMobile": false,
+    "consoleWarnings": [],
+    "consoleErrors": []
+  },
+  "preserved": {
+    "figmaEdited": false,
+    "slidesAndPdfHashesEqualV20": true,
+    "files": [
+      "index.html",
+      "slides-data.js",
+      "presentation.js",
+      "storytelling.css",
+      "notas.html",
+      "Presentacion-Sodimac.pdf"
+    ],
+    "scope": "Se conserva el diseño de componentes, headers, navbar, accesos y ficha de Modo Tienda. Los medios y el contenido del feed son el override HTML pedido por Isabel."
+  },
+  "detector": {
+    "findings": 0,
+    "report": "review/feed-20261130-v21/detector.json"
+  },
+  "reviewAssets": [
+    "review/feed-20261130-v21/productos.png",
+    "review/feed-20261130-v21/videos.png"
+  ],
+  "cacheVersion": "20261130-21",
+  "delivery": "Local, sin publicación."
+}

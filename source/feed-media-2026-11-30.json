@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Publicidades distintas simuladas según los intereses, sin atribuir campañas o respaldos reales de Sodimac.",
+  "media": [
+    {
+      "id": "deco-kitchen",
+      "file": "assets/videos/deco-kitchen.mp4",
+      "poster": "assets/videos/deco-kitchen.jpg",
+      "topic": "Cocina",
+      "author": "Amar Preciado",
+      "source": "https://www.pexels.com/video/kitchen-interior-design-16435497/",
+      "downloadSource": "https://videos.pexels.com/video-files/16435497/16435497-hd_1920_1080_60fps.mp4",
+      "license": "https://www.pexels.com/license/",
+      "date": "2026-11-30",
+      "duration": 4.13,
+      "dimensions": [
+        640,
+        360
+      ],
+      "fps": 30.0,
+      "codec": "h264",
+      "bytes": 112781,
+      "sha256": "635ed48c0d0365d3c47793c4e489fbf31f97357441ead2361372f71bd3378778",
+      "posterSource": "Fotograma de este mismo archivo a 0,5 s; generado localmente.",
+      "processing": "Recompresión H.264 sin audio a 30 fps y máximo 10 s."
+    },
+    {
+      "id": "deco-living",
+      "file": "assets/videos/interior-living.mp4",
+      "poster": "assets/videos/deco-living.jpg",
+      "topic": "Decoración",
+      "author": "Charlotte May",
+      "source": "https://www.pexels.com/video/inside-view-of-a-living-room-5824195/",
+      "downloadSource": "https://www.pexels.com/download/video/5824195/?fps=23.98&h=360&w=640",
+      "license": "https://www.pexels.com/license/",
+      "date": "2026-11-30",
+      "duration": 11.03,
+      "dimensions": [
+        640,
+        360
+      ],
+      "fps": 23.98,
+      "codec": "h264",
+      "bytes": 885446,
+      "sha256": "050c42cb75363e27dfe9a57c3bde7f0da6b26a31ca4c57d45bccff84a7e7160c",
+      "posterSource": "Fotograma de este mismo archivo a 0,5 s; generado localmente.",
+      "processing": "Archivo SD original; reproducción silenciada en el prototipo."
+    },
+    {
+      "id": "general-organization",
+      "file": "assets/videos/general-organization.mp4",
+      "poster": "assets/videos/general-organization.jpg",
+      "topic": "Organización",
+      "author": "Ron Lach",
+      "source": "https://www.pexels.com/video/a-person-organizing-the-kitchen-countertop-10568458/",
+      "downloadSource": "https://videos.pexels.com/video-files/10568458/10568458-sd_640_338_25fps.mp4",
+      "license": "https://www.pexels.com/license/",
+      "date": "2026-11-30",
+      "duration": 19.48,
+      "dimensions": [
+        640,
+        338
+      ],
+      "fps": 25.0,
+      "codec": "h264",
+      "bytes": 1227627,
+      "sha256": "b04bff88b09cc51c1c05b93e9f423d13c33a7d74de4ee4f4e18466118296955e",
+      "posterSource": "Fotograma de este mismo archivo a 0,5 s; generado localmente.",
+      "processing": "Archivo SD original; reproducción silenciada en el prototipo."
+    },
+    {
+      "id": "general-garden",
+      "file": "assets/videos/general-garden.mp4",
+      "poster": "assets/videos/general-garden.jpg",
+      "topic": "Jardín",
+      "author": "Artem Podrez",
+      "source": "https://www.pexels.com/video/a-person-watering-indoor-plant-7242522/",
+      "downloadSource": "https://videos.pexels.com/video-files/7242522/7242522-sd_640_360_30fps.mp4",
+      "license": "https://www.pexels.com/license/",
+      "date": "2026-11-30",
+      "duration": 11.0,
+      "dimensions": [
+        640,
+        360
+      ],
+      "fps": 30.0,
+      "codec": "h264",
+      "bytes": 375297,
+      "sha256": "3883af2bdda48b7ee5accdbf50847b5bc5782f30b1a6a527fb56bf016e240fa1",
+      "posterSource": "Fotograma de este mismo archivo a 0,5 s; generado localmente.",
+      "processing": "Archivo SD original; reproducción silenciada en el prototipo."
+    },
+    {
+      "id": "pro-drilling",
+      "file": "assets/videos/pro-drilling.mp4",
+      "poster": "assets/videos/pro-drilling.jpg",
+      "topic": "Herramientas",
+      "author": "Daniel Maurício Bertoli",
+      "source": "https://www.pexels.com/video/close-up-of-drill-inserting-screw-into-wood-29254282/",
+      "downloadSource": "https://videos.pexels.com/video-files/29254282/12622117_2160_3840_60fps.mp4",
+      "license": "https://www.pexels.com/license/",
+      "date": "2026-11-30",
+      "duration": 7.13,
+      "dimensions": [
+        360,
+        640
+      ],
+      "fps": 30.0,
+      "codec": "h264",
+      "bytes": 184877,
+      "sha256": "c2eba192dc67ab3beb2f73eb684b7b78ea9c5d508d2659fb9153599c0accf0dc",
+      "posterSource": "Fotograma de este mismo archivo a 0,5 s; generado localmente.",
+      "processing": "Recompresión H.264 sin audio a 30 fps y máximo 10 s."
+    },
+    {
+      "id": "pro-painting",
+      "file": "assets/videos/pro-painting.mp4",
+      "poster": "assets/videos/pro-painting.jpg",
+      "topic": "Terminaciones",
+      "author": "Tima Miroshnichenko",
+      "source": "https://www.pexels.com/video/person-painting-a-wall-6473947/",
+      "downloadSource": "https://videos.pexels.com/video-files/6473947/6473947-sd_640_360_25fps.mp4",
+      "license": "https://www.pexels.com/license/",
+      "date": "2026-11-30",
+      "duration": 20.92,
+      "dimensions": [
+        640,
+        360
+      ],
+      "fps": 25.0,
+      "codec": "h264",
+      "bytes": 1357957,
+      "sha256": "dd19d8c49e04d24ea8aa20ec8981a16e274d72ea8d385362feab2dddf255c4eb",
+      "posterSource": "Fotograma de este mismo archivo a 0,5 s; generado localmente.",
+      "processing": "Archivo SD original; reproducción silenciada en el prototipo."
+    }
+  ]
+}

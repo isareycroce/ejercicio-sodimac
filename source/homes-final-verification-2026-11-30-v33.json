@@ -1,0 +1,1017 @@
+{
+  "screens": [
+    {
+      "id": "223:120",
+      "w": 402,
+      "h": 2168,
+      "root": "223:120",
+      "rootType": "FRAME",
+      "cards": [
+        {
+          "id": "648:1378",
+          "name": "Producto / Silla Windsor de madera",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I648:1378;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "648:1379",
+          "name": "Producto / Mesa lateral Bruges blanca",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "23% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Mesa lateral Bruges blanca"
+          },
+          "photo": {
+            "id": "I648:1379;219:22581",
+            "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "648:1391",
+          "name": "Producto / Lámpara de mesa Ankara 40 cm",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Lámpara de mesa Ankara 40 cm"
+          },
+          "photo": {
+            "id": "I648:1391;219:22581",
+            "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:1394",
+          "name": "Producto / Mesa auxiliar Rio natural y negro",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "25% OFF",
+            "Precio": "$29.990",
+            "Nombre": "Mesa auxiliar Rio natural y negro"
+          },
+          "photo": {
+            "id": "I648:1394;219:22581",
+            "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:1397",
+          "name": "Producto / Lámpara Touch Harlow 38 cm",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Nombre": "Lámpara Touch Harlow 38 cm",
+            "Precio": "$11.990",
+            "Beneficio": "33% OFF"
+          },
+          "fonts": [],
+          "w": 187,
+          "h": 290
+        }
+      ],
+      "descendants": 317
+    },
+    {
+      "id": "223:735",
+      "w": 402,
+      "h": 2168,
+      "root": "223:735",
+      "rootType": "FRAME",
+      "cards": [
+        {
+          "id": "648:2302",
+          "name": "Producto / Caja organizadora Wenco 45 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I648:2302;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:2303",
+          "name": "Producto / Baúl organizador Wenco 100 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I648:2303;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:2315",
+          "name": "Producto / Cajonera organizadora 11 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "Precio online",
+            "Precio": "$24.990",
+            "Nombre": "Cajonera organizadora 11 L"
+          },
+          "photo": {
+            "id": "I648:2315;219:22581",
+            "hash": "7c0189794e5c8f6f2f1b16815b83715802a923e0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "648:2318",
+          "name": "Producto / Set de 2 maceteros Himba",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I648:2318;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "648:2321",
+          "name": "Producto / Canasto de mimbre 34 × 34 cm",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Nombre": "Canasto de mimbre 34 × 34 cm",
+            "Precio": "$14.990",
+            "Beneficio": "60% OFF"
+          },
+          "fonts": [],
+          "w": 187,
+          "h": 290
+        }
+      ],
+      "descendants": 317
+    },
+    {
+      "id": "223:1277",
+      "w": 402,
+      "h": 2185,
+      "root": "223:1277",
+      "rootType": "FRAME",
+      "cards": [
+        {
+          "id": "648:3226",
+          "name": "Producto / Taladro percutor Bosch 18 V",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I648:3226;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "648:3227",
+          "name": "Producto / Kit de herramientas Bauker 39 piezas",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I648:3227;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:3239",
+          "name": "Producto / Cortadora de revestimientos 60 cm",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "Precio online",
+            "Precio": "$59.052",
+            "Nombre": "Cortadora de revestimientos 60 cm"
+          },
+          "photo": {
+            "id": "I648:3239;219:22581",
+            "hash": "cdb6e9ec6d71b1345379887d75d01ae43051a9da",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:3242",
+          "name": "Producto / Cuñas niveladoras 100 unidades",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "46% OFF",
+            "Precio": "$2.990",
+            "Nombre": "Cuñas niveladoras 100 unidades"
+          },
+          "photo": {
+            "id": "I648:3242;219:22581",
+            "hash": "12b5fea579f60124a25a1fa8016d790036b368a4",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "648:3245",
+          "name": "Producto / Set de herramientas Bauker 250 piezas",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Nombre": "Set de herramientas Bauker 250 piezas",
+            "Precio": "$57.990",
+            "Beneficio": "Precio online"
+          },
+          "fonts": [],
+          "w": 187,
+          "h": 290
+        }
+      ],
+      "descendants": 317
+    },
+    {
+      "id": "223:1819",
+      "w": 402,
+      "h": 2611,
+      "root": "223:1820",
+      "rootType": "INSTANCE",
+      "cards": [
+        {
+          "id": "I223:1820;222:24257",
+          "name": "Producto / Caja organizadora Wenco 45 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I223:1820;222:24257;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "I223:1820;222:24279",
+          "name": "Producto / Baúl organizador Wenco 100 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I223:1820;222:24279;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "I223:1820;222:24301",
+          "name": "Producto / Silla Windsor de madera",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I223:1820;222:24301;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "I223:1820;222:24345",
+          "name": "Producto / Set de 2 maceteros Himba",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I223:1820;222:24345;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "I223:1820;222:24323",
+          "name": "Producto / Taladro percutor Bosch 18 V",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I223:1820;222:24323;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "I223:1820;222:24367",
+          "name": "Producto / Kit de herramientas Bauker 39 piezas",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I223:1820;222:24367;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        }
+      ],
+      "descendants": 363
+    },
+    {
+      "id": "235:2564",
+      "w": 402,
+      "h": 2611,
+      "root": "235:2564",
+      "rootType": "FRAME",
+      "cards": [
+        {
+          "id": "254:30837",
+          "name": "Producto / Caja organizadora Wenco 45 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I254:30837;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "254:30838",
+          "name": "Producto / Baúl organizador Wenco 100 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I254:30838;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "254:30851",
+          "name": "Producto / Silla Windsor de madera",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I254:30851;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "254:30852",
+          "name": "Producto / Set de 2 maceteros Himba",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I254:30852;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "254:30855",
+          "name": "Producto / Taladro percutor Bosch 18 V",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I254:30855;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "254:30856",
+          "name": "Producto / Kit de herramientas Bauker 39 piezas",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I254:30856;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        }
+      ],
+      "descendants": 390
+    },
+    {
+      "id": "273:31225",
+      "w": 402,
+      "h": 2611,
+      "root": "273:31225",
+      "rootType": "FRAME",
+      "cards": [
+        {
+          "id": "273:31729",
+          "name": "Producto / Caja organizadora Wenco 45 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "45% OFF",
+            "Precio": "$5.990",
+            "Nombre": "Caja organizadora Wenco 45 L"
+          },
+          "photo": {
+            "id": "I273:31729;219:22581",
+            "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "273:31730",
+          "name": "Producto / Baúl organizador Wenco 100 L",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "40% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Baúl organizador Wenco 100 L"
+          },
+          "photo": {
+            "id": "I273:31730;219:22581",
+            "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "273:31743",
+          "name": "Producto / Silla Windsor de madera",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I273:31743;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "273:31744",
+          "name": "Producto / Set de 2 maceteros Himba",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "53% OFF",
+            "Precio": "$14.990",
+            "Nombre": "Set de 2 maceteros Himba"
+          },
+          "photo": {
+            "id": "I273:31744;219:22581",
+            "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "273:31747",
+          "name": "Producto / Taladro percutor Bosch 18 V",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "41% OFF",
+            "Precio": "$94.990",
+            "Nombre": "Taladro percutor Bosch 18 V"
+          },
+          "photo": {
+            "id": "I273:31747;219:22581",
+            "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "273:31748",
+          "name": "Producto / Kit de herramientas Bauker 39 piezas",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Kit de herramientas Bauker 39 piezas"
+          },
+          "photo": {
+            "id": "I273:31748;219:22581",
+            "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        }
+      ],
+      "descendants": 388
+    },
+    {
+      "id": "291:3206",
+      "w": 402,
+      "h": 874,
+      "root": "291:3206",
+      "rootType": "FRAME",
+      "cards": [
+        {
+          "id": "291:3330",
+          "name": "Producto / Silla Windsor de madera",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$39.990",
+            "Nombre": "Silla Windsor de madera"
+          },
+          "photo": {
+            "id": "I291:3330;219:22581",
+            "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "291:3331",
+          "name": "Producto / Mesa lateral Bruges blanca",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "23% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Mesa lateral Bruges blanca"
+          },
+          "photo": {
+            "id": "I291:3331;219:22581",
+            "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        },
+        {
+          "id": "291:3339",
+          "name": "Producto / Lámpara de mesa Ankara 40 cm",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "44% OFF",
+            "Precio": "$9.990",
+            "Nombre": "Lámpara de mesa Ankara 40 cm"
+          },
+          "photo": {
+            "id": "I291:3339;219:22581",
+            "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "291:3342",
+          "name": "Producto / Mesa auxiliar Rio natural y negro",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "25% OFF",
+            "Precio": "$29.990",
+            "Nombre": "Mesa auxiliar Rio natural y negro"
+          },
+          "photo": {
+            "id": "I291:3342;219:22581",
+            "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 290
+        },
+        {
+          "id": "636:2811",
+          "name": "Producto / Lámpara Touch Harlow 38 cm",
+          "main": "219:22579",
+          "props": {
+            "Mostrar beneficio": true,
+            "Beneficio": "33% OFF",
+            "Precio": "$11.990",
+            "Nombre": "Lámpara Touch Harlow 38 cm"
+          },
+          "photo": {
+            "id": "I636:2811;219:22581",
+            "hash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835",
+            "w": 171,
+            "h": 128,
+            "scale": "FIT"
+          },
+          "fonts": [
+            "Lato"
+          ],
+          "w": 187,
+          "h": 273
+        }
+      ],
+      "descendants": 334
+    }
+  ],
+  "images": [
+    {
+      "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+      "size": {
+        "width": 767,
+        "height": 768
+      }
+    },
+    {
+      "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "7c0189794e5c8f6f2f1b16815b83715802a923e0",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "cdb6e9ec6d71b1345379887d75d01ae43051a9da",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "12b5fea579f60124a25a1fa8016d790036b368a4",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    }
+  ],
+  "status": "intermediate_invalidated",
+  "supersededBy": "homes-final-cards-2026-11-30-v33.json",
+  "note": "Lectura intermedia anterior al cierre; no representa el estado final comprobado."
+}

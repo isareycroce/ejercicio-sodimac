@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-30",
+  "version": "v24",
+  "requests": [
+    "Ocultar Notas en la presentación.",
+    "Ocultar el acceso inicial del selector del prototipo y añadir la persona a cada CTA de caso."
+  ],
+  "changes": {
+    "notes": "Botón notes-toggle con hidden; fuera de vista, foco y árbol accesible. Contenido y atajo N conservados.",
+    "initialAccess": "Primer ingreso no se renderiza en el selector. Inicio y Reiniciar recorrido conservados.",
+    "casePeople": {
+      "deco": "Camila",
+      "general": "Diego",
+      "pro": "Matías",
+      "bf": "Diego",
+      "store": "Camila",
+      "store-home": "Camila"
+    }
+  },
+  "peopleSource": "slides-data.js, slide Cuatro escenarios de personalización; Modo Tienda ya usa profile deco de Camila en chooseCase.",
+  "browser": "In-app browser, localhost:4173",
+  "caseChecks": [
+    {
+      "caseCount": 6,
+      "initialCaseCount": 0,
+      "label": "Camila · Diseño y decoración",
+      "overflow": false,
+      "screen": "home",
+      "source": "223:120"
+    },
+    {
+      "caseCount": 6,
+      "initialCaseCount": 0,
+      "label": "Diego · Compras cotidianas",
+      "overflow": false,
+      "screen": "home",
+      "source": "223:735"
+    },
+    {
+      "caseCount": 6,
+      "initialCaseCount": 0,
+      "label": "Matías · Construcción y oficio",
+      "overflow": false,
+      "screen": "home",
+      "source": "223:1277"
+    },
+    {
+      "caseCount": 6,
+      "initialCaseCount": 0,
+      "label": "Diego · Black Friday",
+      "overflow": false,
+      "screen": "home",
+      "source": "273:31225"
+    },
+    {
+      "caseCount": 6,
+      "initialCaseCount": 0,
+      "label": "Camila · Modo Tienda · Push",
+      "overflow": false,
+      "screen": "store-push",
+      "source": "291:3177"
+    },
+    {
+      "caseCount": 6,
+      "initialCaseCount": 0,
+      "label": "Camila · Modo Tienda · Home",
+      "overflow": false,
+      "screen": "store-home",
+      "source": "291:3206"
+    }
+  ],
+  "notesCheck": {
+    "hidden": true,
+    "computedDisplay": "none",
+    "inAccessibilityTree": false
+  },
+  "responsive": {
+    "desktop": [
+      1200,
+      800
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "horizontalOverflow": false
+  },
+  "observedConsoleWarnings": 0,
+  "observedConsoleErrors": 0,
+  "javascriptSyntax": "passed",
+  "screenshots": [
+    "review/notes-hidden-20261130-v24/portada-sin-notas.jpg",
+    "review/notes-hidden-20261130-v24/prototipo-casos-personas.jpg",
+    "review/notes-hidden-20261130-v24/prototipo-casos-movil.jpg"
+  ],
+  "baseline": "v23 ZIP before repack",
+  "changedExistingFiles": [
+    "README.md",
+    "index.html",
+    "prototipo.html",
+    "prototype.js"
+  ],
+  "prototypeOnlyCaseLabelsAndStartFilterChanged": true,
+  "unchangedFileCount": 207,
+  "unchangedCriticalHashes": {
+    "presentation.js": "49fea60064074166080818bcfab2c213920cc390491e8c7220f625622eb8ed47",
+    "presentation.css": "38ca3b3e7b95cbcb32568d6f0f2e608f6e6728f28d626fb867b009375e6c138e",
+    "storytelling.css": "8dfe83ccc79d3e44e0f50b3d4e8b2b2d8240c41fcb0feae28e289fb13f5107a2",
+    "slides-data.js": "0030dc34806da8ba9ecf38314fec15c0d0a4ebd45b5d91f20e8163e272e94c47",
+    "Presentacion-Sodimac.pdf": "57852a2edfb5096abaf29fe52a1486ba078ced9f98d980f18c43ad49cf02883b",
+    "prototype.css": "269b27039b1dcfb30ee52fa283da51bade647dfdf2a945977ffa24fbd445e1b6",
+    "prototype-current.css": "38abf3b35d4da9b1675e0be66f5632555f4ca75d132efc8188d67ea94f0702f7",
+    "notas.html": "5aa98022c33c51a7f8f8d795441d7125bd2d31736f49c687ead993c7382b55c0"
+  },
+  "cacheVersion": "20261130-24",
+  "figmaModified": false,
+  "pdfRegenerated": false,
+  "scope": "Solo controles del marco de presentación y demostración; sin cambios de pantallas, feeds, recorridos ni PDF."
+}

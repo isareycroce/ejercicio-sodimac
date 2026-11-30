@@ -1,0 +1,2935 @@
+{
+  "homes": [
+    {
+      "id": "223:120",
+      "name": "05 A · Home · Diseño y decoración",
+      "w": 402,
+      "h": 2151,
+      "root": "223:121",
+      "main": {
+        "id": "222:22616",
+        "name": "Final/Home/deco"
+      },
+      "cards": [
+        {
+          "id": "I223:121;222:23782",
+          "name": "Producto / Silla Windsor de madera",
+          "parent": "I223:121;222:22701",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:121;222:23804",
+          "name": "Producto / Mesa lateral Bruges blanca",
+          "parent": "I223:121;222:22701",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:121;222:23826",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "I223:121;222:22751",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "I223:121;222:23848",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "I223:121;222:22774",
+          "parentName": "Columna derecha"
+        }
+      ]
+    },
+    {
+      "id": "223:735",
+      "name": "05 B · Home · Compras cotidianas",
+      "w": 402,
+      "h": 2129,
+      "root": "223:736",
+      "main": {
+        "id": "222:22830",
+        "name": "Final/Home/general"
+      },
+      "cards": [
+        {
+          "id": "I223:736;222:23937",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "I223:736;222:22915",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:736;222:23959",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "I223:736;222:22915",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:736;222:23981",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "I223:736;222:22965",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "I223:736;222:24003",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "I223:736;222:22988",
+          "parentName": "Columna derecha"
+        }
+      ]
+    },
+    {
+      "id": "223:1277",
+      "name": "05 C · Home · Construcción y oficio",
+      "w": 402,
+      "h": 2129,
+      "root": "223:1278",
+      "main": {
+        "id": "222:23044",
+        "name": "Final/Home/pro"
+      },
+      "cards": [
+        {
+          "id": "I223:1278;222:24097",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "I223:1278;222:23129",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:1278;222:24119",
+          "name": "Producto / Organizador 15 espacios",
+          "parent": "I223:1278;222:23129",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:1278;222:24141",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "I223:1278;222:23179",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "I223:1278;222:24163",
+          "name": "Producto / Organizador 15 espacios",
+          "parent": "I223:1278;222:23202",
+          "parentName": "Columna derecha"
+        }
+      ]
+    },
+    {
+      "id": "223:1819",
+      "name": "05 D · Home · Black Friday",
+      "w": 402,
+      "h": 2577,
+      "root": "223:1820",
+      "main": {
+        "id": "222:23258",
+        "name": "Final/Home/bf"
+      },
+      "cards": [
+        {
+          "id": "I223:1820;222:24257",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "I223:1820;222:23343",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:1820;222:24279",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "I223:1820;222:23343",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "I223:1820;222:24301",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "I223:1820;222:23393",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "I223:1820;222:24345",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "I223:1820;222:23393",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "I223:1820;222:24323",
+          "name": "Producto / Organizador 15 espacios",
+          "parent": "I223:1820;222:23416",
+          "parentName": "Columna derecha"
+        },
+        {
+          "id": "I223:1820;222:24367",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "I223:1820;222:23416",
+          "parentName": "Columna derecha"
+        }
+      ]
+    },
+    {
+      "id": "235:2564",
+      "name": "Black Friday · Modo oscuro completo",
+      "w": 402,
+      "h": 2577,
+      "root": "235:2564",
+      "main": null,
+      "cards": [
+        {
+          "id": "254:30837",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "254:30836",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "254:30838",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "254:30836",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "254:30851",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "254:30849",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "254:30852",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "254:30849",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "254:30855",
+          "name": "Producto / Organizador 15 espacios",
+          "parent": "254:30854",
+          "parentName": "Columna derecha"
+        },
+        {
+          "id": "254:30856",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "254:30854",
+          "parentName": "Columna derecha"
+        }
+      ]
+    },
+    {
+      "id": "273:31225",
+      "name": "Black Friday · Header y footer oscuros",
+      "w": 402,
+      "h": 2577,
+      "root": "273:31225",
+      "main": null,
+      "cards": [
+        {
+          "id": "273:31729",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "273:31728",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "273:31730",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "273:31728",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "273:31743",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "273:31741",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "273:31744",
+          "name": "Producto / Caja organizadora 61 L",
+          "parent": "273:31741",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "273:31747",
+          "name": "Producto / Organizador 15 espacios",
+          "parent": "273:31746",
+          "parentName": "Columna derecha"
+        },
+        {
+          "id": "273:31748",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "parent": "273:31746",
+          "parentName": "Columna derecha"
+        }
+      ]
+    },
+    {
+      "id": "291:3206",
+      "name": "Modo Tienda · Banner fijo en Home",
+      "w": 402,
+      "h": 874,
+      "root": "291:3206",
+      "main": null,
+      "cards": [
+        {
+          "id": "291:3330",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "291:3329",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "291:3331",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "291:3329",
+          "parentName": "Productos visitados"
+        },
+        {
+          "id": "291:3339",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "291:3337",
+          "parentName": "Columna izquierda"
+        },
+        {
+          "id": "291:3342",
+          "name": "Producto / Silla Wishbone de madera",
+          "parent": "291:3341",
+          "parentName": "Columna derecha"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "223:120",
+      "cards": [
+        {
+          "id": "I223:121;222:23782",
+          "name": "Producto / Silla Windsor de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "33% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$39.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Windsor de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:121;222:23782;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Windsor de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23782;219:22593",
+              "name": "$59.990",
+              "text": "$39.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23782;219:22595",
+              "name": "Oferta",
+              "text": "33% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23782;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:121;222:23804",
+          "name": "Producto / Mesa lateral Bruges blanca",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "23% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$9.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Mesa lateral Bruges blanca"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:121;222:23804;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Mesa lateral Bruges blanca",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23804;219:22593",
+              "name": "$59.990",
+              "text": "$9.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23804;219:22595",
+              "name": "Oferta",
+              "text": "23% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23804;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:121;222:23826",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "50% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$59.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:121;222:23826;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23826;219:22593",
+              "name": "$59.990",
+              "text": "$59.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23826;219:22595",
+              "name": "Oferta",
+              "text": "50% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23826;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:121;222:23848",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "50% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$59.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:121;222:23848;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23848;219:22593",
+              "name": "$59.990",
+              "text": "$59.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23848;219:22595",
+              "name": "Oferta",
+              "text": "50% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:121;222:23848;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "223:735",
+      "cards": [
+        {
+          "id": "I223:736;222:23937",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 251,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$9.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:736;222:23937;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:23937;219:22593",
+              "name": "$59.990",
+              "text": "$9.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:23937;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:736;222:23959",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 251,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$129.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:736;222:23959;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:23959;219:22593",
+              "name": "$59.990",
+              "text": "$129.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:23959;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:736;222:23981",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 251,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$9.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:736;222:23981;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:23981;219:22593",
+              "name": "$59.990",
+              "text": "$9.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:23981;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:736;222:24003",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "19% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$129.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:736;222:24003;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:24003;219:22593",
+              "name": "$59.990",
+              "text": "$129.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:736;222:24003;219:22595",
+              "name": "Oferta",
+              "text": "19% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:736;222:24003;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "223:1277",
+      "cards": [
+        {
+          "id": "I223:1278;222:24097",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 251,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$129.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1278;222:24097;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24097;219:22593",
+              "name": "$59.990",
+              "text": "$129.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24097;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1278;222:24119",
+          "name": "Producto / Organizador 15 espacios",
+          "w": 187,
+          "h": 251,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$14.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Organizador 15 espacios"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1278;222:24119;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Organizador 15 espacios",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24119;219:22593",
+              "name": "$59.990",
+              "text": "$14.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24119;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1278;222:24141",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 251,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": false
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": ""
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$129.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1278;222:24141;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24141;219:22593",
+              "name": "$59.990",
+              "text": "$129.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24141;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1278;222:24163",
+          "name": "Producto / Organizador 15 espacios",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "25% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$14.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Organizador 15 espacios"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1278;222:24163;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Organizador 15 espacios",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24163;219:22593",
+              "name": "$59.990",
+              "text": "$14.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24163;219:22595",
+              "name": "Oferta",
+              "text": "25% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1278;222:24163;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "223:1819",
+      "cards": [
+        {
+          "id": "I223:1820;222:24257",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$7.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1820;222:24257;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24257;219:22593",
+              "name": "$59.990",
+              "text": "$7.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24257;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24257;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1820;222:24279",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "15% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$109.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1820;222:24279;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24279;219:22593",
+              "name": "$59.990",
+              "text": "$109.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24279;219:22595",
+              "name": "Oferta",
+              "text": "15% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24279;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1820;222:24301",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "25% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$44.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1820;222:24301;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24301;219:22593",
+              "name": "$59.990",
+              "text": "$44.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24301;219:22595",
+              "name": "Oferta",
+              "text": "25% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24301;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1820;222:24345",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$7.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1820;222:24345;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24345;219:22593",
+              "name": "$59.990",
+              "text": "$7.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24345;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24345;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1820;222:24323",
+          "name": "Producto / Organizador 15 espacios",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$11.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Organizador 15 espacios"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1820;222:24323;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Organizador 15 espacios",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24323;219:22593",
+              "name": "$59.990",
+              "text": "$11.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24323;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24323;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "I223:1820;222:24367",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "15% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$109.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I223:1820;222:24367;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24367;219:22593",
+              "name": "$59.990",
+              "text": "$109.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24367;219:22595",
+              "name": "Oferta",
+              "text": "15% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I223:1820;222:24367;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "235:2564",
+      "cards": [
+        {
+          "id": "254:30837",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$7.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I254:30837;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30837;219:22593",
+              "name": "$59.990",
+              "text": "$7.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30837;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I254:30837;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "254:30838",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "15% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$109.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I254:30838;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30838;219:22593",
+              "name": "$59.990",
+              "text": "$109.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30838;219:22595",
+              "name": "Oferta",
+              "text": "15% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I254:30838;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "254:30851",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "25% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$44.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I254:30851;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30851;219:22593",
+              "name": "$59.990",
+              "text": "$44.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30851;219:22595",
+              "name": "Oferta",
+              "text": "25% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I254:30851;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "254:30852",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$7.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I254:30852;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30852;219:22593",
+              "name": "$59.990",
+              "text": "$7.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30852;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I254:30852;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "254:30855",
+          "name": "Producto / Organizador 15 espacios",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$11.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Organizador 15 espacios"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I254:30855;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Organizador 15 espacios",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30855;219:22593",
+              "name": "$59.990",
+              "text": "$11.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30855;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I254:30855;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "254:30856",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "15% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$109.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I254:30856;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30856;219:22593",
+              "name": "$59.990",
+              "text": "$109.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I254:30856;219:22595",
+              "name": "Oferta",
+              "text": "15% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I254:30856;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "273:31225",
+      "cards": [
+        {
+          "id": "273:31729",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$7.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I273:31729;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31729;219:22593",
+              "name": "$59.990",
+              "text": "$7.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31729;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I273:31729;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "273:31730",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "15% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$109.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I273:31730;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31730;219:22593",
+              "name": "$59.990",
+              "text": "$109.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31730;219:22595",
+              "name": "Oferta",
+              "text": "15% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I273:31730;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "273:31743",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "25% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$44.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I273:31743;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31743;219:22593",
+              "name": "$59.990",
+              "text": "$44.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31743;219:22595",
+              "name": "Oferta",
+              "text": "25% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I273:31743;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "273:31744",
+          "name": "Producto / Caja organizadora 61 L",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$7.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Caja organizadora 61 L"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I273:31744;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Caja organizadora 61 L",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31744;219:22593",
+              "name": "$59.990",
+              "text": "$7.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31744;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I273:31744;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "273:31747",
+          "name": "Producto / Organizador 15 espacios",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "20% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$11.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Organizador 15 espacios"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I273:31747;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Organizador 15 espacios",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31747;219:22593",
+              "name": "$59.990",
+              "text": "$11.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31747;219:22595",
+              "name": "Oferta",
+              "text": "20% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I273:31747;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "273:31748",
+          "name": "Producto / Taladro inalámbrico 20 V",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "15% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$109.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Taladro inalámbrico 20 V"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I273:31748;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Taladro inalámbrico 20 V",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31748;219:22593",
+              "name": "$59.990",
+              "text": "$109.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I273:31748;219:22595",
+              "name": "Oferta",
+              "text": "15% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I273:31748;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "291:3206",
+      "cards": [
+        {
+          "id": "291:3330",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "50% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$59.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I291:3330;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3330;219:22593",
+              "name": "$59.990",
+              "text": "$59.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3330;219:22595",
+              "name": "Oferta",
+              "text": "50% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I291:3330;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "291:3331",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "Envío Plus+"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$59.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I291:3331;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3331;219:22593",
+              "name": "$59.990",
+              "text": "$59.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3331;219:22595",
+              "name": "Oferta",
+              "text": "Envío Plus+",
+              "w": 57,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I291:3331;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "291:3339",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "50% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$59.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I291:3339;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3339;219:22593",
+              "name": "$59.990",
+              "text": "$59.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3339;219:22595",
+              "name": "Oferta",
+              "text": "50% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I291:3339;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        },
+        {
+          "id": "291:3342",
+          "name": "Producto / Silla Wishbone de madera",
+          "w": 187,
+          "h": 273,
+          "props": {
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "value": true
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "value": "50% OFF"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "value": "$59.990"
+            },
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "value": "Silla Wishbone de madera"
+            }
+          },
+          "photo": [],
+          "texts": [
+            {
+              "id": "I291:3342;219:22592",
+              "name": "Silla Wishbone de madera",
+              "text": "Silla Wishbone de madera",
+              "w": 171,
+              "h": 17,
+              "font": {
+                "family": "Lato",
+                "style": "Regular"
+              },
+              "size": 13,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3342;219:22593",
+              "name": "$59.990",
+              "text": "$59.990",
+              "w": 171,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "Bold"
+              },
+              "size": 16,
+              "auto": "HEIGHT"
+            },
+            {
+              "id": "I291:3342;219:22595",
+              "name": "Oferta",
+              "text": "50% OFF",
+              "w": 46,
+              "h": 14,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 11,
+              "auto": "WIDTH_AND_HEIGHT"
+            },
+            {
+              "id": "I291:3342;219:22659;219:22578",
+              "name": "Agregar",
+              "text": "Agregar",
+              "w": 53,
+              "h": 20,
+              "font": {
+                "family": "Lato",
+                "style": "SemiBold"
+              },
+              "size": 15,
+              "auto": "WIDTH_AND_HEIGHT"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

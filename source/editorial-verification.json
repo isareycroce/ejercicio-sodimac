@@ -1,0 +1,600 @@
+{
+  "date": "2026-11-28",
+  "scope": "Revisión de redacción de 24 diapositivas y notas; navegación, índice, sincronización y exportación PDF.",
+  "slides": 24,
+  "minutes": 40,
+  "preserved": [
+    "ids",
+    "layouts",
+    "sourceURLs",
+    "prioritiesAndEffort",
+    "durations"
+  ],
+  "viewportChecks": [
+    {
+      "id": "inicio",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "caso-closet",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "estrategia",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "diagnostico",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "recorrido",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "hallazgos",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 839
+    },
+    {
+      "id": "voz-usuario",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "benchmark",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 850
+    },
+    {
+      "id": "limites",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "priorizacion",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "cinco-apuestas",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "eleccion-home",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "hipotesis",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "iteraciones",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "flujo-entrada",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "decision-jerarquia",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "decision-contexto",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "decision-continuidad",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "decision-retail",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "decision-sistema",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "medicion",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "experimento",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "ia-verificacion",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "demo",
+      "width": 1440,
+      "height": 960,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 810
+    },
+    {
+      "id": "inicio",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "caso-closet",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "estrategia",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "diagnostico",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "recorrido",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "hallazgos",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 769
+    },
+    {
+      "id": "voz-usuario",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "benchmark",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 690
+    },
+    {
+      "id": "limites",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "priorizacion",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "cinco-apuestas",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "eleccion-home",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "hipotesis",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "iteraciones",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "flujo-entrada",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "decision-jerarquia",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 709
+    },
+    {
+      "id": "decision-contexto",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "decision-continuidad",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 655
+    },
+    {
+      "id": "decision-retail",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 680
+    },
+    {
+      "id": "decision-sistema",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 722
+    },
+    {
+      "id": "medicion",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "experimento",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "ia-verificacion",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "demo",
+      "width": 1024,
+      "height": 768,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 643
+    },
+    {
+      "id": "inicio",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 684
+    },
+    {
+      "id": "caso-closet",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1011
+    },
+    {
+      "id": "estrategia",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 687
+    },
+    {
+      "id": "diagnostico",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 877
+    },
+    {
+      "id": "recorrido",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1070
+    },
+    {
+      "id": "hallazgos",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1387
+    },
+    {
+      "id": "voz-usuario",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 758
+    },
+    {
+      "id": "benchmark",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 919
+    },
+    {
+      "id": "limites",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 837
+    },
+    {
+      "id": "priorizacion",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 946
+    },
+    {
+      "id": "cinco-apuestas",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 926
+    },
+    {
+      "id": "eleccion-home",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 909
+    },
+    {
+      "id": "hipotesis",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 842
+    },
+    {
+      "id": "iteraciones",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 840
+    },
+    {
+      "id": "flujo-entrada",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1292
+    },
+    {
+      "id": "decision-jerarquia",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1115
+    },
+    {
+      "id": "decision-contexto",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 866
+    },
+    {
+      "id": "decision-continuidad",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1110
+    },
+    {
+      "id": "decision-retail",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1151
+    },
+    {
+      "id": "decision-sistema",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1216
+    },
+    {
+      "id": "medicion",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1010
+    },
+    {
+      "id": "experimento",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1041
+    },
+    {
+      "id": "ia-verificacion",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 902
+    },
+    {
+      "id": "demo",
+      "width": 390,
+      "height": 844,
+      "horizontalOverflow": false,
+      "brokenImages": [],
+      "slideHeight": 1495
+    }
+  ],
+  "browserErrors": [],
+  "printClipping": [],
+  "pdf": {
+    "pages": 24,
+    "aspect": "16:9",
+    "titlesMatched": 24,
+    "renderedWith": "Poppler",
+    "visualReview": "Contacto completo y capturas de escritorio y móvil revisados."
+  }
+}

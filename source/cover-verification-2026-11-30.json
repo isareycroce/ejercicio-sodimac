@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-30",
+  "version": "v23",
+  "historyEntry": "H127",
+  "request": "Igualar slide 1 a la captura de Isabel de las 13:08. Después indicó reutilizar var(--lime) del resto de la presentación.",
+  "source": "/var/folders/md/z8zqslt925vgsxpjqfxlg2500000gn/T/TemporaryItems/NSIRD_screencaptureui_7h48fo/Captura de pantalla 2026-11-30 a las 1.08.17 p. m..png",
+  "sourceCopy": "review/cover-20261130-v23/referencia-portada.png",
+  "sourcePixels": [
+    2102,
+    1168
+  ],
+  "sourceAppCrop": [
+    44,
+    25,
+    2078,
+    1137
+  ],
+  "sourceAppPixels": [
+    2034,
+    1112
+  ],
+  "cssViewport": [
+    1017,
+    556
+  ],
+  "sourceDensity": 2,
+  "browserDensity": 1,
+  "normalizedPixels": [
+    1017,
+    556
+  ],
+  "browser": "ChatGPT in-app browser, localhost:4173/index.html#inicio",
+  "implementationScreenshot": "review/cover-20261130-v23/portada-final-lime.jpg",
+  "comparison": "review/cover-20261130-v23/comparacion-final-lime.png",
+  "focusedComparisons": [
+    "review/cover-20261130-v23/detalle-texto-final-lime.png",
+    "review/cover-20261130-v23/detalle-telefonos-final-lime.png",
+    "review/cover-20261130-v23/detalle-encabezado-final-lime.png"
+  ],
+  "changes": [
+    "Portada sin max-width, sin gutters exteriores y con columnas 53.44% / 46.56%.",
+    "Texto alineado a 4.82vw, desplazado 6px hacia arriba; título 54px / tracking -.015em y bajada 22.5px en altura compacta.",
+    "Bloque verde hasta el pie con var(--lime), #add500, por indicación posterior explícita de Isabel.",
+    "Dos capturas originales rectas y superpuestas, con recorte inferior y tamaño adaptado al alto del bloque.",
+    "Firma reducida a Sodimac solo en portada."
+  ],
+  "checks": {
+    "referenceViewport": true,
+    "desktop1440x960": true,
+    "mobile390x844": true,
+    "horizontalOverflow": false,
+    "brokenImages": 0,
+    "observedConsoleWarnings": 0,
+    "observedConsoleErrors": 0,
+    "nextPrevious": true,
+    "indexOpenClose": true,
+    "slide2SignatureRestored": true,
+    "temporaryViewportReset": true,
+    "javascriptSyntax": true,
+    "pdfPages": 18,
+    "pdfClipping": [],
+    "pdfFirstPageRenderedAndReviewed": true,
+    "sharedLimeToken": "#add500",
+    "computedCoverBackground": "rgb(173, 213, 0)"
+  },
+  "colorComparisonLimit": "El color verde de la captura fuente queda reemplazado deliberadamente por var(--lime) (#add500), según la indicación posterior de Isabel. Las comparaciones de disposición conservan la referencia original.",
+  "detector": "Exit 0, sin hallazgos primarios; avisos no bloqueantes de escala tipográfica y colores previos, incluida la medida intencional 22.5px documentada.",
+  "preservationReport": "source/cover-preservation-2026-11-30.json",
+  "prototypeVersion": "v22",
+  "slidesContentUnchanged": true,
+  "figmaModified": false,
+  "finalResult": "passed",
+  "delivery": "Local, sin publicación."
+}

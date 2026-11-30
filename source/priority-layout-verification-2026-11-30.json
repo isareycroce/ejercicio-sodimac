@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-30",
+  "version": "v28",
+  "historyEntry": "H132",
+  "requests": [
+    "Distribuir mejor el espacio de Criterios de priorización.",
+    "Usar el mismo tamaño de otras slides en la bajada."
+  ],
+  "layoutAssessment": {
+    "mode": "Read",
+    "readingOrder": "Título, bajada, P0/P1 y P2/Fuera del alcance; enlaces dentro de cada bloque.",
+    "problem": "Filas juntas arriba, con 229 px entre última fila y pie en 847 × 803.",
+    "solution": "Los cuatro criterios conservan dos columnas en escritorio. La grilla ocupa el alto restante tras título y bajada y reparte las filas con align-content: space-evenly, separación mínima de 32 px y margen superior de 24 px. El PDF usa la misma distribución; móvil conserva una columna de altura natural con scroll. La bajada comparte la escala general: 21 px en 847 × 803, 20 px en 1280 × 720, 19 px en móvil y 18 px en PDF. Los criterios siguen en 15 px.",
+    "beforePx": {
+      "headingToFirstRow": 24,
+      "betweenRows": 16,
+      "lastRowToFooter": 228.8984375
+    },
+    "afterPx": {
+      "headingToFirstRow": 71.5625,
+      "betweenRows": 79.5625,
+      "lastRowToFooter": 71.578125
+    }
+  },
+  "browserChecks": {
+    "checks": [
+      {
+        "blocks": [
+          {
+            "bottom": 377.234375,
+            "height": 125.296875,
+            "left": 24,
+            "right": 689,
+            "top": 251.9375,
+            "width": 665,
+            "x": 24,
+            "y": 251.9375
+          },
+          {
+            "bottom": 530.53125,
+            "height": 125.296875,
+            "left": 24,
+            "right": 689,
+            "top": 405.234375,
+            "width": 665,
+            "x": 24,
+            "y": 405.234375
+          },
+          {
+            "bottom": 662.078125,
+            "height": 103.546875,
+            "left": 24,
+            "right": 689,
+            "top": 558.53125,
+            "width": 665,
+            "x": 24,
+            "y": 558.53125
+          },
+          {
+            "bottom": 793.625,
+            "height": 103.546875,
+            "left": 24,
+            "right": 689,
+            "top": 690.078125,
+            "width": 665,
+            "x": 24,
+            "y": 690.078125
+          }
+        ],
+        "bodySize": "15px",
+        "heading": {
+          "bottom": 225.9375,
+          "height": 131.9375,
+          "left": 24,
+          "right": 689,
+          "top": 94,
+          "width": 665,
+          "x": 24,
+          "y": 94
+        },
+        "horizontalOverflow": false,
+        "leadSize": "19px",
+        "slide": {
+          "bottom": 823.625,
+          "height": 759.625,
+          "left": 0,
+          "right": 713,
+          "top": 64,
+          "width": 713,
+          "x": 0,
+          "y": 64
+        },
+        "verticalOverflow": true,
+        "viewport": [
+          713,
+          630
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "bottom": 466.9609375,
+            "height": 136.6484375,
+            "left": 42.34375,
+            "right": 403.5,
+            "top": 330.3125,
+            "width": 361.15625,
+            "x": 42.34375,
+            "y": 330.3125
+          },
+          {
+            "bottom": 466.9609375,
+            "height": 136.6484375,
+            "left": 443.5,
+            "right": 804.65625,
+            "top": 330.3125,
+            "width": 361.15625,
+            "x": 443.5,
+            "y": 330.3125
+          },
+          {
+            "bottom": 661.421875,
+            "height": 114.8984375,
+            "left": 42.34375,
+            "right": 403.5,
+            "top": 546.5234375,
+            "width": 361.15625,
+            "x": 42.34375,
+            "y": 546.5234375
+          },
+          {
+            "bottom": 661.421875,
+            "height": 114.8984375,
+            "left": 443.5,
+            "right": 804.65625,
+            "top": 546.5234375,
+            "width": 361.15625,
+            "x": 443.5,
+            "y": 546.5234375
+          }
+        ],
+        "bodySize": "15px",
+        "heading": {
+          "bottom": 258.75,
+          "height": 146.75,
+          "left": 42.34375,
+          "right": 804.65625,
+          "top": 112,
+          "width": 762.3125,
+          "x": 42.34375,
+          "y": 112
+        },
+        "horizontalOverflow": false,
+        "leadSize": "21px",
+        "linkCount": 5,
+        "slide": {
+          "bottom": 733,
+          "height": 653,
+          "left": 0,
+          "right": 847,
+          "top": 80,
+          "width": 847,
+          "x": 0,
+          "y": 80
+        },
+        "verticalOverflow": false,
+        "viewport": [
+          847,
+          803
+        ]
+      },
+      {
+        "bodySize": "15px",
+        "horizontalOverflow": false,
+        "leadSize": "20px",
+        "linkCount": 5,
+        "verticalOverflow": false,
+        "viewport": [
+          1280,
+          720
+        ]
+      },
+      {
+        "bodySize": "15px",
+        "columns": "342px",
+        "horizontalOverflow": false,
+        "leadSize": "19px",
+        "linkCount": 5,
+        "viewport": [
+          390,
+          844
+        ]
+      }
+    ],
+    "otherSlideLeadSize": {
+      "size": "19px",
+      "title": "Cinco iniciativas de diseño"
+    }
+  },
+  "pdf": {
+    "pages": 18,
+    "clipping": [],
+    "page8RenderedAndReviewed": true,
+    "leadRawFontSizes": {
+      "priorities": [
+        18.0
+      ],
+      "otherSlide": [
+        18.0
+      ]
+    },
+    "leadCssPixels": 18,
+    "other17PagesTextIdentical": true,
+    "comparisonBaseline": "v27 ZIP, comparado antes del primer empaquetado de v28."
+  },
+  "staticLayoutScans": {
+    "before": {
+      "exitCode": 0,
+      "findings": 0
+    },
+    "after": {
+      "exitCode": 0,
+      "findings": 0
+    }
+  },
+  "observedConsoleWarnings": 0,
+  "observedConsoleErrors": 0,
+  "unchangedHashes": {
+    "slides-data.js": "6bca227c8db50daa8c164e7f0ddde7daef598fefa7ce44129179d2c5c20f78d7",
+    "presentation.js": "d5e35c9434248b8782dc4d9b159e97483b07b135889335a744263114aedcc4b1",
+    "presentation.css": "38ca3b3e7b95cbcb32568d6f0f2e608f6e6728f28d626fb867b009375e6c138e",
+    "prototype.js": "8a7aa87f2a876f4cdd6cec49aac3533b617592809647b297a4ae409abb9c47ae",
+    "prototype.css": "269b27039b1dcfb30ee52fa283da51bade647dfdf2a945977ffa24fbd445e1b6",
+    "prototype-current.css": "38abf3b35d4da9b1675e0be66f5632555f4ca75d132efc8188d67ea94f0702f7",
+    "prototipo.html": "797582163c9599c58e3ad7b1e99b0bb7973d2a56ed79d2275ab6a59fbad15862",
+    "notas.html": "5aa98022c33c51a7f8f8d795441d7125bd2d31736f49c687ead993c7382b55c0"
+  },
+  "figmaModified": false,
+  "tablesModified": false,
+  "cacheVersionPresentation": "20261130-28",
+  "cacheVersionPrototype": "20261130-24",
+  "screenshots": {
+    "antes.jpg": "review/priorities-layout-20261130-v28/antes.jpg",
+    "final-847.jpg": "review/priorities-layout-20261130-v28/final-847.jpg",
+    "final-1280.jpg": "review/priorities-layout-20261130-v28/final-1280.jpg",
+    "final-movil.jpg": "review/priorities-layout-20261130-v28/final-movil.jpg",
+    "final-pdf.png": "review/priorities-layout-20261130-v28/final-pdf.png",
+    "comparacion-final.png": "review/priorities-layout-20261130-v28/comparacion-final.png"
+  },
+  "status": "Completado",
+  "scope": "CSS de prioridades y documentación; contenido de las 18 slides, notas y prototipo conservados.",
+  "delivery": "Local, sin publicación."
+}

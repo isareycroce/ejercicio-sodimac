@@ -1,0 +1,556 @@
+{
+  "date": "2026-11-30",
+  "scope": "Datos y fotos del catálogo web público de Sodimac Chile para contenido del prototipo; no evidencia de funcionalidades de la app. Precios observados de internet sin condición CMR; sin consulta de stock en tienda.",
+  "products": [
+    {
+      "id": "chair",
+      "name": "Silla Windsor de madera",
+      "catalogName": "Silla Windsor Madera 88x45x46 cm",
+      "sku": "152521847",
+      "brand": "JUST HOME COLLECTION",
+      "price": 39990,
+      "priceType": "internetPrice",
+      "discount": "33% OFF",
+      "image": "assets/products/152521847.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9208747_03/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/152521846/silla-xx?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat3229/Sillas-de-Comedor",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "39.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "59.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "lamp",
+      "name": "Lámpara de mesa Ankara 40 cm",
+      "catalogName": "Lámpara Mesa Ankara 40cm",
+      "sku": "110108917",
+      "brand": "JUST HOME COLLECTION",
+      "price": 9990,
+      "priceType": "internetPrice",
+      "discount": "44% OFF",
+      "image": "assets/products/110108917.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/3400506_001/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110108916/lampara-mesa-ankara-40cm?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat6570005/Lamparas-de-mesa",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "9.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "17.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "touchLamp",
+      "name": "Lámpara Touch Harlow 38 cm",
+      "catalogName": "Lámpara Mesa Touch HARLOW x38 cm",
+      "sku": "110132226",
+      "brand": "JUST HOME COLLECTION",
+      "price": 11990,
+      "priceType": "internetPrice",
+      "discount": "33% OFF",
+      "image": "assets/products/110132226.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/3945103_04/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110132224/lampara-mesa-touch-harlow-blanco-13x38-cm?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat6570005/Lamparas-de-mesa",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "11.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "17.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "sideTable",
+      "name": "Mesa lateral Bruges blanca",
+      "catalogName": "Mesa Lateral Bruges Blanco 34.5x30x49.5 cm",
+      "sku": "151522269",
+      "brand": "JUST HOME COLLECTION",
+      "price": 9990,
+      "priceType": "internetPrice",
+      "discount": "23% OFF",
+      "image": "assets/products/151522269.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9199624_400/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/151522268/mesa-lateral-xx?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat3150/Mesas-laterales",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "9.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "12.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "rioTable",
+      "name": "Mesa auxiliar Rio natural y negro",
+      "catalogName": "Mesa auxiliar Rio Natural y Negro 40x40x58 cm",
+      "sku": "146582011",
+      "brand": "JUST HOME COLLECTION",
+      "price": 29990,
+      "priceType": "internetPrice",
+      "discount": "25% OFF",
+      "image": "assets/products/146582011.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9020187_02/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/146582010/mesa-auxiliar-rio-natural-y-negro-40x40x58-cm?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat3150/Mesas-laterales",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "29.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "39.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "box",
+      "name": "Caja organizadora Wenco 45 L",
+      "catalogName": "Caja Organizadora 50x40x31 cm 45 l Transparente",
+      "sku": "110226030",
+      "brand": "WENCO",
+      "price": 5990,
+      "priceType": "internetPrice",
+      "discount": "45% OFF",
+      "image": "assets/products/110226030.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/3045676_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110226026/caja-organizadora-50x40x31-cm-45-l-transparente?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat6210052/Cajas-organizadoras",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "5.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "10.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "trunk",
+      "name": "Baúl organizador Wenco 100 L",
+      "catalogName": "Baúl Organizador 45x40x94 cm 100 l Negro/ Gris",
+      "sku": "110256773",
+      "brand": "WENCO",
+      "price": 14990,
+      "priceType": "internetPrice",
+      "discount": "40% OFF",
+      "image": "assets/products/110256773.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/1812149_400/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110256771/baul-organizador-45x40x94-cm-100-l-negro-gris?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat6210052/Cajas-organizadoras",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "14.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "24.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "drawers",
+      "name": "Cajonera organizadora 11 L",
+      "catalogName": "Cajonera Organizadora 31x66x38 cm 11 l Gris/Plata",
+      "sku": "110602382",
+      "brand": "JUST HOME COLLECTION",
+      "price": 24990,
+      "priceType": "internetPrice",
+      "discount": "",
+      "image": "assets/products/110602382.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/878096X_400/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110602381/cajonera-organizadora-31x66x38-cm-gris-plata?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat6210052/Cajas-organizadoras",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "24.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "planters",
+      "name": "Set de 2 maceteros Himba",
+      "catalogName": "Set 2 Maceteros de Cerámica Himba Negro",
+      "sku": "110385417",
+      "brand": "JUST HOME COLLECTION",
+      "price": 14990,
+      "priceType": "internetPrice",
+      "discount": "53% OFF",
+      "image": "assets/products/110385417.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/2854694_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/110385414/set-2-maceteros-de-ceramica-himba-negro?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/CATG10520/Maceteros-y-Accesorios",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "14.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "31.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "basket",
+      "name": "Canasto de mimbre 34 × 34 cm",
+      "catalogName": "Canasto de Mimbre 34x20x34 cm",
+      "sku": "148172827",
+      "brand": "JUST HOME COLLECTION",
+      "price": 14990,
+      "priceType": "internetPrice",
+      "discount": "60% OFF",
+      "image": "assets/products/148172827.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/917303X_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/148172826/Canasto-tejido-34x20cm?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/CATG10520/Maceteros-y-Accesorios",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "cmr-icon",
+          "symbol": "$ ",
+          "type": "cmrPrice",
+          "crossed": false,
+          "price": [
+            "11.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "14.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "29.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "drill",
+      "name": "Taladro percutor Bosch 18 V",
+      "catalogName": "Taladro Inalámbrico Percutor 13 mm 18 V/2 Baterías",
+      "sku": "117733600",
+      "brand": "BOSCH",
+      "price": 94990,
+      "priceType": "internetPrice",
+      "discount": "41% OFF",
+      "image": "assets/products/117733600.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/7321864_001/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/117733586/taladro-inalambrico-percutor-13-mm-18-v-2-baterias?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat14080023/Taladros",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "94.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "161.650"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "toolkit",
+      "name": "Kit de herramientas Bauker 39 piezas",
+      "catalogName": "Kit herramientas manuales 39 piezas",
+      "sku": "131706406",
+      "brand": "BAUKER",
+      "price": 9990,
+      "priceType": "internetPrice",
+      "discount": "44% OFF",
+      "image": "assets/products/131706406.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9028021_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/131706403/set-accesorios-39-unidades?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat20791939/Herramientas-manuales",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "9.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "17.909"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "tileCutter",
+      "name": "Cortadora de revestimientos 60 cm",
+      "catalogName": "Máquina Cortadora Revestimientos 60 cm",
+      "sku": "141031537",
+      "brand": "BAUKER",
+      "price": 59052,
+      "priceType": "internetPrice",
+      "discount": "",
+      "image": "assets/products/141031537.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9060197_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/141031536/Maquina-Cortadora-Revestimientos-60-cm?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat20791939/Herramientas-manuales",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "59.052"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "wedges",
+      "name": "Cuñas niveladoras 100 unidades",
+      "catalogName": "Cuña niveladora universal 100 unidades",
+      "sku": "141032003",
+      "brand": "TOPEX",
+      "price": 2990,
+      "priceType": "internetPrice",
+      "discount": "46% OFF",
+      "image": "assets/products/141032003.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9060154_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/141032002/cuna-niveladora-universal-100-unidades?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat20791939/Herramientas-manuales",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "2.990"
+          ]
+        },
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "normalPrice",
+          "crossed": true,
+          "price": [
+            "5.490"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    },
+    {
+      "id": "tools250",
+      "name": "Set de herramientas Bauker 250 piezas",
+      "catalogName": "Set herramientas manuales 250 piezas",
+      "sku": "130607595",
+      "brand": "BAUKER",
+      "price": 57990,
+      "priceType": "internetPrice",
+      "discount": "",
+      "image": "assets/products/130607595.jpg",
+      "imageUrl": "https://media.sodimac.cl/sodimacCL/9019731_01/public",
+      "url": "https://www.sodimac.cl/sodimac-cl/articulo/130607594/Set-herramientas-manuales-250-piezas?exp=so_com",
+      "listingSource": "https://www.sodimac.cl/sodimac-cl/lista/cat20791939/Herramientas-manuales",
+      "pricesObserved": [
+        {
+          "label": "",
+          "icons": "",
+          "symbol": "$ ",
+          "type": "internetPrice",
+          "crossed": false,
+          "price": [
+            "57.990"
+          ]
+        }
+      ],
+      "verifiedDate": "2026-11-30",
+      "seller": "Sodimac"
+    }
+  ]
+}

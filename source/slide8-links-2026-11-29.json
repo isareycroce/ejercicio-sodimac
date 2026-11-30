@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-29",
+  "version": "v16",
+  "requests": [
+    "Slide 8 sin hover en títulos; enlaces al final de cada párrafo como P1",
+    "Textos de body en 15 px"
+  ],
+  "slide": "priorizacion",
+  "titlesArePlainText": true,
+  "titleAnchorsObserved": 0,
+  "linksAfterParagraphObserved": true,
+  "links": [
+    {
+      "label": "Ver iniciativas P0",
+      "url": "https://www.figma.com/design/0DVaMz2eCLOybguADPNPCm/Ejercicio-Sodimac?node-id=33-85"
+    },
+    {
+      "label": "Ver iniciativas P1",
+      "url": "https://www.figma.com/design/0DVaMz2eCLOybguADPNPCm/Ejercicio-Sodimac?node-id=40-1044"
+    },
+    {
+      "label": "Ver fricciones P1",
+      "url": "https://www.figma.com/design/0DVaMz2eCLOybguADPNPCm/Ejercicio-Sodimac?node-id=33-133"
+    },
+    {
+      "label": "Ver iniciativas P2",
+      "url": "https://www.figma.com/design/0DVaMz2eCLOybguADPNPCm/Ejercicio-Sodimac?node-id=33-319"
+    },
+    {
+      "label": "Ver fuera de alcance",
+      "url": "https://www.figma.com/design/0DVaMz2eCLOybguADPNPCm/Ejercicio-Sodimac?node-id=40-956"
+    }
+  ],
+  "originalLinkDestinationsPreserved": true,
+  "p1LinksSideBySide": true,
+  "bodyFontSize": "15px",
+  "bodyParagraphsObserved": 10,
+  "desktop": {
+    "viewport": [
+      1175,
+      714
+    ],
+    "allBodySizesObserved": "15px",
+    "footerBottom": 711
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "allBodySizesObserved": "15px",
+    "horizontalOverflow": false
+  },
+  "pdf": {
+    "date": "2026-11-29",
+    "slides": 18,
+    "clipping": []
+  },
+  "figmaEdited": false,
+  "prototypeEdited": false,
+  "figmaCardH117": "Sin sincronizar; fuera del ajuste pedido de slide 8",
+  "sha256": {
+    "presentation.js": "96b0a81792bb4acf5051bff5c406ae72d3bc1901cbfac30318e6d6955d5355ea",
+    "storytelling.css": "318fea904c25273bd27a05b5a28f9bba648bd33ce1c65d676967599ff0485024",
+    "slides-data.js": "68efd858bdd61fe23f650f29530b3bf25bf4739faa46d3558e96deb36d60ae71",
+    "index.html": "351d50e4f5d30c4467acea87c654bafc2970c7eedb42b8e24acf9c3d04a84ad0",
+    "notas.html": "7462c7815982f3ceab485f40a872f676eacf54ba00744595099b2e883e3117e4",
+    "Presentacion-Sodimac.pdf": "3b225987cb481d71aee30ded28c6154859aceae0b0e9cfa91f1b7471ad4c60b4"
+  }
+}

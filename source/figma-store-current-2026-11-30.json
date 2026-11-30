@@ -1,0 +1,2984 @@
+{
+  "date": "2026-11-30",
+  "fileKey": "0DVaMz2eCLOybguADPNPCm",
+  "page": "12:874",
+  "sessionId": "f8bcf8b9-1a00-4a75-98df-8029ec6cf213",
+  "screens": [
+    {
+      "id": "291:3177",
+      "name": "Modo Tienda · Entrada por push",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "291:3178",
+          "name": "Status bar",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 54
+        },
+        {
+          "id": "291:3188",
+          "name": "Fecha del sistema",
+          "type": "TEXT",
+          "x": 24,
+          "y": 112,
+          "width": 354,
+          "height": 20
+        },
+        {
+          "id": "291:3189",
+          "name": "Hora del sistema",
+          "type": "TEXT",
+          "x": 24,
+          "y": 137,
+          "width": 354,
+          "height": 80
+        },
+        {
+          "id": "291:3190",
+          "name": "Push · Bienvenido a Sodimac Ñuñoa",
+          "type": "FRAME",
+          "x": 12,
+          "y": 276,
+          "width": 378,
+          "height": 132
+        },
+        {
+          "id": "291:3205",
+          "name": "Home indicator",
+          "type": "RECTANGLE",
+          "x": 134,
+          "y": 855,
+          "width": 134,
+          "height": 5
+        }
+      ],
+      "texts": [
+        {
+          "id": "I291:3178;5465:16809",
+          "text": "9:41"
+        },
+        {
+          "id": "291:3188",
+          "text": "Sábado, 28 de noviembre"
+        },
+        {
+          "id": "291:3189",
+          "text": "9:41"
+        },
+        {
+          "id": "291:3200",
+          "text": "Sodimac"
+        },
+        {
+          "id": "291:3201",
+          "text": "ahora"
+        },
+        {
+          "id": "291:3203",
+          "text": "¡Bienvenido a Sodimac Ñuñoa! Ingresa al modo tienda ahora."
+        },
+        {
+          "id": "291:3204",
+          "text": "Te ayudamos a ubicarte y encontrar tus productos."
+        }
+      ],
+      "images": [
+        {
+          "id": "291:3177",
+          "name": "Modo Tienda · Entrada por push",
+          "parent": "289:3230",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 874,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "5cba35bfc230c84cb9345fb8bbe72043a6ae2a37",
+              "scaleMode": "FILL",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "291:3206",
+      "name": "Modo Tienda · Banner fijo en Home",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "291:3207",
+          "name": "Header fijo · Home",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 171
+        },
+        {
+          "id": "291:3253",
+          "name": "Banner fijo · Modo Tienda",
+          "type": "FRAME",
+          "x": 0,
+          "y": 171,
+          "width": 402,
+          "height": 120
+        },
+        {
+          "id": "291:3267",
+          "name": "Home · Contenido con scroll",
+          "type": "FRAME",
+          "x": 0,
+          "y": 291,
+          "width": 402,
+          "height": 493
+        },
+        {
+          "id": "291:3350",
+          "name": "Navegación inferior · Carrito central",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 784,
+          "width": 402,
+          "height": 90
+        }
+      ],
+      "texts": [
+        {
+          "id": "291:3256",
+          "text": "¡Bienvenido a Sodimac Ñuñoa!"
+        },
+        {
+          "id": "I291:3262;219:22578",
+          "text": "Ingresar al modo tienda"
+        },
+        {
+          "id": "I566:3839;566:1186",
+          "text": "Te acompañamos en la tienda"
+        },
+        {
+          "id": "I566:3839;566:1191",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        {
+          "id": "I566:3839;566:1192;219:22578",
+          "text": "Ingresa al Modo tienda"
+        }
+      ],
+      "images": [
+        {
+          "id": "291:3271",
+          "name": "Foto de fondo",
+          "parent": "291:3270",
+          "x": 8,
+          "y": 299,
+          "width": 386,
+          "height": 164,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "d1717fd98b348ccd83e025cbd3203192a1f29878",
+              "scaleMode": "FILL",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "291:3282",
+          "name": "Foto de fondo",
+          "parent": "291:3281",
+          "x": 8,
+          "y": 471,
+          "width": 172,
+          "height": 132,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "08bec6b4d45768a6bbe71d0d123ec133624b5136",
+              "scaleMode": "FILL",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "291:3291",
+          "name": "Foto de fondo",
+          "parent": "291:3290",
+          "x": 188,
+          "y": 471,
+          "width": 172,
+          "height": 132,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "85c95e46216914341c8e2414331499c8c474084e",
+              "scaleMode": "FILL",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "291:3300",
+          "name": "Foto de fondo",
+          "parent": "291:3299",
+          "x": 368,
+          "y": 471,
+          "width": 172,
+          "height": 132,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "671dbbbbabd57a9580c9a197a34ab8cc5f1d14f4",
+              "scaleMode": "FILL",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "319:3919",
+      "name": "Modo Tienda · Buscar y ubicar producto",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "583:12313",
+          "name": "Header · Cambiar tienda y Más",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 110
+        },
+        {
+          "id": "319:3953",
+          "name": "Buscar · Contenido",
+          "type": "FRAME",
+          "x": 0,
+          "y": 110,
+          "width": 402,
+          "height": 674
+        },
+        {
+          "id": "319:4029",
+          "name": "Navegación inferior · Carrito central",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 784,
+          "width": 402,
+          "height": 90
+        }
+      ],
+      "texts": [
+        {
+          "id": "I583:12313;552:2100;5465:16809",
+          "text": "9:41"
+        },
+        {
+          "id": "I583:12313;552:2116",
+          "text": "Modo Tienda"
+        },
+        {
+          "id": "I583:12313;552:2117",
+          "text": "Sodimac Ñuñoa · Cambiar"
+        },
+        {
+          "id": "I583:12313;552:2123",
+          "text": "Más"
+        },
+        {
+          "id": "I319:3955;319:3901",
+          "text": "Buscar"
+        },
+        {
+          "id": "I319:3955;319:3904",
+          "text": "Escanear"
+        },
+        {
+          "id": "319:3963",
+          "text": "Tornillos"
+        },
+        {
+          "id": "I319:3968;319:3915",
+          "text": "4 × 30 mm"
+        },
+        {
+          "id": "I319:3968;319:3916",
+          "text": "50 un."
+        },
+        {
+          "id": "I319:3973;319:3915",
+          "text": "4 × 40 mm"
+        },
+        {
+          "id": "I319:3973;319:3916",
+          "text": "400 un."
+        },
+        {
+          "id": "I319:3978;319:3915",
+          "text": "4 × 50 mm"
+        },
+        {
+          "id": "I319:3978;319:3916",
+          "text": "250 un."
+        },
+        {
+          "id": "I319:3983;319:3915",
+          "text": "5 × 60 mm"
+        },
+        {
+          "id": "I319:3983;319:3916",
+          "text": "25 un."
+        },
+        {
+          "id": "319:3990",
+          "text": "Ubicación del producto"
+        },
+        {
+          "id": "347:3753",
+          "text": "Pinturas"
+        },
+        {
+          "id": "347:3754",
+          "text": "Herramientas"
+        },
+        {
+          "id": "347:3755",
+          "text": "Hogar"
+        },
+        {
+          "id": "347:3756",
+          "text": "Cajas"
+        },
+        {
+          "id": "347:3757",
+          "text": "12"
+        },
+        {
+          "id": "347:3758",
+          "text": "B"
+        },
+        {
+          "id": "319:4026",
+          "text": "Pasillo 12 · estante B"
+        },
+        {
+          "id": "319:4028",
+          "text": "Entrada"
+        },
+        {
+          "id": "I319:4029;497:1185",
+          "text": "Inicio"
+        },
+        {
+          "id": "I319:4029;497:1192",
+          "text": "Categorías"
+        },
+        {
+          "id": "I319:4029;497:1195",
+          "text": "Carrito"
+        },
+        {
+          "id": "I319:4029;497:1203",
+          "text": "Listas"
+        },
+        {
+          "id": "I319:4029;497:1208",
+          "text": "Cuenta"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "427:5864",
+      "name": "Modo Tienda · Escanear producto",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "583:12339",
+          "name": "Header · Cambiar tienda y Más",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 110
+        },
+        {
+          "id": "427:5866",
+          "name": "Escanear · Contenido",
+          "type": "FRAME",
+          "x": 0,
+          "y": 110,
+          "width": 402,
+          "height": 764
+        }
+      ],
+      "texts": [
+        {
+          "id": "I583:12339;552:2100;5465:16809",
+          "text": "9:41"
+        },
+        {
+          "id": "I583:12339;552:2116",
+          "text": "Modo Tienda"
+        },
+        {
+          "id": "I583:12339;552:2117",
+          "text": "Sodimac Ñuñoa · Cambiar"
+        },
+        {
+          "id": "I583:12339;552:2123",
+          "text": "Más"
+        },
+        {
+          "id": "I427:5867;319:3908",
+          "text": "Buscar"
+        },
+        {
+          "id": "I427:5867;319:3911",
+          "text": "Escanear"
+        },
+        {
+          "id": "427:5876",
+          "text": "Enfoca el código de barras"
+        },
+        {
+          "id": "427:5877",
+          "text": "SPAX · 4 × 40 mm · 400 unidades"
+        },
+        {
+          "id": "I427:5878;219:22578",
+          "text": "Escanear"
+        }
+      ],
+      "images": [
+        {
+          "id": "427:5869",
+          "name": "Escena ilustrativa · SPAX en mano dentro de tienda",
+          "parent": "427:5868",
+          "x": 12,
+          "y": 182,
+          "width": 378,
+          "height": 680,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "45b0d1d1b17159a965c1a07e9fdb87a2f7195b30",
+              "scaleMode": "FILL",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "319:4146",
+      "name": "Modo Tienda · Información del producto",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "583:12366",
+          "name": "Header · Cambiar tienda y Más",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 110
+        },
+        {
+          "id": "319:4174",
+          "name": "Información del producto",
+          "type": "FRAME",
+          "x": 0,
+          "y": 110,
+          "width": 402,
+          "height": 618
+        },
+        {
+          "id": "319:4193",
+          "name": "Acciones de producto · Fijas",
+          "type": "FRAME",
+          "x": 0,
+          "y": 728,
+          "width": 402,
+          "height": 146
+        },
+        {
+          "id": "319:4206",
+          "name": "Confirmación · Agregado",
+          "type": "FRAME",
+          "x": 24,
+          "y": 672,
+          "width": 354,
+          "height": 44
+        },
+        {
+          "id": "319:4210",
+          "name": "Confirmación · Favoritos",
+          "type": "FRAME",
+          "x": 24,
+          "y": 672,
+          "width": 354,
+          "height": 44
+        }
+      ],
+      "texts": [
+        {
+          "id": "I583:12366;552:2100;5465:16809",
+          "text": "9:41"
+        },
+        {
+          "id": "I583:12366;552:2116",
+          "text": "Modo Tienda"
+        },
+        {
+          "id": "I583:12366;552:2117",
+          "text": "Sodimac Ñuñoa · Cambiar"
+        },
+        {
+          "id": "I583:12366;552:2123",
+          "text": "Más"
+        },
+        {
+          "id": "319:4178",
+          "text": "Tornillo tirafondo 4 × 40 mm"
+        },
+        {
+          "id": "319:4179",
+          "text": "SPAX American Screw · 400 unidades"
+        },
+        {
+          "id": "319:4181",
+          "text": "$26.590"
+        },
+        {
+          "id": "319:4182",
+          "text": "por caja"
+        },
+        {
+          "id": "319:4188",
+          "text": "Ubicación en esta tienda"
+        },
+        {
+          "id": "319:4189",
+          "text": "Pasillo 12 · estante B"
+        },
+        {
+          "id": "319:4191",
+          "text": "Características"
+        },
+        {
+          "id": "319:4192",
+          "text": "Acero · Cabeza plana\nMadera aglomerada · SKU 6489702"
+        },
+        {
+          "id": "I319:4194;219:22578",
+          "text": "Agregar al carro"
+        },
+        {
+          "id": "I319:4199;219:22578",
+          "text": "Guardar en favoritos"
+        },
+        {
+          "id": "319:4209",
+          "text": "Producto agregado al carro"
+        },
+        {
+          "id": "319:4213",
+          "text": "Guardado en tus favoritos"
+        }
+      ],
+      "images": [
+        {
+          "id": "319:4176",
+          "name": "Foto oficial Sodimac · SPAX 4×40 · 400 unidades",
+          "parent": "319:4175",
+          "x": 12,
+          "y": 122,
+          "width": 378,
+          "height": 222,
+          "visible": true,
+          "fills": [
+            {
+              "imageHash": "8d2a1db111fbd62eeca82b2c26221d11b3ff57e4",
+              "scaleMode": "FIT",
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "583:11939",
+      "name": "Vista · Menú Más",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "583:11941",
+          "name": "Propuesta · Menú Más",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "texts": [
+        {
+          "id": "I583:11942;552:2100;5465:16809",
+          "text": "9:41"
+        },
+        {
+          "id": "I583:11942;552:2116",
+          "text": "Modo Tienda"
+        },
+        {
+          "id": "I583:11942;552:2117",
+          "text": "Sodimac Ñuñoa · Cambiar"
+        },
+        {
+          "id": "I583:11942;552:2123",
+          "text": "Más"
+        },
+        {
+          "id": "I583:11944;319:3901",
+          "text": "Buscar"
+        },
+        {
+          "id": "I583:11944;319:3904",
+          "text": "Escanear"
+        },
+        {
+          "id": "583:11946",
+          "text": "Tornillos"
+        },
+        {
+          "id": "I583:11949;319:3915",
+          "text": "4 × 30 mm"
+        },
+        {
+          "id": "I583:11949;319:3916",
+          "text": "50 un."
+        },
+        {
+          "id": "I583:11950;319:3915",
+          "text": "4 × 40 mm"
+        },
+        {
+          "id": "I583:11950;319:3916",
+          "text": "400 un."
+        },
+        {
+          "id": "I583:11951;319:3915",
+          "text": "4 × 50 mm"
+        },
+        {
+          "id": "I583:11951;319:3916",
+          "text": "250 un."
+        },
+        {
+          "id": "I583:11952;319:3915",
+          "text": "5 × 60 mm"
+        },
+        {
+          "id": "I583:11952;319:3916",
+          "text": "25 un."
+        },
+        {
+          "id": "583:11955",
+          "text": "Ubicación del producto"
+        },
+        {
+          "id": "583:12016",
+          "text": "Pinturas"
+        },
+        {
+          "id": "583:12017",
+          "text": "Herramientas"
+        },
+        {
+          "id": "583:12018",
+          "text": "Hogar"
+        },
+        {
+          "id": "583:12019",
+          "text": "Cajas"
+        },
+        {
+          "id": "583:12020",
+          "text": "12"
+        },
+        {
+          "id": "583:12021",
+          "text": "B"
+        },
+        {
+          "id": "583:12026",
+          "text": "Pasillo 12 · estante B"
+        },
+        {
+          "id": "583:12028",
+          "text": "Entrada"
+        },
+        {
+          "id": "I583:12029;497:1185",
+          "text": "Inicio"
+        },
+        {
+          "id": "I583:12029;497:1192",
+          "text": "Categorías"
+        },
+        {
+          "id": "I583:12029;497:1195",
+          "text": "Carrito"
+        },
+        {
+          "id": "I583:12029;497:1203",
+          "text": "Listas"
+        },
+        {
+          "id": "I583:12029;497:1208",
+          "text": "Cuenta"
+        },
+        {
+          "id": "583:12035",
+          "text": "En esta tienda"
+        },
+        {
+          "id": "583:12036",
+          "text": "Sodimac Ñuñoa"
+        },
+        {
+          "id": "I583:12040;552:2130",
+          "text": "Ayuda"
+        },
+        {
+          "id": "I583:12040;552:2131",
+          "text": "Habla con un asesor"
+        },
+        {
+          "id": "I583:12041;552:2130",
+          "text": "Servicios"
+        },
+        {
+          "id": "I583:12041;552:2131",
+          "text": "Revisa los servicios de la tienda"
+        },
+        {
+          "id": "I583:12042;552:2130",
+          "text": "Códigos de pago"
+        },
+        {
+          "id": "I583:12042;552:2131",
+          "text": "Consulta tus códigos para comprar en tienda"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "controls": [
+    {
+      "id": "583:12313",
+      "name": "Header · Cambiar tienda y Más",
+      "width": 402,
+      "height": 110,
+      "children": [
+        {
+          "id": "I583:12313;552:2100",
+          "name": "Status bar",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 54,
+          "fills": [],
+          "children": [
+            {
+              "id": "I583:12313;552:2100;5465:16808",
+              "name": "Time",
+              "type": "FRAME",
+              "x": 24,
+              "y": 17,
+              "width": 100,
+              "height": 22
+            },
+            {
+              "id": "I583:12313;552:2100;5465:16811",
+              "name": "Levels",
+              "type": "FRAME",
+              "x": 278,
+              "y": 17,
+              "width": 100,
+              "height": 22
+            }
+          ]
+        },
+        {
+          "id": "I583:12313;552:2110",
+          "name": "Navegación",
+          "type": "FRAME",
+          "x": 0,
+          "y": 54,
+          "width": 402,
+          "height": 56,
+          "fills": [],
+          "children": [
+            {
+              "id": "I583:12313;552:2111",
+              "name": "Volver",
+              "type": "FRAME",
+              "x": 8,
+              "y": 6,
+              "width": 44,
+              "height": 44
+            },
+            {
+              "id": "I583:12313;552:2115",
+              "name": "Contexto y cambio de tienda",
+              "type": "FRAME",
+              "x": 60,
+              "y": 6,
+              "width": 282,
+              "height": 44
+            },
+            {
+              "id": "I583:12313;552:2118",
+              "name": "Más · Ayuda, servicios y códigos",
+              "type": "FRAME",
+              "x": 350,
+              "y": 6,
+              "width": 44,
+              "height": 44
+            }
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "id": "I583:12313;552:2100;5465:16809",
+          "text": "9:41",
+          "font": {
+            "family": "SF Pro",
+            "style": "Semibold",
+            "variationSettings": {
+              "wght": 590,
+              "wdth": 100
+            }
+          },
+          "fontSize": 17,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 22
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:be4259bb75a4279fc39e5100262719271f57a243/5720:158"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12313;552:2100;5465:16808"
+        },
+        {
+          "id": "I583:12313;552:2116",
+          "text": "Modo Tienda",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12313;552:2115"
+        },
+        {
+          "id": "I583:12313;552:2117",
+          "text": "Sodimac Ñuñoa · Cambiar",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12313;552:2115"
+        },
+        {
+          "id": "I583:12313;552:2123",
+          "text": "Más",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12313;552:2118"
+        }
+      ]
+    },
+    {
+      "id": "583:11941",
+      "name": "Propuesta · Menú Más",
+      "width": 402,
+      "height": 874,
+      "children": [
+        {
+          "id": "583:11942",
+          "name": "Header · Cambiar tienda y Más",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 110,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "I583:11942;552:2100",
+              "name": "Status bar",
+              "type": "INSTANCE",
+              "x": 0,
+              "y": 0,
+              "width": 402,
+              "height": 54
+            },
+            {
+              "id": "I583:11942;552:2110",
+              "name": "Navegación",
+              "type": "FRAME",
+              "x": 0,
+              "y": 54,
+              "width": 402,
+              "height": 56
+            }
+          ]
+        },
+        {
+          "id": "583:11943",
+          "name": "Buscar · Contenido",
+          "type": "FRAME",
+          "x": 0,
+          "y": 110,
+          "width": 402,
+          "height": 674,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.95686274766922,
+                "g": 0.9607843160629272,
+                "b": 0.9647058844566345
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:13"
+                }
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "583:11944",
+              "name": "Tienda / Buscar o escanear",
+              "type": "INSTANCE",
+              "x": 12,
+              "y": 16,
+              "width": 378,
+              "height": 44
+            },
+            {
+              "id": "583:11945",
+              "name": "Buscador · Tornillos",
+              "type": "FRAME",
+              "x": 12,
+              "y": 72,
+              "width": 378,
+              "height": 44
+            },
+            {
+              "id": "583:11948",
+              "name": "Resultados · Tornillos",
+              "type": "FRAME",
+              "x": 12,
+              "y": 128,
+              "width": 378,
+              "height": 112
+            },
+            {
+              "id": "583:11953",
+              "name": "Mapa y ubicación del producto",
+              "type": "FRAME",
+              "x": 12,
+              "y": 252,
+              "width": 378,
+              "height": 410
+            }
+          ]
+        },
+        {
+          "id": "583:12029",
+          "name": "Navegación inferior · Carrito central",
+          "type": "INSTANCE",
+          "x": 0,
+          "y": 784,
+          "width": 402,
+          "height": 90,
+          "fills": [],
+          "children": [
+            {
+              "id": "I583:12029;497:1178",
+              "name": "Navegación · Versión ajustada por Isabel",
+              "type": "FRAME",
+              "x": 0,
+              "y": -18,
+              "width": 402,
+              "height": 108
+            }
+          ]
+        },
+        {
+          "id": "583:12030",
+          "name": "Fondo del menú",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 874,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": "583:12031",
+          "name": "Más en esta tienda · Panel inferior",
+          "type": "FRAME",
+          "x": 0,
+          "y": 466,
+          "width": 402,
+          "height": 408,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "583:12032",
+              "name": "Tirador",
+              "type": "RECTANGLE",
+              "x": 185,
+              "y": 12,
+              "width": 32,
+              "height": 4
+            },
+            {
+              "id": "583:12033",
+              "name": "Encabezado del panel",
+              "type": "FRAME",
+              "x": 12,
+              "y": 24,
+              "width": 378,
+              "height": 52
+            },
+            {
+              "id": "583:12039",
+              "name": "Accesos secundarios",
+              "type": "FRAME",
+              "x": 12,
+              "y": 84,
+              "width": 378,
+              "height": 240
+            },
+            {
+              "id": "583:12043",
+              "name": "Home indicator",
+              "type": "RECTANGLE",
+              "x": 134,
+              "y": 395,
+              "width": 134,
+              "height": 5
+            }
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "id": "I583:11942;552:2100;5465:16809",
+          "text": "9:41",
+          "font": {
+            "family": "SF Pro",
+            "style": "Semibold",
+            "variationSettings": {
+              "wght": 590,
+              "wdth": 100
+            }
+          },
+          "fontSize": 17,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 22
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:be4259bb75a4279fc39e5100262719271f57a243/5720:158"
+                }
+              }
+            }
+          ],
+          "parent": "I583:11942;552:2100;5465:16808"
+        },
+        {
+          "id": "I583:11942;552:2116",
+          "text": "Modo Tienda",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "I583:11942;552:2115"
+        },
+        {
+          "id": "I583:11942;552:2117",
+          "text": "Sodimac Ñuñoa · Cambiar",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "I583:11942;552:2115"
+        },
+        {
+          "id": "I583:11942;552:2123",
+          "text": "Más",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "I583:11942;552:2118"
+        },
+        {
+          "id": "I583:11944;319:3901",
+          "text": "Buscar",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "I583:11944;319:3899"
+        },
+        {
+          "id": "I583:11944;319:3904",
+          "text": "Escanear",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "I583:11944;319:3902"
+        },
+        {
+          "id": "583:11946",
+          "text": "Tornillos",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 14,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "583:11945"
+        },
+        {
+          "id": "583:11955",
+          "text": "Ubicación del producto",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "583:11954"
+        },
+        {
+          "id": "583:12016",
+          "text": "Pinturas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "583:12015"
+        },
+        {
+          "id": "583:12017",
+          "text": "Herramientas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "583:12015"
+        },
+        {
+          "id": "583:12018",
+          "text": "Hogar",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "583:12015"
+        },
+        {
+          "id": "583:12019",
+          "text": "Cajas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "583:12015"
+        },
+        {
+          "id": "583:12020",
+          "text": "12",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "583:12015"
+        },
+        {
+          "id": "583:12021",
+          "text": "B",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "583:12015"
+        },
+        {
+          "id": "583:12026",
+          "text": "Pasillo 12 · estante B",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "parent": "583:12025"
+        },
+        {
+          "id": "583:12028",
+          "text": "Entrada",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "583:12027"
+        },
+        {
+          "id": "I583:12029;497:1185",
+          "text": "Inicio",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 10,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 12
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12029;497:1181"
+        },
+        {
+          "id": "I583:12029;497:1192",
+          "text": "Categorías",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 10,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 12
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12029;497:1186"
+        },
+        {
+          "id": "I583:12029;497:1195",
+          "text": "Carrito",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 10,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 12
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12029;497:1193"
+        },
+        {
+          "id": "I583:12029;497:1203",
+          "text": "Listas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 10,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 12
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12029;497:1196"
+        },
+        {
+          "id": "I583:12029;497:1208",
+          "text": "Cuenta",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 10,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 12
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "I583:12029;497:1204"
+        },
+        {
+          "id": "583:12035",
+          "text": "En esta tienda",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 16,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 20
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "583:12034"
+        },
+        {
+          "id": "583:12036",
+          "text": "Sodimac Ñuñoa",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "583:12034"
+        }
+      ]
+    },
+    {
+      "id": "319:3992",
+      "name": "Plano arquitectónico de tienda · Pasillo 12 · Estante B",
+      "width": 354,
+      "height": 354,
+      "children": [
+        {
+          "id": "347:3694",
+          "name": "Arquitectura · Muros, accesos, columnas y mobiliario",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 354,
+          "height": 318,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "children": [
+            {
+              "id": "347:3695",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 01",
+              "type": "VECTOR",
+              "x": 12,
+              "y": 10,
+              "width": 330,
+              "height": 296
+            },
+            {
+              "id": "348:3694",
+              "name": "Área seleccionada · Pasillo 12",
+              "type": "RECTANGLE",
+              "x": 268,
+              "y": 64,
+              "width": 66,
+              "height": 164
+            },
+            {
+              "id": "347:3696",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 02",
+              "type": "VECTOR",
+              "x": 16,
+              "y": 14,
+              "width": 322,
+              "height": 288
+            },
+            {
+              "id": "347:3697",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 03",
+              "type": "VECTOR",
+              "x": 12,
+              "y": 12,
+              "width": 208,
+              "height": 234
+            },
+            {
+              "id": "347:3698",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 04",
+              "type": "VECTOR",
+              "x": 42,
+              "y": 42,
+              "width": 156,
+              "height": 204
+            },
+            {
+              "id": "347:3699",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 05",
+              "type": "VECTOR",
+              "x": 168,
+              "y": 301,
+              "width": 38,
+              "height": 8
+            },
+            {
+              "id": "347:3700",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 06",
+              "type": "VECTOR",
+              "x": 168,
+              "y": 284,
+              "width": 38,
+              "height": 18
+            },
+            {
+              "id": "347:3701",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 100,
+              "y": 90,
+              "width": 14,
+              "height": 116
+            },
+            {
+              "id": "347:3704",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 130,
+              "y": 90,
+              "width": 14,
+              "height": 116
+            },
+            {
+              "id": "347:3707",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 160,
+              "y": 90,
+              "width": 14,
+              "height": 116
+            },
+            {
+              "id": "347:3710",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 190,
+              "y": 90,
+              "width": 14,
+              "height": 116
+            },
+            {
+              "id": "347:3713",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 220,
+              "y": 90,
+              "width": 14,
+              "height": 116
+            },
+            {
+              "id": "347:3716",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 278,
+              "y": 80,
+              "width": 12,
+              "height": 126
+            },
+            {
+              "id": "347:3719",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 318,
+              "y": 80,
+              "width": 12,
+              "height": 126
+            },
+            {
+              "id": "347:3722",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 28,
+              "y": 106,
+              "width": 42,
+              "height": 14
+            },
+            {
+              "id": "347:3725",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 28,
+              "y": 150,
+              "width": 42,
+              "height": 14
+            },
+            {
+              "id": "347:3728",
+              "name": "Grupo · Arquitectura · Muros, accesos, columnas y mobiliario",
+              "type": "GROUP",
+              "x": 28,
+              "y": 194,
+              "width": 42,
+              "height": 14
+            },
+            {
+              "id": "347:3731",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 07",
+              "type": "VECTOR",
+              "x": 86,
+              "y": 78,
+              "width": 4,
+              "height": 4
+            },
+            {
+              "id": "347:3732",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 08",
+              "type": "VECTOR",
+              "x": 86,
+              "y": 212,
+              "width": 4,
+              "height": 4
+            },
+            {
+              "id": "347:3733",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 09",
+              "type": "VECTOR",
+              "x": 240,
+              "y": 78,
+              "width": 4,
+              "height": 4
+            },
+            {
+              "id": "347:3734",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 10",
+              "type": "VECTOR",
+              "x": 240,
+              "y": 212,
+              "width": 4,
+              "height": 4
+            },
+            {
+              "id": "347:3735",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 11",
+              "type": "VECTOR",
+              "x": 60,
+              "y": 246,
+              "width": 24,
+              "height": 12
+            },
+            {
+              "id": "347:3736",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 12",
+              "type": "VECTOR",
+              "x": 75,
+              "y": 248,
+              "width": 6,
+              "height": 4
+            },
+            {
+              "id": "347:3737",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 13",
+              "type": "VECTOR",
+              "x": 100,
+              "y": 246,
+              "width": 24,
+              "height": 12
+            },
+            {
+              "id": "347:3738",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 14",
+              "type": "VECTOR",
+              "x": 115,
+              "y": 248,
+              "width": 6,
+              "height": 4
+            },
+            {
+              "id": "347:3739",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 15",
+              "type": "VECTOR",
+              "x": 140,
+              "y": 246,
+              "width": 24,
+              "height": 12
+            },
+            {
+              "id": "347:3740",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 16",
+              "type": "VECTOR",
+              "x": 155,
+              "y": 248,
+              "width": 6,
+              "height": 4
+            },
+            {
+              "id": "347:3741",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 17",
+              "type": "VECTOR",
+              "x": 22,
+              "y": 20,
+              "width": 42,
+              "height": 8
+            },
+            {
+              "id": "347:3742",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 18",
+              "type": "VECTOR",
+              "x": 36,
+              "y": 20,
+              "width": 14,
+              "height": 8
+            },
+            {
+              "id": "347:3743",
+              "name": "Trazo · Arquitectura · Muros, accesos, columnas y mobiliario · 19",
+              "type": "VECTOR",
+              "x": 154,
+              "y": 24,
+              "width": 48,
+              "height": 8
+            }
+          ]
+        },
+        {
+          "id": "347:3744",
+          "name": "Área seleccionada · Pasillo 12 y estante B",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 354,
+          "height": 318,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "children": [
+            {
+              "id": "347:3746",
+              "name": "Trazo · Área seleccionada · Pasillo 12 y estante B · 01",
+              "type": "VECTOR",
+              "x": 318,
+              "y": 122,
+              "width": 12,
+              "height": 42
+            },
+            {
+              "id": "347:3747",
+              "name": "Trazo · Área seleccionada · Pasillo 12 y estante B · 02",
+              "type": "VECTOR",
+              "x": 318,
+              "y": 136,
+              "width": 12,
+              "height": 14
+            },
+            {
+              "id": "347:3748",
+              "name": "Trazo · Área seleccionada · Pasillo 12 y estante B · 03",
+              "type": "VECTOR",
+              "x": 302,
+              "y": 54,
+              "width": 8,
+              "height": 6
+            }
+          ]
+        },
+        {
+          "id": "347:3749",
+          "name": "Recorrido entre acceso y producto",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 354,
+          "height": 318,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "children": [
+            {
+              "id": "347:3750",
+              "name": "Trazo · Recorrido entre acceso y producto · 01",
+              "type": "VECTOR",
+              "x": 182,
+              "y": 160,
+              "width": 126,
+              "height": 118
+            },
+            {
+              "id": "347:3751",
+              "name": "Trazo · Recorrido entre acceso y producto · 02",
+              "type": "VECTOR",
+              "x": 182,
+              "y": 160,
+              "width": 126,
+              "height": 118
+            }
+          ]
+        },
+        {
+          "id": "347:3752",
+          "name": "Rótulos del plano",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 354,
+          "height": 318,
+          "fills": [],
+          "children": [
+            {
+              "id": "347:3753",
+              "name": "Zona",
+              "type": "TEXT",
+              "x": 22,
+              "y": 76,
+              "width": 58,
+              "height": 16
+            },
+            {
+              "id": "347:3754",
+              "name": "Zona",
+              "type": "TEXT",
+              "x": 95,
+              "y": 68,
+              "width": 143,
+              "height": 16
+            },
+            {
+              "id": "347:3755",
+              "name": "Zona",
+              "type": "TEXT",
+              "x": 27,
+              "y": 174,
+              "width": 46,
+              "height": 16
+            },
+            {
+              "id": "347:3756",
+              "name": "Cajas",
+              "type": "TEXT",
+              "x": 68,
+              "y": 263,
+              "width": 87,
+              "height": 16
+            },
+            {
+              "id": "347:3757",
+              "name": "Pasillo",
+              "type": "TEXT",
+              "x": 295,
+              "y": 207,
+              "width": 26,
+              "height": 16
+            },
+            {
+              "id": "347:3758",
+              "name": "Estante",
+              "type": "TEXT",
+              "x": 331,
+              "y": 135,
+              "width": 12,
+              "height": 16
+            }
+          ]
+        },
+        {
+          "id": "347:3759",
+          "name": "Punto de acceso",
+          "type": "ELLIPSE",
+          "x": 178,
+          "y": 274,
+          "width": 8,
+          "height": 8,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": "319:4021",
+          "name": "Ubicación del producto",
+          "type": "FRAME",
+          "x": 294,
+          "y": 132,
+          "width": 28,
+          "height": 28,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "319:4022",
+              "name": "Pin de producto",
+              "type": "INSTANCE",
+              "x": 5,
+              "y": 5,
+              "width": 18,
+              "height": 18
+            }
+          ]
+        },
+        {
+          "id": "319:4025",
+          "name": "Ubicación completa · Pasillo 12 · estante B",
+          "type": "FRAME",
+          "x": 150,
+          "y": 26,
+          "width": 192,
+          "height": 28,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "319:4026",
+              "name": "Ubicación completa",
+              "type": "TEXT",
+              "x": 8,
+              "y": 6,
+              "width": 176,
+              "height": 16
+            }
+          ]
+        },
+        {
+          "id": "319:4027",
+          "name": "Entrada",
+          "type": "FRAME",
+          "x": 143,
+          "y": 285,
+          "width": 78,
+          "height": 24,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "319:4028",
+              "name": "Entrada",
+              "type": "TEXT",
+              "x": 0,
+              "y": 6,
+              "width": 78,
+              "height": 16
+            }
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "id": "347:3753",
+          "text": "Pinturas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "347:3752"
+        },
+        {
+          "id": "347:3754",
+          "text": "Herramientas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "347:3752"
+        },
+        {
+          "id": "347:3755",
+          "text": "Hogar",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "347:3752"
+        },
+        {
+          "id": "347:3756",
+          "text": "Cajas",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.3843137323856354,
+                "g": 0.4000000059604645,
+                "b": 0.4274509847164154
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:12"
+                }
+              }
+            }
+          ],
+          "parent": "347:3752"
+        },
+        {
+          "id": "347:3757",
+          "text": "12",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "347:3752"
+        },
+        {
+          "id": "347:3758",
+          "text": "B",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.34117648005485535,
+                "b": 0.658823549747467
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:15"
+                }
+              }
+            }
+          ],
+          "parent": "347:3752"
+        },
+        {
+          "id": "319:4026",
+          "text": "Pasillo 12 · estante B",
+          "font": {
+            "family": "Lato",
+            "style": "SemiBold"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "parent": "319:4025"
+        },
+        {
+          "id": "319:4028",
+          "text": "Entrada",
+          "font": {
+            "family": "Lato",
+            "style": "Regular"
+          },
+          "fontSize": 12,
+          "lineHeight": {
+            "unit": "PIXELS",
+            "value": 16
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.09019608050584793,
+                "g": 0.09803921729326248,
+                "b": 0.10980392247438431
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              }
+            }
+          ],
+          "parent": "319:4027"
+        }
+      ]
+    },
+    {
+      "headerComponent": "552:2099",
+      "interactions": [
+        {
+          "id": "583:12040",
+          "name": "Acceso · Ayuda",
+          "reactions": []
+        },
+        {
+          "id": "583:12041",
+          "name": "Acceso · Servicios",
+          "reactions": []
+        },
+        {
+          "id": "583:12042",
+          "name": "Acceso · Códigos de pago",
+          "reactions": []
+        }
+      ]
+    }
+  ],
+  "figmaEdited": false,
+  "assetManifest": "outputs/actualizacion-modo-tienda-20261130/asset-manifest.json"
+}

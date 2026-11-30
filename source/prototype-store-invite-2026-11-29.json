@@ -1,0 +1,514 @@
+{
+  "date": "2026-11-29",
+  "sourceCard": "566:1183",
+  "selectedReference": "521:11639",
+  "method": "Figma vivo + Chrome real mediante CUA",
+  "checks": [
+    {
+      "context": "Diseño y decoración",
+      "expectedNode": "223:120",
+      "geometry": {
+        "animatedTags": 4,
+        "art": {
+          "box": [
+            262,
+            52,
+            112,
+            88
+          ],
+          "image": [
+            237,
+            21.578,
+            149.703,
+            150.422
+          ],
+          "natural": [
+            1024,
+            1024
+          ],
+          "src": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png"
+        },
+        "background": "rgb(237, 244, 252)",
+        "brokenImages": [],
+        "card": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "color": "rgb(23, 25, 28)",
+        "cta": {
+          "box": [
+            12,
+            96,
+            186,
+            44
+          ],
+          "disabled": null,
+          "font": "600 15px / 20px Lato, sans-serif",
+          "text": "Ingresa al Modo tienda"
+        },
+        "description": {
+          "box": [
+            12,
+            52,
+            234,
+            36
+          ],
+          "color": "rgb(98, 102, 109)",
+          "font": "13px / 18px Lato, sans-serif",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        "headerScan": 1,
+        "masonryHeight": 719,
+        "node": "223:120",
+        "oldCards": 0,
+        "productCards": 4,
+        "title": {
+          "box": [
+            12,
+            24,
+            362,
+            20
+          ],
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Te acompañamos en la tienda"
+        },
+        "videoControls": false
+      },
+      "mapNode": "319:3919",
+      "returnNode": "223:120"
+    },
+    {
+      "context": "Compras cotidianas",
+      "expectedNode": "223:735",
+      "geometry": {
+        "animatedTags": 4,
+        "art": {
+          "box": [
+            262,
+            52,
+            112,
+            88
+          ],
+          "image": [
+            237,
+            21.578,
+            149.703,
+            150.422
+          ],
+          "natural": [
+            1024,
+            1024
+          ],
+          "src": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png"
+        },
+        "background": "rgb(237, 244, 252)",
+        "brokenImages": [],
+        "card": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "color": "rgb(23, 25, 28)",
+        "cta": {
+          "box": [
+            12,
+            96,
+            186,
+            44
+          ],
+          "disabled": null,
+          "font": "600 15px / 20px Lato, sans-serif",
+          "text": "Ingresa al Modo tienda"
+        },
+        "description": {
+          "box": [
+            12,
+            52,
+            234,
+            36
+          ],
+          "color": "rgb(98, 102, 109)",
+          "font": "13px / 18px Lato, sans-serif",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        "headerScan": 1,
+        "masonryHeight": 719,
+        "node": "223:735",
+        "oldCards": 0,
+        "productCards": 4,
+        "title": {
+          "box": [
+            12,
+            24,
+            362,
+            20
+          ],
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Te acompañamos en la tienda"
+        },
+        "videoControls": false
+      },
+      "mapNode": "319:3919",
+      "returnNode": "223:735"
+    },
+    {
+      "context": "Construcción y oficio",
+      "expectedNode": "223:1277",
+      "geometry": {
+        "animatedTags": 4,
+        "art": {
+          "box": [
+            262,
+            52,
+            112,
+            88
+          ],
+          "image": [
+            237,
+            21.578,
+            149.703,
+            150.422
+          ],
+          "natural": [
+            1024,
+            1024
+          ],
+          "src": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png"
+        },
+        "background": "rgb(237, 244, 252)",
+        "brokenImages": [],
+        "card": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "color": "rgb(23, 25, 28)",
+        "cta": {
+          "box": [
+            12,
+            96,
+            186,
+            44
+          ],
+          "disabled": null,
+          "font": "600 15px / 20px Lato, sans-serif",
+          "text": "Ingresa al Modo tienda"
+        },
+        "description": {
+          "box": [
+            12,
+            52,
+            234,
+            36
+          ],
+          "color": "rgb(98, 102, 109)",
+          "font": "13px / 18px Lato, sans-serif",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        "headerScan": 1,
+        "masonryHeight": 719,
+        "node": "223:1277",
+        "oldCards": 0,
+        "productCards": 4,
+        "title": {
+          "box": [
+            12,
+            24,
+            362,
+            20
+          ],
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Te acompañamos en la tienda"
+        },
+        "videoControls": false
+      },
+      "mapNode": "319:3919",
+      "returnNode": "223:1277"
+    },
+    {
+      "context": "Black Friday",
+      "expectedNode": "273:31225",
+      "geometry": {
+        "animatedTags": 6,
+        "art": {
+          "box": [
+            262,
+            52,
+            112,
+            88
+          ],
+          "image": [
+            237,
+            21.578,
+            149.703,
+            150.422
+          ],
+          "natural": [
+            1024,
+            1024
+          ],
+          "src": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png"
+        },
+        "background": "rgb(237, 244, 252)",
+        "brokenImages": [],
+        "card": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "color": "rgb(23, 25, 28)",
+        "cta": {
+          "box": [
+            12,
+            96,
+            186,
+            44
+          ],
+          "disabled": null,
+          "font": "600 15px / 20px Lato, sans-serif",
+          "text": "Ingresa al Modo tienda"
+        },
+        "description": {
+          "box": [
+            12,
+            52,
+            234,
+            36
+          ],
+          "color": "rgb(98, 102, 109)",
+          "font": "13px / 18px Lato, sans-serif",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        "headerScan": 1,
+        "masonryHeight": 1045,
+        "node": "273:31225",
+        "oldCards": 0,
+        "productCards": 6,
+        "title": {
+          "box": [
+            12,
+            24,
+            362,
+            20
+          ],
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Te acompañamos en la tienda"
+        }
+      },
+      "mapNode": "319:3919",
+      "returnNode": "273:31225"
+    },
+    {
+      "context": "Modo Tienda · Home",
+      "expectedNode": "291:3206",
+      "geometry": {
+        "animatedTags": 4,
+        "art": {
+          "box": [
+            262,
+            52,
+            112,
+            88
+          ],
+          "image": [
+            237,
+            21.578,
+            149.703,
+            150.422
+          ],
+          "natural": [
+            1024,
+            1024
+          ],
+          "src": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png"
+        },
+        "background": "rgb(237, 244, 252)",
+        "brokenImages": [],
+        "card": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "color": "rgb(23, 25, 28)",
+        "cta": {
+          "box": [
+            12,
+            96,
+            186,
+            44
+          ],
+          "disabled": null,
+          "font": "600 15px / 20px Lato, sans-serif",
+          "text": "Ingresa al Modo tienda"
+        },
+        "description": {
+          "box": [
+            12,
+            52,
+            234,
+            36
+          ],
+          "color": "rgb(98, 102, 109)",
+          "font": "13px / 18px Lato, sans-serif",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        "headerScan": 1,
+        "masonryHeight": 719,
+        "node": "291:3206",
+        "oldCards": 0,
+        "productCards": 4,
+        "title": {
+          "box": [
+            12,
+            24,
+            362,
+            20
+          ],
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Te acompañamos en la tienda"
+        },
+        "videoControls": false
+      },
+      "mapNode": "319:3919",
+      "returnNode": "291:3206"
+    },
+    {
+      "context": "Recorrido completo desde Construcción",
+      "nodes": [
+        "427:5864",
+        "319:4146",
+        "427:5864",
+        "319:3919",
+        "223:1277"
+      ]
+    },
+    {
+      "context": "Primer ingreso como invitado",
+      "geometry": {
+        "animatedTags": 2,
+        "art": {
+          "box": [
+            262,
+            52,
+            112,
+            88
+          ],
+          "image": [
+            237,
+            21.578,
+            149.703,
+            150.422
+          ],
+          "natural": [
+            1024,
+            1024
+          ],
+          "src": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png"
+        },
+        "background": "rgb(237, 244, 252)",
+        "brokenImages": [],
+        "card": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "color": "rgb(23, 25, 28)",
+        "cta": {
+          "box": [
+            12,
+            96,
+            186,
+            44
+          ],
+          "disabled": null,
+          "font": "600 15px / 20px Lato, sans-serif",
+          "text": "Ingresa al Modo tienda"
+        },
+        "description": {
+          "box": [
+            12,
+            52,
+            234,
+            36
+          ],
+          "color": "rgb(98, 102, 109)",
+          "font": "13px / 18px Lato, sans-serif",
+          "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda."
+        },
+        "headerScan": 1,
+        "masonryHeight": 719,
+        "node": "223:735",
+        "oldCards": 0,
+        "productCards": 2,
+        "title": {
+          "box": [
+            12,
+            24,
+            362,
+            20
+          ],
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Te acompañamos en la tienda"
+        },
+        "videoControls": false
+      },
+      "map": "319:3919",
+      "back": "223:735"
+    },
+    {
+      "context": "Móvil 390 × 844 y CTA con teclado",
+      "card": {
+        "bottom": 764.471435546875,
+        "height": 110.6668701171875,
+        "left": 64.76557159423828,
+        "right": 325.2376174926758,
+        "top": 653.8045654296875,
+        "width": 260.4720458984375,
+        "x": 64.76557159423828,
+        "y": 653.8045654296875
+      },
+      "device": {
+        "bottom": 836,
+        "height": 589.7734375,
+        "left": 59.3671875,
+        "right": 330.635986328125,
+        "top": 246.2265625,
+        "width": 271.268798828125,
+        "x": 59.3671875,
+        "y": 246.2265625
+      },
+      "horizontalOverflow": false,
+      "verticalOverflow": false,
+      "viewport": [
+        390,
+        844
+      ],
+      "map": "319:3919"
+    },
+    {
+      "context": "Demo embebida",
+      "height": 164,
+      "image": 1024,
+      "title": "Te acompañamos en la tienda",
+      "width": 386,
+      "map": "319:3919",
+      "back": "223:735"
+    }
+  ],
+  "errors": [],
+  "embeddedErrors": [],
+  "figmaEdited": false,
+  "staticSyntax": "prototype.js, assets-map.js y scripts/qa-prototype.cjs válidos mediante vm.Script; runner CLI no ejecutado",
+  "screenshots": [
+    "review/store-invite-2026-11-29/home-card.jpg",
+    "review/store-invite-2026-11-29/ingreso-mapa.jpg",
+    "review/store-invite-2026-11-29/mobile-card.jpg"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "date": "2026-11-30",
+  "version": 33,
+  "page": "12:874",
+  "cardCount": 38,
+  "screens": [
+    {
+      "screen": "223:120",
+      "count": 5,
+      "skus": [
+        "152521847",
+        "151522269",
+        "110108917",
+        "146582011",
+        "110132226"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    },
+    {
+      "screen": "223:735",
+      "count": 5,
+      "skus": [
+        "110226030",
+        "110256773",
+        "110602382",
+        "110385417",
+        "148172827"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    },
+    {
+      "screen": "223:1277",
+      "count": 5,
+      "skus": [
+        "117733600",
+        "131706406",
+        "141031537",
+        "141032003",
+        "130607595"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    },
+    {
+      "screen": "223:1819",
+      "count": 6,
+      "skus": [
+        "110226030",
+        "110256773",
+        "152521847",
+        "110385417",
+        "117733600",
+        "131706406"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    },
+    {
+      "screen": "235:2564",
+      "count": 6,
+      "skus": [
+        "110226030",
+        "110256773",
+        "152521847",
+        "110385417",
+        "117733600",
+        "131706406"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    },
+    {
+      "screen": "273:31225",
+      "count": 6,
+      "skus": [
+        "110226030",
+        "110256773",
+        "152521847",
+        "110385417",
+        "117733600",
+        "131706406"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    },
+    {
+      "screen": "291:3206",
+      "count": 5,
+      "skus": [
+        "152521847",
+        "151522269",
+        "110108917",
+        "146582011",
+        "110132226"
+      ],
+      "duplicates": 0,
+      "nativeInstances": true,
+      "font": "Lato"
+    }
+  ],
+  "baseProfilesUniqueSkuCount": 15,
+  "catalogAndPhotoMatch": true,
+  "nativeInstances": true,
+  "fonts": "Lato",
+  "preservedSourceFiles": {
+    "slides-data.js": true,
+    "prototype.js": true,
+    "prototype-current.css": true,
+    "prototype.css": true,
+    "presentation.css": true,
+    "storytelling.css": true,
+    "icons.js": true,
+    "assets-map.js": true
+  },
+  "otherReferencesUnchanged": [
+    "223-78.png",
+    "319-4062.png",
+    "223-57.png",
+    "583-11939.png",
+    "223-2.png",
+    "427-5864.png",
+    "223-30.png",
+    "291-3177.png",
+    "319-3992.png",
+    "301-3778.png",
+    "319-4146.png",
+    "223-12.png",
+    "223-99.png",
+    "319-3919.png"
+  ],
+  "conversionPixelEquality": true,
+  "cache": "presentation 20261130-33; prototype current CSS 20261130-32; prototype JS 20261130-24",
+  "scope": "Solo Flujo final; sin nuevas escrituras en componentes o exploraciones históricas en esta reanudación.",
+  "pdf": {
+    "pages": 18,
+    "textsPreservedOnAllPagesComparedWithPreviousZip": true,
+    "clipping": [],
+    "renderedAndReviewed": [
+      1,
+      14,
+      15,
+      16,
+      18
+    ]
+  },
+  "browser": {
+    "source": "homes-browser-completed-2026-11-30-v33.json",
+    "casesChecked": 5,
+    "duplicatesPerHome": 0,
+    "allProductImagesLoaded": true,
+    "presentationImagesLoaded": true,
+    "horizontalOverflow": false,
+    "consoleWarningsAndErrors": 0
+  },
+  "figma": {
+    "page": "12:874",
+    "cardInstances": 38,
+    "persistentNativeInstancesVerified": true,
+    "source": "homes-final-cards-2026-11-30-v33.json",
+    "newCardIds": [
+      "653:2812",
+      "653:2834",
+      "653:2856"
+    ],
+    "homeContainersDetachedLocally": [
+      "648:1303",
+      "648:2227",
+      "648:3151"
+    ],
+    "sharedProductComponentUnchanged": true,
+    "otherPagesWrittenOnResume": false
+  },
+  "upperContentPixels": {
+    "source": "homes-upper-content-check-2026-11-30-v33.json",
+    "identicalToPreviousLiveScreenshotAboveProductSection": true,
+    "region": [
+      0,
+      0,
+      402,
+      780
+    ]
+  }
+}

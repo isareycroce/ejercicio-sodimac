@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-30",
+  "version": "v20",
+  "originChat": "Correcciones de prototipo y slides solicitadas por Isabel",
+  "figmaSession": "3b2ed807-24be-422f-b4bf-93d2f181fa83",
+  "figmaEdited": false,
+  "requestedChanges": [
+    {
+      "target": "319:4146",
+      "result": "Ficha implementada con foto 378×222, separación 32, detalles separados por 12, cuerpo blanco y acciones fijas a y728."
+    },
+    {
+      "target": "291:3253 / 291:3262",
+      "result": "Aviso superior del Home con CTA blanco, borde #DFE2E6 y texto #17191C; sigue abriendo el mapa."
+    },
+    {
+      "target": "Slide 3 / diagnostico",
+      "result": "Bajada exacta de Isabel; eliminado el párrafo sombreado separado. Una fuente debajo de cada párrafo, con destinos conservados."
+    },
+    {
+      "target": "Slide 8 / priorizacion",
+      "result": "Eliminada la recomendación del 15–20% del cuerpo y de las notas. Criterios, enlaces y body15px conservados."
+    },
+    {
+      "target": "Slide 14 anterior → 15 actual / flujo-entrada",
+      "result": "Un único CTA «ver flujo completo» a 12:874."
+    },
+    {
+      "target": "Slide 15 anterior → 14 actual / decision-jerarquia",
+      "result": "Home actual y fuentes retiradas."
+    },
+    {
+      "target": "Orden",
+      "result": "14 Arquitectura del Home; 15 Flujo de registro e intereses; 16 Cuatro escenarios de personalización."
+    },
+    {
+      "target": "Slide 17 / medicion",
+      "result": "Fuentes retiradas."
+    }
+  ],
+  "chrome": {
+    "surface": "Chrome real mediante CUA",
+    "desktopViewport": [
+      1175,
+      714
+    ],
+    "presentationViewport": [
+      1309,
+      656
+    ],
+    "prototypeMobileViewport": [
+      390,
+      844
+    ],
+    "checks": [
+      "Slide 3: cuatro fuentes en su artículo, debajo del párrafo y sin desborde horizontal en escritorio.",
+      "Índice y navegación 14→15→16→17 coinciden con el nuevo orden.",
+      "Flujo de intereses: un enlace visible al destino exacto y etiqueta exacta en minúscula.",
+      "Arquitectura: Home actual y sin fuentes.",
+      "Slide 8: párrafo retirado; cinco enlaces conservados.",
+      "Slide 17: sin fuentes.",
+      "Home Tienda→mapa→cámara→ficha→cámara→mapa→Home de origen.",
+      "Guardar en favoritos conserva el estado local.",
+      "Ficha completa dentro del viewport móvil; todos sus recursos cargados.",
+      "Sin avisos ni errores de consola observados en el prototipo."
+    ],
+    "productGeometry": {
+      "photo": {
+        "x": 12,
+        "y": 122,
+        "width": 378,
+        "height": 222
+      },
+      "title": {
+        "x": 12,
+        "y": 376,
+        "width": 378,
+        "height": 24,
+        "font": 20,
+        "lineHeight": 24
+      },
+      "subtitle": {
+        "x": 12,
+        "y": 408,
+        "height": 20,
+        "font": 14
+      },
+      "price": {
+        "x": 12,
+        "y": 436,
+        "height": 29,
+        "font": 24
+      },
+      "location": {
+        "x": 12,
+        "y": 477,
+        "width": 378,
+        "height": 68
+      },
+      "features": {
+        "x": 12,
+        "y": 557,
+        "width": 378,
+        "height": 64
+      },
+      "actions": {
+        "x": 0,
+        "y": 728,
+        "width": 402,
+        "height": 146
+      }
+    },
+    "bannerButton": {
+      "width": 378,
+      "height": 44,
+      "background": "#FFFFFF",
+      "border": "#DFE2E6",
+      "color": "#17191C"
+    },
+    "mobilePhone": {
+      "x": 59.3672,
+      "y": 246.2266,
+      "width": 271.2688,
+      "height": 589.7734,
+      "insideViewport": true
+    },
+    "productAssetGeometry": [
+      {
+        "file": "assets/figma/8d2a1db111fbd62eeca82b2c26221d11b3ff57e4.png",
+        "width": 378,
+        "height": 222,
+        "objectFit": "contain",
+        "liveBytesEqual": true
+      },
+      {
+        "file": "assets/store-product/location.svg",
+        "width": 20,
+        "height": 20
+      },
+      {
+        "file": "assets/store-product/plus.svg",
+        "width": 18,
+        "height": 18
+      },
+      {
+        "file": "assets/store-product/heart.svg",
+        "width": 18,
+        "height": 18
+      }
+    ],
+    "screenshotReview": "Capturas observadas en CUA de slide 3, aviso y ficha en escritorio, ficha móvil."
+  },
+  "pdf": {
+    "pages": 18,
+    "clipping": [],
+    "renderedPages": [
+      3,
+      8,
+      14,
+      15,
+      17
+    ],
+    "visualReview": "Sin recortes ni superposiciones materiales en las páginas afectadas.",
+    "flowLinks": 1,
+    "flowLink": "https://www.figma.com/design/0DVaMz2eCLOybguADPNPCm/Ejercicio-Sodimac?node-id=12-874",
+    "render": "review/correcciones-20261130-v20/pdf-revision.png"
+  },
+  "detector": {
+    "advisories": 59,
+    "blocking": 0,
+    "scope": "Archivos modificados completos; incluye avisos de colores/tamaños existentes y metadatos antiguos. Se conserva Figma como referencia.",
+    "report": "review/correcciones-20261130-v20/detector.json"
+  },
+  "limits": [
+    "Entrega local; sin publicación.",
+    "No se modificó Figma, prioridades ni fuentes de las tablas.",
+    "Se conservan las capturas Figma vigentes existentes; este ajuste no resincroniza otros Homes o módulos.",
+    "El selector Cambiar y los destinos adicionales que siguen fuera de la página final mantienen su alcance previo."
+  ]
+}

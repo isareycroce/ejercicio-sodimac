@@ -1,0 +1,302 @@
+[
+  {
+    "path": "assets/references/223-2.png",
+    "hash": null,
+    "bytes": 220985,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-12.png",
+    "hash": null,
+    "bytes": 28276,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-30.png",
+    "hash": null,
+    "bytes": 104288,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-57.png",
+    "hash": null,
+    "bytes": 265462,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-78.png",
+    "hash": null,
+    "bytes": 265040,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-99.png",
+    "hash": null,
+    "bytes": 266423,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-120.png",
+    "hash": null,
+    "bytes": 669168,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-735.png",
+    "hash": null,
+    "bytes": 700913,
+    "changed": false
+  },
+  {
+    "path": "assets/references/223-1277.png",
+    "hash": null,
+    "bytes": 711528,
+    "changed": false
+  },
+  {
+    "path": "assets/references/273-31225.png",
+    "hash": null,
+    "bytes": 763806,
+    "changed": false
+  },
+  {
+    "path": "assets/references/291-3177.png",
+    "hash": null,
+    "bytes": 408140,
+    "changed": false
+  },
+  {
+    "path": "assets/references/291-3206.png",
+    "hash": null,
+    "bytes": 276144,
+    "changed": false
+  },
+  {
+    "path": "assets/references/319-3919.png",
+    "hash": null,
+    "bytes": 65092,
+    "changed": false
+  },
+  {
+    "path": "assets/references/427-5864.png",
+    "hash": null,
+    "bytes": 381413,
+    "changed": false
+  },
+  {
+    "path": "assets/references/319-4146.png",
+    "hash": null,
+    "bytes": 115959,
+    "changed": false
+  },
+  {
+    "path": "assets/references/319-3992.png",
+    "hash": null,
+    "bytes": 12038,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/75dfcc3e0ceab6b62c432785efc078faaa06d97a.jpg",
+    "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+    "bytes": 166973,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/04c22fe734ac814d5a95171637466700ef175a97.jpg",
+    "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+    "bytes": 497273,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7.jpg",
+    "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+    "bytes": 191371,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/b5461ec8e171eec35b6c3f652039fdf33e332e8b.jpg",
+    "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+    "bytes": 115109,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/784d9c9c8ea4903623ab07ee9731d58b29705dff.jpg",
+    "hash": "784d9c9c8ea4903623ab07ee9731d58b29705dff",
+    "bytes": 145523,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/3c15c7e195d99f4945b413aaf53db67d4c674d44.png",
+    "hash": "3c15c7e195d99f4945b413aaf53db67d4c674d44",
+    "bytes": 1680549,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/671dbbbbabd57a9580c9a197a34ab8cc5f1d14f4.png",
+    "hash": "671dbbbbabd57a9580c9a197a34ab8cc5f1d14f4",
+    "bytes": 1316532,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/85c95e46216914341c8e2414331499c8c474084e.png",
+    "hash": "85c95e46216914341c8e2414331499c8c474084e",
+    "bytes": 1411797,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/c667c25578ce9535d4a3334ae1d3c73875590106.png",
+    "hash": "c667c25578ce9535d4a3334ae1d3c73875590106",
+    "bytes": 1402925,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/acbbb5be228fb24f80575c911f811019289cfbf0.jpg",
+    "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+    "bytes": 90594,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/d1717fd98b348ccd83e025cbd3203192a1f29878.png",
+    "hash": "d1717fd98b348ccd83e025cbd3203192a1f29878",
+    "bytes": 1728910,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/7d4d698d6d94671c1c2762cd21b9e81ceb7b6679.jpg",
+    "hash": "7d4d698d6d94671c1c2762cd21b9e81ceb7b6679",
+    "bytes": 29880,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/3f40ab53cfaffa922d2d4aa24df979a81278fa04.png",
+    "hash": "3f40ab53cfaffa922d2d4aa24df979a81278fa04",
+    "bytes": 1523218,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/08bec6b4d45768a6bbe71d0d123ec133624b5136.png",
+    "hash": "08bec6b4d45768a6bbe71d0d123ec133624b5136",
+    "bytes": 1684276,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/f15cfe86365f9a4e5de5520d1b75452754045672.png",
+    "hash": "f15cfe86365f9a4e5de5520d1b75452754045672",
+    "bytes": 1524073,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/6f9bdfe6d9ce6b58891a218406895aeda918de63.png",
+    "hash": "6f9bdfe6d9ce6b58891a218406895aeda918de63",
+    "bytes": 1591141,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/5629c61cb01f46e9921d2da8d9ee90b7ad6ca59f.png",
+    "hash": "5629c61cb01f46e9921d2da8d9ee90b7ad6ca59f",
+    "bytes": 1792562,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/c7d44fc6116ae9d9d599b98b4e4e6086a077b55e.jpg",
+    "hash": "c7d44fc6116ae9d9d599b98b4e4e6086a077b55e",
+    "bytes": 22894,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/82f8479ab5bb7f8f0d126f4de3ac2aaa979da6e0.png",
+    "hash": "82f8479ab5bb7f8f0d126f4de3ac2aaa979da6e0",
+    "bytes": 1410372,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/c5713c66d58aa559d307b3cb1c8c4806644234c2.png",
+    "hash": "c5713c66d58aa559d307b3cb1c8c4806644234c2",
+    "bytes": 1300492,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/977d1869f534b97f92de1bb09b78570de86dae28.jpg",
+    "hash": "977d1869f534b97f92de1bb09b78570de86dae28",
+    "bytes": 58137,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/7a84ea2d0df007c47df778b3e497ba28c2b61a5c.png",
+    "hash": "7a84ea2d0df007c47df778b3e497ba28c2b61a5c",
+    "bytes": 1855344,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/821b37bf5afa0db964baca358c56cfce18609c2f.png",
+    "hash": "821b37bf5afa0db964baca358c56cfce18609c2f",
+    "bytes": 1452157,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/32027020d0579cfbbe927eee3fa72a794efc48e0.png",
+    "hash": "32027020d0579cfbbe927eee3fa72a794efc48e0",
+    "bytes": 1505687,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/279dc1fb877dd6077f051971db837029f0dad188.png",
+    "hash": "279dc1fb877dd6077f051971db837029f0dad188",
+    "bytes": 1284758,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/e6aff11c7aa597dcd98812d6fa9108803642b168.png",
+    "hash": "e6aff11c7aa597dcd98812d6fa9108803642b168",
+    "bytes": 1540024,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/a0a08b04b70d4feb1222ee1d2de9b2436f2d60a8.png",
+    "hash": "a0a08b04b70d4feb1222ee1d2de9b2436f2d60a8",
+    "bytes": 1468845,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/f44adc9a0d79b5ef27d6ceda4f5afdbb9ed2db1e.png",
+    "hash": "f44adc9a0d79b5ef27d6ceda4f5afdbb9ed2db1e",
+    "bytes": 1477131,
+    "changed": true
+  },
+  {
+    "path": "assets/figma/5cba35bfc230c84cb9345fb8bbe72043a6ae2a37.png",
+    "hash": "5cba35bfc230c84cb9345fb8bbe72043a6ae2a37",
+    "bytes": 1579720,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/8d2a1db111fbd62eeca82b2c26221d11b3ff57e4.png",
+    "hash": "8d2a1db111fbd62eeca82b2c26221d11b3ff57e4",
+    "bytes": 1343500,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/4213a5e8bb22466c9e2e0e4c180f74f8c6d40ae7.png",
+    "hash": "4213a5e8bb22466c9e2e0e4c180f74f8c6d40ae7",
+    "bytes": 1302802,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/9ee3e604b418e4f21dc54127c8b9f5da25b945e3.png",
+    "hash": "9ee3e604b418e4f21dc54127c8b9f5da25b945e3",
+    "bytes": 1464411,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/1232d054da95498a57850219e47ae277b5782360.png",
+    "hash": "1232d054da95498a57850219e47ae277b5782360",
+    "bytes": 1460990,
+    "changed": false
+  },
+  {
+    "path": "assets/figma/45b0d1d1b17159a965c1a07e9fdb87a2f7195b30.png",
+    "hash": "45b0d1d1b17159a965c1a07e9fdb87a2f7195b30",
+    "bytes": 2267498,
+    "changed": false
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "version": "v13",
+  "scope": "Animación de etiquetas en todas las cards y autoplay en los espacios de video del prototipo",
+  "cardChecks": [
+    {
+      "context": "Diseño y decoración",
+      "cards": 4,
+      "rotators": 4
+    },
+    {
+      "context": "Compras cotidianas",
+      "cards": 4,
+      "rotators": 4
+    },
+    {
+      "context": "Construcción y oficio",
+      "cards": 4,
+      "rotators": 4
+    },
+    {
+      "context": "Black Friday",
+      "cards": 6,
+      "rotators": 6
+    },
+    {
+      "context": "Modo Tienda · Home",
+      "cards": 4,
+      "rotators": 4
+    }
+  ],
+  "tags": {
+    "holdSeconds": 5,
+    "transitionSeconds": 0.3,
+    "cycleSeconds": 10.6,
+    "direction": "arriba a abajo",
+    "frames": "oferta y Envío Plus+",
+    "percentages": "Conservados; Oferta donde no había un porcentaje",
+    "visibleAnimationObserved": "running",
+    "offerAndShippingPhasesObserved": true
+  },
+  "video": {
+    "file": "assets/videos/interior-living.mp4",
+    "source": "https://www.pexels.com/video/inside-view-of-a-living-room-5824195/",
+    "author": "Charlotte May",
+    "license": "https://www.pexels.com/license/",
+    "illustrativeContent": true,
+    "reusedAcrossExistingSlots": true,
+    "durationSecondsObserved": 11.028333,
+    "bytes": 885446,
+    "autoplayContextsObserved": [
+      "Diseño y decoración",
+      "Compras cotidianas",
+      "Construcción y oficio",
+      "Modo Tienda · Home"
+    ],
+    "muted": true,
+    "loop": true,
+    "playsinline": true,
+    "readyStateObserved": 4,
+    "currentTimeAdvancedObserved": true,
+    "manualPauseResumeObserved": true,
+    "offscreenPauseObserved": true,
+    "hiddenDocumentPauseImplemented": true,
+    "reducedMotionManualPlaybackImplemented": true,
+    "ui": [
+      "Video · Sin sonido",
+      "Pausa/reproducción",
+      "Tiempo restante",
+      "Progreso"
+    ]
+  },
+  "browser": "Chrome",
+  "consoleWarningsErrorsObserved": 0,
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "phoneTop": 246.2265625,
+    "phoneBottom": 836,
+    "fullPhoneVisible": true,
+    "autoplayObserved": true
+  },
+  "syntaxCheck": "node --check prototype.js correcto",
+  "pdf": "Conservado; ajustes solo interactivos del prototipo",
+  "figmaEdited": false,
+  "otherChatChanges": "Navbar Carrito documentada por otro chat en Figma; su sincronización al HTML sigue pendiente. Este cambio se limita a etiquetas y videos."
+}

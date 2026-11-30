@@ -1,0 +1,482 @@
+{
+  "date": "2026-11-29",
+  "fileKey": "0DVaMz2eCLOybguADPNPCm",
+  "selectedCard": "521:11639",
+  "finalComponent": "566:1183",
+  "source": {
+    "id": "566:1183",
+    "type": "COMPONENT",
+    "name": "Final/Modo Tienda/Ingreso desde Home",
+    "box": [
+      32,
+      72,
+      386,
+      164
+    ],
+    "layout": "HORIZONTAL",
+    "primary": "MIN",
+    "counter": "MAX",
+    "gap": 0,
+    "padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.929411768913269,
+          "g": 0.95686274766922,
+          "b": 0.9882352948188782
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:81:16"
+          }
+        }
+      }
+    ],
+    "strokes": [],
+    "radius": 8,
+    "children": [
+      {
+        "id": "566:1184",
+        "type": "FRAME",
+        "name": "Contenido",
+        "box": [
+          0,
+          0,
+          386,
+          164
+        ],
+        "layout": "VERTICAL",
+        "primary": "CENTER",
+        "counter": "MIN",
+        "gap": 16,
+        "padding": [
+          24,
+          12,
+          24,
+          12
+        ],
+        "fills": [],
+        "strokes": [],
+        "radius": 0,
+        "children": [
+          {
+            "id": "566:1185",
+            "type": "FRAME",
+            "name": "Título y acceso a Modo Tienda",
+            "box": [
+              12,
+              24,
+              362,
+              116
+            ],
+            "layout": "VERTICAL",
+            "primary": "MIN",
+            "counter": "MIN",
+            "gap": 8,
+            "padding": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "fills": [],
+            "strokes": [],
+            "radius": 0,
+            "children": [
+              {
+                "id": "566:1186",
+                "type": "TEXT",
+                "name": "Título",
+                "box": [
+                  0,
+                  0,
+                  362,
+                  20
+                ],
+                "padding": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.09019608050584793,
+                      "g": 0.09803921729326248,
+                      "b": 0.10980392247438431
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:81:11"
+                      }
+                    }
+                  }
+                ],
+                "strokes": [],
+                "text": "Te acompañamos en la tienda",
+                "font": {
+                  "family": "Lato",
+                  "style": "SemiBold"
+                },
+                "size": 16,
+                "line": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "textStyle": "S:6f9b499208fcebab5c1fa3014ba97353f2d38c84,"
+              },
+              {
+                "id": "566:1187",
+                "type": "FRAME",
+                "name": "Composición horizontal · Texto y tienda",
+                "box": [
+                  0,
+                  28,
+                  362,
+                  88
+                ],
+                "layout": "HORIZONTAL",
+                "primary": "MIN",
+                "counter": "MAX",
+                "gap": 16,
+                "padding": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "fills": [],
+                "strokes": [],
+                "radius": 0,
+                "children": [
+                  {
+                    "id": "566:1188",
+                    "type": "FRAME",
+                    "name": "Texto y CTA de ingreso a Modo Tienda",
+                    "box": [
+                      0,
+                      0,
+                      234,
+                      88
+                    ],
+                    "layout": "VERTICAL",
+                    "primary": "MIN",
+                    "counter": "MIN",
+                    "gap": 8,
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "fills": [],
+                    "strokes": [],
+                    "radius": 0,
+                    "children": [
+                      {
+                        "id": "566:1189",
+                        "type": "FRAME",
+                        "name": "Bloque · Escanea productos",
+                        "box": [
+                          0,
+                          0,
+                          234,
+                          36
+                        ],
+                        "layout": "HORIZONTAL",
+                        "primary": "MIN",
+                        "counter": "CENTER",
+                        "gap": 16,
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          0
+                        ],
+                        "fills": [],
+                        "strokes": [],
+                        "radius": 0,
+                        "children": [
+                          {
+                            "id": "566:1190",
+                            "type": "FRAME",
+                            "name": "Título y descripción",
+                            "box": [
+                              0,
+                              0,
+                              234,
+                              36
+                            ],
+                            "layout": "VERTICAL",
+                            "primary": "MIN",
+                            "counter": "MIN",
+                            "gap": 8,
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "fills": [],
+                            "strokes": [],
+                            "radius": 0,
+                            "children": [
+                              {
+                                "id": "566:1191",
+                                "type": "TEXT",
+                                "name": "Descripción",
+                                "box": [
+                                  0,
+                                  0,
+                                  234,
+                                  36
+                                ],
+                                "padding": [
+                                  null,
+                                  null,
+                                  null,
+                                  null
+                                ],
+                                "fills": [
+                                  {
+                                    "type": "SOLID",
+                                    "visible": true,
+                                    "opacity": 1,
+                                    "blendMode": "NORMAL",
+                                    "color": {
+                                      "r": 0.3843137323856354,
+                                      "g": 0.4000000059604645,
+                                      "b": 0.4274509847164154
+                                    },
+                                    "boundVariables": {
+                                      "color": {
+                                        "type": "VARIABLE_ALIAS",
+                                        "id": "VariableID:81:12"
+                                      }
+                                    }
+                                  }
+                                ],
+                                "strokes": [],
+                                "text": "Encuentra productos, ubica el pasillo donde están y obtén ayuda.",
+                                "font": {
+                                  "family": "Lato",
+                                  "style": "Regular"
+                                },
+                                "size": 13,
+                                "line": {
+                                  "unit": "PIXELS",
+                                  "value": 18
+                                },
+                                "textStyle": "S:5142053b4c341c4da567a0e640eba1770b2e8f01,"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "566:1192",
+                        "type": "INSTANCE",
+                        "name": "Acción",
+                        "box": [
+                          0,
+                          44,
+                          186,
+                          44
+                        ],
+                        "layout": "HORIZONTAL",
+                        "primary": "CENTER",
+                        "counter": "CENTER",
+                        "gap": 12,
+                        "padding": [
+                          0,
+                          16,
+                          0,
+                          16
+                        ],
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 1,
+                              "g": 1,
+                              "b": 1
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:23:14"
+                              }
+                            }
+                          }
+                        ],
+                        "strokes": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.8745098114013672,
+                              "g": 0.886274516582489,
+                              "b": 0.9019607901573181
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:81:14"
+                              }
+                            }
+                          }
+                        ],
+                        "radius": 8,
+                        "main": "219:22574",
+                        "children": [
+                          {
+                            "id": "I566:1192;219:22578",
+                            "type": "TEXT",
+                            "name": "Agregar",
+                            "box": [
+                              17,
+                              12,
+                              152,
+                              20
+                            ],
+                            "padding": [
+                              null,
+                              null,
+                              null,
+                              null
+                            ],
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.09019608050584793,
+                                  "g": 0.09803921729326248,
+                                  "b": 0.10980392247438431
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:81:11"
+                                  }
+                                }
+                              }
+                            ],
+                            "strokes": [],
+                            "text": "Ingresa al Modo tienda",
+                            "font": {
+                              "family": "Lato",
+                              "style": "SemiBold"
+                            },
+                            "size": 15,
+                            "line": {
+                              "unit": "PIXELS",
+                              "value": 20
+                            },
+                            "textStyle": ""
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "566:1193",
+                    "type": "RECTANGLE",
+                    "name": "Tienda exterior isométrica · Ilustración para card horizontal",
+                    "box": [
+                      250,
+                      0,
+                      112,
+                      88
+                    ],
+                    "padding": [
+                      null,
+                      null,
+                      null,
+                      null
+                    ],
+                    "fills": [
+                      {
+                        "type": "IMAGE",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "scaleMode": "CROP",
+                        "scalingFactor": 1,
+                        "filters": {
+                          "exposure": 0,
+                          "contrast": 0,
+                          "saturation": 0,
+                          "temperature": 0,
+                          "tint": 0,
+                          "highlights": 0,
+                          "shadows": 0
+                        },
+                        "imageTransform": [
+                          [
+                            0.7481462359428406,
+                            0,
+                            0.16699694097042084
+                          ],
+                          [
+                            0,
+                            0.585016667842865,
+                            0.20225003361701965
+                          ]
+                        ],
+                        "imageHash": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b"
+                      }
+                    ],
+                    "strokes": [],
+                    "radius": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "implementation": {
+    "image": "assets/figma/dc59945cb32f4f3095a2651f7d81ccdc024e2c0b.png",
+    "cropPercentages": {
+      "width": 133.66370797010885,
+      "height": 170.9353006449039,
+      "left": -22.321430349771838,
+      "top": -34.57167030176717
+    },
+    "ctaTarget": "319:3919",
+    "firstScreen": "store-search",
+    "homes": [
+      "deco",
+      "general",
+      "pro",
+      "bf",
+      "store-home"
+    ]
+  }
+}

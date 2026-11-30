@@ -1,0 +1,958 @@
+{
+  "date": "2026-11-30",
+  "sessionId": "d54cc2c8-dd1d-4304-ad33-1f3fc6bcedb5",
+  "fileKey": "0DVaMz2eCLOybguADPNPCm",
+  "pageId": "12:874",
+  "frameId": "223:120",
+  "homeInstanceId": "223:121",
+  "moduleId": "I223:121;222:22697",
+  "baseline": {
+    "cards": [
+      {
+        "id": "I223:121;222:23782",
+        "name": "Producto / Silla Wishbone de madera",
+        "width": 187,
+        "height": 273,
+        "x": 0,
+        "y": 0,
+        "props": {
+          "Mostrar beneficio#219:7": {
+            "type": "BOOLEAN",
+            "value": true
+          },
+          "Beneficio#219:6": {
+            "type": "TEXT",
+            "value": "50% OFF"
+          },
+          "Precio#219:5": {
+            "type": "TEXT",
+            "value": "$59.990"
+          },
+          "Nombre#219:4": {
+            "type": "TEXT",
+            "value": "Silla Wishbone de madera"
+          }
+        },
+        "main": {
+          "id": "219:22579",
+          "name": "Final/Card de producto · Isa",
+          "key": "c0d9debded5f374baa57556d19318e07707746df",
+          "definitions": {
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "defaultValue": "Silla Wishbone de madera"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "defaultValue": "$59.990"
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "defaultValue": "50% OFF"
+            },
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "defaultValue": true
+            }
+          }
+        },
+        "texts": [
+          {
+            "id": "I223:121;222:23782;219:22592",
+            "text": "Silla Wishbone de madera",
+            "font": {
+              "family": "Lato",
+              "style": "Regular"
+            },
+            "size": 13,
+            "width": 171,
+            "height": 17,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Nombre#219:4"
+            }
+          },
+          {
+            "id": "I223:121;222:23782;219:22593",
+            "text": "$59.990",
+            "font": {
+              "family": "Lato",
+              "style": "Bold"
+            },
+            "size": 16,
+            "width": 171,
+            "height": 20,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Precio#219:5"
+            }
+          },
+          {
+            "id": "I223:121;222:23782;219:22595",
+            "text": "50% OFF",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 11,
+            "width": 46,
+            "height": 14,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Beneficio#219:6"
+            }
+          },
+          {
+            "id": "I223:121;222:23782;219:22659;219:22578",
+            "text": "Agregar",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 15,
+            "width": 53,
+            "height": 20,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Etiqueta#219:2"
+            }
+          }
+        ],
+        "images": [
+          {
+            "id": "I223:121;222:23782;219:22581",
+            "name": "Photo",
+            "type": "RECTANGLE",
+            "width": 171,
+            "height": 128,
+            "fills": [
+              {
+                "type": "IMAGE",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "scaleMode": "FIT",
+                "scalingFactor": 1,
+                "rotation": 0,
+                "filters": {
+                  "exposure": 0,
+                  "contrast": 0,
+                  "saturation": 0,
+                  "temperature": 0,
+                  "tint": 0,
+                  "highlights": 0,
+                  "shadows": 0
+                },
+                "imageTransform": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ],
+                "imageHash": "7d4d698d6d94671c1c2762cd21b9e81ceb7b6679"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I223:121;222:23804",
+        "name": "Producto / Silla Wishbone de madera",
+        "width": 187,
+        "height": 273,
+        "x": 199,
+        "y": 0,
+        "props": {
+          "Mostrar beneficio#219:7": {
+            "type": "BOOLEAN",
+            "value": true
+          },
+          "Beneficio#219:6": {
+            "type": "TEXT",
+            "value": "Envío Plus+"
+          },
+          "Precio#219:5": {
+            "type": "TEXT",
+            "value": "$59.990"
+          },
+          "Nombre#219:4": {
+            "type": "TEXT",
+            "value": "Silla Wishbone de madera"
+          }
+        },
+        "main": {
+          "id": "219:22579",
+          "name": "Final/Card de producto · Isa",
+          "key": "c0d9debded5f374baa57556d19318e07707746df",
+          "definitions": {
+            "Nombre#219:4": {
+              "type": "TEXT",
+              "defaultValue": "Silla Wishbone de madera"
+            },
+            "Precio#219:5": {
+              "type": "TEXT",
+              "defaultValue": "$59.990"
+            },
+            "Beneficio#219:6": {
+              "type": "TEXT",
+              "defaultValue": "50% OFF"
+            },
+            "Mostrar beneficio#219:7": {
+              "type": "BOOLEAN",
+              "defaultValue": true
+            }
+          }
+        },
+        "texts": [
+          {
+            "id": "I223:121;222:23804;219:22592",
+            "text": "Silla Wishbone de madera",
+            "font": {
+              "family": "Lato",
+              "style": "Regular"
+            },
+            "size": 13,
+            "width": 171,
+            "height": 17,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Nombre#219:4"
+            }
+          },
+          {
+            "id": "I223:121;222:23804;219:22593",
+            "text": "$59.990",
+            "font": {
+              "family": "Lato",
+              "style": "Bold"
+            },
+            "size": 16,
+            "width": 171,
+            "height": 20,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Precio#219:5"
+            }
+          },
+          {
+            "id": "I223:121;222:23804;219:22595",
+            "text": "Envío Plus+",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 11,
+            "width": 57,
+            "height": 14,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              ],
+              "textRangeFills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                },
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:15"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Beneficio#219:6"
+            }
+          },
+          {
+            "id": "I223:121;222:23804;219:22659;219:22578",
+            "text": "Agregar",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 15,
+            "width": 53,
+            "height": 20,
+            "style": "",
+            "bindings": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:81:11"
+                }
+              ]
+            },
+            "propertyRefs": {
+              "characters": "Etiqueta#219:2"
+            }
+          }
+        ],
+        "images": [
+          {
+            "id": "I223:121;222:23804;219:22581",
+            "name": "Photo",
+            "type": "RECTANGLE",
+            "width": 171,
+            "height": 128,
+            "fills": [
+              {
+                "type": "IMAGE",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "scaleMode": "FIT",
+                "scalingFactor": 1,
+                "rotation": 0,
+                "filters": {
+                  "exposure": 0,
+                  "contrast": 0,
+                  "saturation": 0,
+                  "temperature": 0,
+                  "tint": 0,
+                  "highlights": 0,
+                  "shadows": 0
+                },
+                "imageTransform": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ]
+                ],
+                "imageHash": "7d4d698d6d94671c1c2762cd21b9e81ceb7b6679"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "home": {
+      "width": 402,
+      "height": 2151
+    },
+    "preservation": {
+      "count": 254,
+      "characters": 86819,
+      "signature": "4c9689cc",
+      "excluded": [
+        "I223:121;222:23782",
+        "I223:121;222:23804"
+      ]
+    }
+  },
+  "mutation": {
+    "cards": [
+      {
+        "id": "I223:121;222:23782",
+        "name": "Producto / Silla Windsor de madera",
+        "width": 187,
+        "height": 273,
+        "props": {
+          "Mostrar beneficio#219:7": {
+            "type": "BOOLEAN",
+            "value": true
+          },
+          "Beneficio#219:6": {
+            "type": "TEXT",
+            "value": "33% OFF"
+          },
+          "Precio#219:5": {
+            "type": "TEXT",
+            "value": "$39.990"
+          },
+          "Nombre#219:4": {
+            "type": "TEXT",
+            "value": "Silla Windsor de madera"
+          }
+        },
+        "photo": {
+          "id": "I223:121;222:23782;219:22581",
+          "width": 171,
+          "height": 128,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FIT",
+              "scalingFactor": 1,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0"
+            }
+          ]
+        },
+        "fonts": [
+          {
+            "id": "I223:121;222:23782;219:22592",
+            "font": {
+              "family": "Lato",
+              "style": "Regular"
+            },
+            "size": 13,
+            "text": "Silla Windsor de madera"
+          },
+          {
+            "id": "I223:121;222:23782;219:22593",
+            "font": {
+              "family": "Lato",
+              "style": "Bold"
+            },
+            "size": 16,
+            "text": "$39.990"
+          },
+          {
+            "id": "I223:121;222:23782;219:22595",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 11,
+            "text": "33% OFF"
+          },
+          {
+            "id": "I223:121;222:23782;219:22659;219:22578",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 15,
+            "text": "Agregar"
+          }
+        ]
+      },
+      {
+        "id": "I223:121;222:23804",
+        "name": "Producto / Mesa lateral Bruges blanca",
+        "width": 187,
+        "height": 273,
+        "props": {
+          "Mostrar beneficio#219:7": {
+            "type": "BOOLEAN",
+            "value": true
+          },
+          "Beneficio#219:6": {
+            "type": "TEXT",
+            "value": "23% OFF"
+          },
+          "Precio#219:5": {
+            "type": "TEXT",
+            "value": "$9.990"
+          },
+          "Nombre#219:4": {
+            "type": "TEXT",
+            "value": "Mesa lateral Bruges blanca"
+          }
+        },
+        "photo": {
+          "id": "I223:121;222:23804;219:22581",
+          "width": 171,
+          "height": 128,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FIT",
+              "scalingFactor": 1,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763"
+            }
+          ]
+        },
+        "fonts": [
+          {
+            "id": "I223:121;222:23804;219:22592",
+            "font": {
+              "family": "Lato",
+              "style": "Regular"
+            },
+            "size": 13,
+            "text": "Mesa lateral Bruges blanca"
+          },
+          {
+            "id": "I223:121;222:23804;219:22593",
+            "font": {
+              "family": "Lato",
+              "style": "Bold"
+            },
+            "size": 16,
+            "text": "$9.990"
+          },
+          {
+            "id": "I223:121;222:23804;219:22595",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 11,
+            "text": "23% OFF"
+          },
+          {
+            "id": "I223:121;222:23804;219:22659;219:22578",
+            "font": {
+              "family": "Lato",
+              "style": "SemiBold"
+            },
+            "size": 15,
+            "text": "Agregar"
+          }
+        ]
+      }
+    ],
+    "masterDefinitions": {
+      "Nombre#219:4": {
+        "type": "TEXT",
+        "defaultValue": "Silla Wishbone de madera"
+      },
+      "Precio#219:5": {
+        "type": "TEXT",
+        "defaultValue": "$59.990"
+      },
+      "Beneficio#219:6": {
+        "type": "TEXT",
+        "defaultValue": "50% OFF"
+      },
+      "Mostrar beneficio#219:7": {
+        "type": "BOOLEAN",
+        "defaultValue": true
+      }
+    },
+    "temporaryNodesRemoved": [
+      true,
+      true
+    ]
+  },
+  "after": {
+    "home": {
+      "width": 402,
+      "height": 2151,
+      "descendantCount": 294,
+      "types": {
+        "INSTANCE": 37,
+        "FRAME": 112,
+        "TEXT": 71,
+        "VECTOR": 45,
+        "RECTANGLE": 27,
+        "GROUP": 1,
+        "ELLIPSE": 1
+      }
+    },
+    "preservation": {
+      "count": 254,
+      "characters": 86819,
+      "signature": "4c9689cc",
+      "excluded": [
+        "I223:121;222:23782",
+        "I223:121;222:23804"
+      ]
+    },
+    "imageNodes": [
+      {
+        "id": "I223:121;222:22634",
+        "name": "Foto de fondo",
+        "type": "RECTANGLE",
+        "width": 386,
+        "height": 164,
+        "imageHash": "d1717fd98b348ccd83e025cbd3203192a1f29878"
+      },
+      {
+        "id": "I223:121;395:1109;394:1113",
+        "name": "Foto de fondo",
+        "type": "RECTANGLE",
+        "width": 386,
+        "height": 164,
+        "imageHash": "3f40ab53cfaffa922d2d4aa24df979a81278fa04"
+      },
+      {
+        "id": "I223:121;222:22645",
+        "name": "Foto de fondo",
+        "type": "RECTANGLE",
+        "width": 172,
+        "height": 132,
+        "imageHash": "08bec6b4d45768a6bbe71d0d123ec133624b5136"
+      },
+      {
+        "id": "I223:121;222:22654",
+        "name": "Foto de fondo",
+        "type": "RECTANGLE",
+        "width": 172,
+        "height": 132,
+        "imageHash": "85c95e46216914341c8e2414331499c8c474084e"
+      },
+      {
+        "id": "I223:121;222:22663",
+        "name": "Foto de fondo",
+        "type": "RECTANGLE",
+        "width": 172,
+        "height": 132,
+        "imageHash": "671dbbbbabd57a9580c9a197a34ab8cc5f1d14f4"
+      },
+      {
+        "id": "I223:121;222:22678;155:16585",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 90,
+        "height": 80,
+        "imageHash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a"
+      },
+      {
+        "id": "I223:121;222:22679;155:16585",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 90,
+        "height": 80,
+        "imageHash": "acbbb5be228fb24f80575c911f811019289cfbf0"
+      },
+      {
+        "id": "I223:121;222:22680;155:16585",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 90,
+        "height": 80,
+        "imageHash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b"
+      },
+      {
+        "id": "I223:121;222:22681;155:16585",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 90,
+        "height": 80,
+        "imageHash": "04c22fe734ac814d5a95171637466700ef175a97"
+      },
+      {
+        "id": "I223:121;222:22686;155:16577",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 52,
+        "height": 52,
+        "imageHash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a"
+      },
+      {
+        "id": "I223:121;222:23782;219:22581",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 171,
+        "height": 128,
+        "imageHash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0"
+      },
+      {
+        "id": "I223:121;222:23804;219:22581",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 171,
+        "height": 128,
+        "imageHash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763"
+      },
+      {
+        "id": "I223:121;222:22752;155:16561",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 187,
+        "height": 168,
+        "imageHash": "acbbb5be228fb24f80575c911f811019289cfbf0"
+      },
+      {
+        "id": "I223:121;222:23826;219:22581",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 171,
+        "height": 128,
+        "imageHash": "7d4d698d6d94671c1c2762cd21b9e81ceb7b6679"
+      },
+      {
+        "id": "I223:121;222:22773;155:16561",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 187,
+        "height": 168,
+        "imageHash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b"
+      },
+      {
+        "id": "I223:121;222:23848;219:22581",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 171,
+        "height": 128,
+        "imageHash": "7d4d698d6d94671c1c2762cd21b9e81ceb7b6679"
+      },
+      {
+        "id": "I223:121;222:22795;155:16561",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 187,
+        "height": 168,
+        "imageHash": "04c22fe734ac814d5a95171637466700ef175a97"
+      },
+      {
+        "id": "I223:121;222:22796;155:16568",
+        "name": "Photo/tools",
+        "type": "RECTANGLE",
+        "width": 187,
+        "height": 168,
+        "imageHash": "acbbb5be228fb24f80575c911f811019289cfbf0"
+      },
+      {
+        "id": "I223:121;566:1194;566:1193",
+        "name": "Tienda exterior isométrica · Ilustración para card horizontal",
+        "type": "RECTANGLE",
+        "width": 112,
+        "height": 88,
+        "imageHash": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b"
+      }
+    ],
+    "labels": [
+      {
+        "id": "I223:121;222:23782;219:22595",
+        "text": "33% OFF",
+        "font": {
+          "family": "Lato",
+          "style": "SemiBold"
+        },
+        "segments": [
+          {
+            "characters": "33% OFF",
+            "start": 0,
+            "end": 7,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:23:14"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "background": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 0.21960784494876862,
+              "b": 0.23529411852359772
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:02ddcbf91969bcfdc33d527bd90799ed65bd46d2/6013:13"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "I223:121;222:23804;219:22595",
+        "text": "23% OFF",
+        "font": {
+          "family": "Lato",
+          "style": "SemiBold"
+        },
+        "segments": [
+          {
+            "characters": "23% OFF",
+            "start": 0,
+            "end": 7,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:23:14"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "background": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 0.21960784494876862,
+              "b": 0.23529411852359772
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:02ddcbf91969bcfdc33d527bd90799ed65bd46d2/6013:13"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "preservationMatches": true,
+  "signatureCoverage": "ID, nombre, tipo, posición, dimensiones, visibilidad, texto, rellenos y bindings de los 254 nodos fuera de las dos cards. FNV-1a sobre JSON UTF-16, comprobación de preservación, no hash de seguridad.",
+  "products": [
+    {
+      "sku": "152521847",
+      "name": "Silla Windsor de madera",
+      "price": 39990,
+      "discount": "33% OFF",
+      "photo": "assets/products/152521847.jpg",
+      "imageHash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0"
+    },
+    {
+      "sku": "151522269",
+      "name": "Mesa lateral Bruges blanca",
+      "price": 9990,
+      "discount": "23% OFF",
+      "photo": "assets/products/151522269.jpg",
+      "imageHash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763"
+    }
+  ],
+  "catalogSource": "source/catalog-products-2026-11-30.json",
+  "pricesObserved": "2026-11-30, precios de internet sin condición CMR ya usados en el prototipo; no son stock ni precios confirmados de tienda.",
+  "uploadedImages": "Solo las dos fotografías oficiales existentes. No se generaron imágenes ni se cargó un raster de la UI a Figma.",
+  "temporaryImageFrames": [
+    "627:3733",
+    "627:3734"
+  ],
+  "temporaryFramesRemoved": true,
+  "masterComponentUnchanged": "219:22579 conserva definiciones y valores por defecto. Se editaron overrides de instancias.",
+  "localReferenceBefore": {
+    "width": 402,
+    "height": 2266,
+    "note": "Copia local anterior, no nueva captura de Figma."
+  },
+  "liveFigmaBeforeAndAfter": {
+    "width": 402,
+    "height": 2151,
+    "note": "Las dimensiones vigentes, incluida la card de ingreso de 164 px, se conservan. La referencia local anterior estaba desactualizada."
+  }
+}

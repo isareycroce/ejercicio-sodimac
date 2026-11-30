@@ -1,0 +1,152 @@
+{
+  "chair": {
+    "id": "chair",
+    "name": "Silla Windsor de madera",
+    "price": 39990,
+    "image": "assets/products/152521847.jpg",
+    "sku": "152521847",
+    "discount": "33% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/152521846/silla-xx?exp=so_com",
+    "imageHash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0"
+  },
+  "lamp": {
+    "id": "lamp",
+    "name": "Lámpara de mesa Ankara 40 cm",
+    "price": 9990,
+    "image": "assets/products/110108917.jpg",
+    "sku": "110108917",
+    "discount": "44% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/110108916/lampara-mesa-ankara-40cm?exp=so_com",
+    "imageHash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286"
+  },
+  "touchLamp": {
+    "id": "touchLamp",
+    "name": "Lámpara Touch Harlow 38 cm",
+    "price": 11990,
+    "image": "assets/products/110132226.jpg",
+    "sku": "110132226",
+    "discount": "33% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/110132224/lampara-mesa-touch-harlow-blanco-13x38-cm?exp=so_com",
+    "imageHash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835"
+  },
+  "sideTable": {
+    "id": "sideTable",
+    "name": "Mesa lateral Bruges blanca",
+    "price": 9990,
+    "image": "assets/products/151522269.jpg",
+    "sku": "151522269",
+    "discount": "23% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/151522268/mesa-lateral-xx?exp=so_com",
+    "imageHash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763"
+  },
+  "rioTable": {
+    "id": "rioTable",
+    "name": "Mesa auxiliar Rio natural y negro",
+    "price": 29990,
+    "image": "assets/products/146582011.jpg",
+    "sku": "146582011",
+    "discount": "25% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/146582010/mesa-auxiliar-rio-natural-y-negro-40x40x58-cm?exp=so_com",
+    "imageHash": "e9437cf6498c56b977ebea820aa2f15725484eff"
+  },
+  "box": {
+    "id": "box",
+    "name": "Caja organizadora Wenco 45 L",
+    "price": 5990,
+    "image": "assets/products/110226030.jpg",
+    "sku": "110226030",
+    "discount": "45% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/110226026/caja-organizadora-50x40x31-cm-45-l-transparente?exp=so_com",
+    "imageHash": "32d3a9c84c68ecf736963a8fb827add04b098f53"
+  },
+  "trunk": {
+    "id": "trunk",
+    "name": "Baúl organizador Wenco 100 L",
+    "price": 14990,
+    "image": "assets/products/110256773.jpg",
+    "sku": "110256773",
+    "discount": "40% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/110256771/baul-organizador-45x40x94-cm-100-l-negro-gris?exp=so_com",
+    "imageHash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2"
+  },
+  "drawers": {
+    "id": "drawers",
+    "name": "Cajonera organizadora 11 L",
+    "price": 24990,
+    "image": "assets/products/110602382.jpg",
+    "sku": "110602382",
+    "discount": "",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/110602381/cajonera-organizadora-31x66x38-cm-gris-plata?exp=so_com",
+    "imageHash": "7c0189794e5c8f6f2f1b16815b83715802a923e0"
+  },
+  "planters": {
+    "id": "planters",
+    "name": "Set de 2 maceteros Himba",
+    "price": 14990,
+    "image": "assets/products/110385417.jpg",
+    "sku": "110385417",
+    "discount": "53% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/110385414/set-2-maceteros-de-ceramica-himba-negro?exp=so_com",
+    "imageHash": "3c7554fb9f79794944154c3f7ad633b7b03132a5"
+  },
+  "basket": {
+    "id": "basket",
+    "name": "Canasto de mimbre 34 × 34 cm",
+    "price": 14990,
+    "image": "assets/products/148172827.jpg",
+    "sku": "148172827",
+    "discount": "60% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/148172826/Canasto-tejido-34x20cm?exp=so_com",
+    "imageHash": "ba1aaa85ad34363173989c5e055f3d04562adf98"
+  },
+  "drill": {
+    "id": "drill",
+    "name": "Taladro percutor Bosch 18 V",
+    "price": 94990,
+    "image": "assets/products/117733600.jpg",
+    "sku": "117733600",
+    "discount": "41% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/117733586/taladro-inalambrico-percutor-13-mm-18-v-2-baterias?exp=so_com",
+    "imageHash": "bf98bde761807633de9fc6eed160c364e51921d5"
+  },
+  "toolkit": {
+    "id": "toolkit",
+    "name": "Kit de herramientas Bauker 39 piezas",
+    "price": 9990,
+    "image": "assets/products/131706406.jpg",
+    "sku": "131706406",
+    "discount": "44% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/131706403/set-accesorios-39-unidades?exp=so_com",
+    "imageHash": "230b862992cc09fa08ad992eb611cd0994dc6d71"
+  },
+  "tileCutter": {
+    "id": "tileCutter",
+    "name": "Cortadora de revestimientos 60 cm",
+    "price": 59052,
+    "image": "assets/products/141031537.jpg",
+    "sku": "141031537",
+    "discount": "",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/141031536/Maquina-Cortadora-Revestimientos-60-cm?exp=so_com",
+    "imageHash": "cdb6e9ec6d71b1345379887d75d01ae43051a9da"
+  },
+  "wedges": {
+    "id": "wedges",
+    "name": "Cuñas niveladoras 100 unidades",
+    "price": 2990,
+    "image": "assets/products/141032003.jpg",
+    "sku": "141032003",
+    "discount": "46% OFF",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/141032002/cuna-niveladora-universal-100-unidades?exp=so_com",
+    "imageHash": "21c5d8b904422f354e4e08eaff761afe799d80b3"
+  },
+  "tools250": {
+    "id": "tools250",
+    "name": "Set de herramientas Bauker 250 piezas",
+    "price": 57990,
+    "image": "assets/products/130607595.jpg",
+    "sku": "130607595",
+    "discount": "",
+    "url": "https://www.sodimac.cl/sodimac-cl/articulo/130607594/Set-herramientas-manuales-250-piezas?exp=so_com",
+    "imageHash": "ecd8a950e4750dd43b672c6896db5e8511972a6c"
+  }
+}

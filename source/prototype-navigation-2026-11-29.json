@@ -1,0 +1,394 @@
+{
+  "date": "2026-11-29",
+  "version": "v15",
+  "request": "Sincronizar Carrito central y escáner junto al buscador en el prototipo y las pantallas",
+  "reference": {
+    "screen": "472:8569",
+    "scanner": "472:8578",
+    "component": "224:23585",
+    "navbar": "497:1177"
+  },
+  "figmaBefore": {
+    "targets": [
+      {
+        "id": "223:120",
+        "name": "05 A · Home · Diseño y decoración",
+        "block": "I223:121;222:23736;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I223:121;222:23736;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I223:121;222:23736;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "a5a853c6"
+      },
+      {
+        "id": "223:735",
+        "name": "05 B · Home · Compras cotidianas",
+        "block": "I223:736;222:23891;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I223:736;222:23891;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I223:736;222:23891;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "814e59d6"
+      },
+      {
+        "id": "223:1277",
+        "name": "05 C · Home · Construcción y oficio",
+        "block": "I223:1278;222:24051;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I223:1278;222:24051;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I223:1278;222:24051;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "91a79c22"
+      },
+      {
+        "id": "291:3206",
+        "name": "Modo Tienda · Banner fijo en Home",
+        "block": "I291:3207;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I291:3207;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I291:3207;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "43b37c33"
+      },
+      {
+        "id": "223:1819",
+        "name": "05 D · Home · Black Friday",
+        "block": "I223:1820;222:24211;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I223:1820;222:24211;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I223:1820;222:24211;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "55b1f950"
+      },
+      {
+        "id": "273:31225",
+        "name": "Black Friday · Header y footer oscuros",
+        "block": "I273:31596;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I273:31596;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I273:31596;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "26b4cf59"
+      },
+      {
+        "id": "235:2564",
+        "name": "Black Friday · Modo oscuro completo",
+        "block": "I254:30765;219:22611",
+        "layoutMode": "HORIZONTAL",
+        "search": "I254:30765;219:22613",
+        "searchWidth": 289,
+        "searchSizing": "FILL",
+        "icon": "I254:30765;219:22616",
+        "iconName": "Home/Icon/shopping-cart",
+        "x": 348,
+        "y": 9,
+        "width": 22,
+        "height": 22,
+        "unchangedHash": "23eb1008"
+      }
+    ],
+    "reference": {
+      "id": "472:8578",
+      "children": [
+        {
+          "id": "I472:8578;224:23584",
+          "x": 4.333333492279053,
+          "y": 4.333333492279053,
+          "width": 17.33333396911621,
+          "height": 17.33333396911621
+        }
+      ]
+    }
+  },
+  "figmaVerification": [
+    {
+      "screen": "223:120",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "a5a853c6",
+      "afterHash": "a5a853c6",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    },
+    {
+      "screen": "223:735",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "814e59d6",
+      "afterHash": "814e59d6",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    },
+    {
+      "screen": "223:1277",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "91a79c22",
+      "afterHash": "91a79c22",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    },
+    {
+      "screen": "291:3206",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "43b37c33",
+      "afterHash": "43b37c33",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    },
+    {
+      "screen": "223:1819",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "55b1f950",
+      "afterHash": "55b1f950",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    },
+    {
+      "screen": "273:31225",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "26b4cf59",
+      "afterHash": "26b4cf59",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    },
+    {
+      "screen": "235:2564",
+      "component": "224:23585",
+      "width": 22,
+      "height": 22,
+      "searchWidth": 289,
+      "beforeHash": "23eb1008",
+      "afterHash": "23eb1008",
+      "restUnchanged": true,
+      "carritoLabels": 1
+    }
+  ],
+  "darkIconTokens": [
+    {
+      "icon": "I273:31596;219:22616",
+      "vector": "I273:31596;219:22616;224:23584",
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9607843160629272,
+            "g": 0.9686274528503418,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:234:23590"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "icon": "I254:30765;219:22616",
+      "vector": "I254:30765;219:22616;224:23584",
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9607843160629272,
+            "g": 0.9686274528503418,
+            "b": 0.9803921580314636
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:234:23590"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "changes": [
+    "Siete iconos de carro del encabezado sustituidos por el componente de escáner de Isabel en el flujo final; se conserva el tamaño heredado de 22 px",
+    "Contraste claro con variable existente en los dos encabezados oscuros",
+    "Seis capturas de Figma actualizadas; anteriores conservadas fuera del paquete",
+    "Escáner funcional junto al buscador en todos los Homes HTML; Carrito central conservado",
+    "Nota del prototipo actualizada para describir la ubicación del escáner",
+    "Recursos y referencias con versión 20261129-15; PDF y ZIP actualizados"
+  ],
+  "browser": {
+    "name": "Chrome",
+    "contexts": [
+      "Diseño y decoración",
+      "Compras cotidianas",
+      "Construcción y oficio",
+      "Black Friday",
+      "Modo Tienda · Home"
+    ],
+    "allHaveCartInCenter": true,
+    "allHaveHeaderScanner": true,
+    "oldHeaderCartCount": 0,
+    "headerScannerEnabled": true,
+    "scannerTo": "427:5864",
+    "scannerCtaTo": "319:4146",
+    "cameraHasNavbar": false,
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "phoneBottom": 836,
+      "wholePhoneVisible": true
+    },
+    "presentation": {
+      "slide": "decision-contexto",
+      "updatedHomes": 4,
+      "allImagesLoaded": true,
+      "brokenImages": 0
+    },
+    "consoleWarningsErrorsObserved": 0
+  },
+  "pdf": {
+    "pages": 18,
+    "clipping": [],
+    "visualReview": "Página 16 renderizada con Poppler y revisada"
+  },
+  "screenshots": [
+    "presentacion-sodimac/assets/references/291-3206.png",
+    "presentacion-sodimac/review/navigation-20261129/pdf-slide16.png"
+  ],
+  "figmaScope": "Siete instancias de icono en encabezados del flujo final. Referencia de Ideación y demás contenido preservados.",
+  "files": [
+    "prototype.js",
+    "prototype-current.css",
+    "presentation.js",
+    "slides-data.js",
+    "index.html",
+    "prototipo.html",
+    "notas.html",
+    "assets/header-scan-icon.svg",
+    "assets/references/223-120.png",
+    "assets/references/223-735.png",
+    "assets/references/223-1277.png",
+    "assets/references/273-31225.png",
+    "assets/references/291-3206.png",
+    "assets/references/319-3919.png",
+    "Presentacion-Sodimac.pdf"
+  ],
+  "screenExports": [
+    {
+      "node": "223:120",
+      "file": "assets/references/223-120.png",
+      "beforeSha256": "d9316b7e8bb55f75976883522c55a18759507881d4a2f6b0cb81c71e3283add6",
+      "afterSha256": "1a8fbf3755a9232e965b356dfa51803b8a15e1f82c781f69531dceafe57e434b",
+      "bytes": 667674
+    },
+    {
+      "node": "223:735",
+      "file": "assets/references/223-735.png",
+      "beforeSha256": "8ee9bf3d6dadbfd8f40444c3f63d77119641c80e6656ae0dc5e8765413110638",
+      "afterSha256": "bec484eddee38ad52d2466e1ffc2ac3ca89821cb228cacfc1629f2ac11d17a92",
+      "bytes": 699441
+    },
+    {
+      "node": "223:1277",
+      "file": "assets/references/223-1277.png",
+      "beforeSha256": "80a8cc371628efa67f2907940152adba60b9d236220897a600f80bf65ff1b2a6",
+      "afterSha256": "a80ff5f1df110a8a2f6c639ac083288faa3083fcf8ab71037cfe3badc679c86d",
+      "bytes": 710050
+    },
+    {
+      "node": "273:31225",
+      "file": "assets/references/273-31225.png",
+      "beforeSha256": "e684f3aeafa4ac9efa6a473e3095012af211a3f2572fa9c4c3e857e8f59d1450",
+      "afterSha256": "3abe121e86402bcb57d9e6d3ae7406564dc644b91d65eeef454728a2b9db50e9",
+      "bytes": 762122
+    },
+    {
+      "node": "291:3206",
+      "file": "assets/references/291-3206.png",
+      "beforeSha256": "0dbeb36d26662a5a666d3396766635a269c535c364f05da3195f17a4b7e6dce1",
+      "afterSha256": "125a1b0e6d3f04f11a799d2f027bce28c79162e6c10d79fcefce63cc46d97638",
+      "bytes": 274765
+    },
+    {
+      "node": "319:3919",
+      "file": "assets/references/319-3919.png",
+      "beforeSha256": "879f77deb0742ffb9cb6c97c4cb3656158e996c3f9c11286f697d4b63df5516d",
+      "afterSha256": "e704a30ea65f26ebab6cb24703fd90b2c89cacfb01e43401a89f1dc84d3c6439",
+      "bytes": 63575
+    }
+  ],
+  "sourceSha256": {
+    "prototype.js": "a9b2231abfd57bc61cad8440b27508870ea3a0a5b3e863b73101c72c3417e539",
+    "prototype-current.css": "135f3b7aa29c667a6c1a5b3dfb5f6e4ecd2ad2cd0a34d29ef8f411f63adc6619",
+    "presentation.js": "4200a4cf1477c325a9f24cb1ff4cbb166278e8e8fae30242435c79d78e213e94",
+    "slides-data.js": "3e7c1f8dec969ea6e54afa72f1e8c9b89b34816c8384dfd079fa0a06755639ca",
+    "index.html": "6169761d45ad25116e80c8ec9892a54b9b46f4bd8365af57032aa31ad9f2d542",
+    "prototipo.html": "c4be68efb25a551530c1f58b91133fa87ef6781b2cc5339545143537b3471b48",
+    "notas.html": "a2ec8bde89bfe5f7b60f669af14b00e41a95877438cebd06afc9eac394aed462",
+    "assets/header-scan-icon.svg": "6ffe60e13059dbe509d9e0cd79eb2ba9765c831acecd00727c9f02c4170497e6",
+    "assets/references/223-120.png": "1a8fbf3755a9232e965b356dfa51803b8a15e1f82c781f69531dceafe57e434b",
+    "assets/references/223-735.png": "bec484eddee38ad52d2466e1ffc2ac3ca89821cb228cacfc1629f2ac11d17a92",
+    "assets/references/223-1277.png": "a80ff5f1df110a8a2f6c639ac083288faa3083fcf8ab71037cfe3badc679c86d",
+    "assets/references/273-31225.png": "3abe121e86402bcb57d9e6d3ae7406564dc644b91d65eeef454728a2b9db50e9",
+    "assets/references/291-3206.png": "125a1b0e6d3f04f11a799d2f027bce28c79162e6c10d79fcefce63cc46d97638",
+    "assets/references/319-3919.png": "e704a30ea65f26ebab6cb24703fd90b2c89cacfb01e43401a89f1dc84d3c6439",
+    "Presentacion-Sodimac.pdf": "59f21e3499a13c0de4cdd84c2a189d431a291ad2f75ddd4f74feecc6b8d660c6"
+  }
+}

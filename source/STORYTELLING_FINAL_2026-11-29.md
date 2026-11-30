@@ -1,0 +1,13 @@
+# Storytelling final · 29 de noviembre de 2026
+
+Aplicación de los ajustes explícitos de Isabel. La presentación pasa de 24 a 18 diapositivas, conserva una pauta total de 40 minutos y mantiene el lenguaje visual existente. El orden y los recortes siguen los títulos originales para evitar confundir la numeración posterior.
+
+Modo Tienda se incorpora a Figma como P1 en 449:798, tercero después de Home y FTU. Carro pasa a cuarto, pago quinto y comparador sexto. La presentación muestra cinco e incluye Modo Tienda como segunda iniciativa. La decisión reemplaza la exclusión anterior del escáner, sin afirmar que falte el feature ni atribuir una causa a las reseñas. Se preservaron las otras filas y sus enlaces. Lectura: 32 filas, 49 enlaces.
+
+El prototipo usa las pantallas vigentes, incluido 427:5864 para escaneo. Dos banners principales por Home, navbar blanca con acceso central al escáner también en Black Friday, CTAs y fotografías actualizados. Se cotejaron los hashes y se descargaron 34 originales: 18 archivos locales diferían. Se conservaron los velos por slot según Figma. La cámara actual no tiene bienvenida ni navbar. No se generaron imágenes ni se incorporó el dark azul descartado en H102.
+
+Las animaciones de escenarios conectan intereses seleccionados con cada Home. Camila: decoración, organización y cocina. Diego: organización, jardín y terraza y herramientas. Matías: herramientas, cocina y construcción. Black Friday reutiliza el caso de Diego. En visitados se alternan oferta y Envío Plus+ con permanencia de 5 s y transición vertical de 0,3 s. Movimiento reducido conserva las dos etiquetas estáticas y el Home de cada escenario.
+
+Verificación mediante navegador: 18 diapositivas en escritorio y móvil, índice de imágenes sin roturas, siete casos del prototipo, registro completo, Home de primer ingreso vacío, push y banner al mapa, escáner y ficha. Se leyeron duración y estados de animación del render, se revisaron capturas y no se observaron errores de consola. El control de viewport intermedio no aplicó el tamaño solicitado en la herramienta y no se cuenta como verificado. Los scripts opcionales se adaptaron al nuevo contenido, pero no se ejecutaron como una nueva batería completa. PDF reexportado con comprobación de límites de texto y 18 páginas renderizadas con Poppler.
+
+El hook informó SF Pro Display fuera del DESIGN.md anterior. Se conservó por fidelidad a H99–H100, se documentó y se añadió una excepción solo para ese valor. El aviso previo de sidecar desactualizado se conserva como mantenimiento de documentación, sin bloquear esta entrega. No hay hallazgos visuales materiales pendientes en el alcance revisado. La entrega sigue local y pendiente de revisión de Isabel.

@@ -1,0 +1,527 @@
+{
+  "date": "2026-11-28",
+  "slides": 24,
+  "minutes": 40,
+  "viewportChecks": 72,
+  "layout": [
+    {
+      "id": "inicio",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "caso-closet",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "estrategia",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "diagnostico",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "recorrido",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "hallazgos",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "voz-usuario",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "benchmark",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "limites",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "priorizacion",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "cinco-apuestas",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "eleccion-home",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "hipotesis",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "iteraciones",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "ia-verificacion",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "flujo-entrada",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "decision-jerarquia",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "decision-contexto",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "decision-continuidad",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "decision-retail",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "decision-sistema",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "medicion",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "experimento",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "demo",
+      "width": 1440,
+      "height": 960,
+      "slide": 810,
+      "available": 813
+    },
+    {
+      "id": "inicio",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "caso-closet",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "estrategia",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "diagnostico",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "recorrido",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "hallazgos",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "voz-usuario",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "benchmark",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "limites",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "priorizacion",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "cinco-apuestas",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "eleccion-home",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "hipotesis",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "iteraciones",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "ia-verificacion",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "flujo-entrada",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "decision-jerarquia",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "decision-contexto",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "decision-continuidad",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "decision-retail",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "decision-sistema",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "medicion",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "experimento",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "demo",
+      "width": 1024,
+      "height": 768,
+      "slide": 643,
+      "available": 646
+    },
+    {
+      "id": "inicio",
+      "width": 390,
+      "height": 844,
+      "slide": 684,
+      "available": 716
+    },
+    {
+      "id": "caso-closet",
+      "width": 390,
+      "height": 844,
+      "slide": 1056,
+      "available": 716
+    },
+    {
+      "id": "estrategia",
+      "width": 390,
+      "height": 844,
+      "slide": 792,
+      "available": 716
+    },
+    {
+      "id": "diagnostico",
+      "width": 390,
+      "height": 844,
+      "slide": 891,
+      "available": 716
+    },
+    {
+      "id": "recorrido",
+      "width": 390,
+      "height": 844,
+      "slide": 1135,
+      "available": 716
+    },
+    {
+      "id": "hallazgos",
+      "width": 390,
+      "height": 844,
+      "slide": 1220,
+      "available": 716
+    },
+    {
+      "id": "voz-usuario",
+      "width": 390,
+      "height": 844,
+      "slide": 774,
+      "available": 716
+    },
+    {
+      "id": "benchmark",
+      "width": 390,
+      "height": 844,
+      "slide": 1007,
+      "available": 716
+    },
+    {
+      "id": "limites",
+      "width": 390,
+      "height": 844,
+      "slide": 878,
+      "available": 716
+    },
+    {
+      "id": "priorizacion",
+      "width": 390,
+      "height": 844,
+      "slide": 967,
+      "available": 716
+    },
+    {
+      "id": "cinco-apuestas",
+      "width": 390,
+      "height": 844,
+      "slide": 1292,
+      "available": 716
+    },
+    {
+      "id": "eleccion-home",
+      "width": 390,
+      "height": 844,
+      "slide": 1056,
+      "available": 716
+    },
+    {
+      "id": "hipotesis",
+      "width": 390,
+      "height": 844,
+      "slide": 892,
+      "available": 716
+    },
+    {
+      "id": "iteraciones",
+      "width": 390,
+      "height": 844,
+      "slide": 984,
+      "available": 716
+    },
+    {
+      "id": "ia-verificacion",
+      "width": 390,
+      "height": 844,
+      "slide": 1003,
+      "available": 716
+    },
+    {
+      "id": "flujo-entrada",
+      "width": 390,
+      "height": 844,
+      "slide": 1331,
+      "available": 716
+    },
+    {
+      "id": "decision-jerarquia",
+      "width": 390,
+      "height": 844,
+      "slide": 1099,
+      "available": 716
+    },
+    {
+      "id": "decision-contexto",
+      "width": 390,
+      "height": 844,
+      "slide": 939,
+      "available": 716
+    },
+    {
+      "id": "decision-continuidad",
+      "width": 390,
+      "height": 844,
+      "slide": 1155,
+      "available": 716
+    },
+    {
+      "id": "decision-retail",
+      "width": 390,
+      "height": 844,
+      "slide": 1164,
+      "available": 716
+    },
+    {
+      "id": "decision-sistema",
+      "width": 390,
+      "height": 844,
+      "slide": 1120,
+      "available": 716
+    },
+    {
+      "id": "medicion",
+      "width": 390,
+      "height": 844,
+      "slide": 1177,
+      "available": 716
+    },
+    {
+      "id": "experimento",
+      "width": 390,
+      "height": 844,
+      "slide": 1175,
+      "available": 716
+    },
+    {
+      "id": "demo",
+      "width": 390,
+      "height": 844,
+      "slide": 1651,
+      "available": 716
+    }
+  ],
+  "tallDesktop": [],
+  "speakerNotesPositions": 24,
+  "controls": [
+    "keyboard",
+    "grouped-index",
+    "index-expanded-state",
+    "skip-link",
+    "image-expansion",
+    "notes-24-positions",
+    "demo-push",
+    "demo-home"
+  ],
+  "errors": [],
+  "printTextClipping": [],
+  "scope": "Verificación posterior al refinamiento de diseño y storytelling; prototipo del Flujo final conservado; PDF reexportado."
+}

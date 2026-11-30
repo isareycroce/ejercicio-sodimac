@@ -1,0 +1,119 @@
+{
+  "resources": [
+    {
+      "hash": "d1717fd98b348ccd83e025cbd3203192a1f29878",
+      "nodeId": "648:1309",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "08bec6b4d45768a6bbe71d0d123ec133624b5136",
+      "nodeId": "648:1321",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "85c95e46216914341c8e2414331499c8c474084e",
+      "nodeId": "648:1330",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "671dbbbbabd57a9580c9a197a34ab8cc5f1d14f4",
+      "nodeId": "648:1339",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "3f40ab53cfaffa922d2d4aa24df979a81278fa04",
+      "nodeId": "648:2233",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "6f9bdfe6d9ce6b58891a218406895aeda918de63",
+      "nodeId": "648:2245",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "82f8479ab5bb7f8f0d126f4de3ac2aaa979da6e0",
+      "nodeId": "648:2254",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "5629c61cb01f46e9921d2da8d9ee90b7ad6ca59f",
+      "nodeId": "648:2263",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "7a84ea2d0df007c47df778b3e497ba28c2b61a5c",
+      "nodeId": "648:3157",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "821b37bf5afa0db964baca358c56cfce18609c2f",
+      "nodeId": "648:3169",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "c5713c66d58aa559d307b3cb1c8c4806644234c2",
+      "nodeId": "648:3178",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "32027020d0579cfbbe927eee3fa72a794efc48e0",
+      "nodeId": "648:3187",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    }
+  ],
+  "sizes": [
+    {
+      "hash": "ba1aaa85ad34363173989c5e055f3d04562adf98",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "hash": "ecd8a950e4750dd43b672c6896db5e8511972a6c",
+      "size": {
+        "width": 768,
+        "height": 768
+      }
+    }
+  ],
+  "status": "intermediate_invalidated",
+  "supersededBy": "homes-final-cards-2026-11-30-v33.json",
+  "note": "Lectura intermedia anterior al cierre; no representa el estado final comprobado."
+}

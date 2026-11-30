@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "version": "v25",
+  "historyEntry": "H129",
+  "request": "Dos comentarios de Isabel en Journey de compra: quitar como invitada y con sesión iniciada de Qué hice; reemplazar un banner con un destino que no correspondía por recorridos confusos en Qué obtuve.",
+  "slideId": "recorrido",
+  "slidePosition": 5,
+  "before": [
+    "Documenté una compra para organizar mis zapatillas en el clóset. Recorrí búsqueda, comparación de medidas, entrega y pago, como invitada y con sesión iniciada.",
+    "Detecté categorías duplicadas y bloques que compiten en el Home, un banner con un destino que no correspondía y dudas sobre las medidas y la entrega. El pago falló como invitada y pude comprar con sesión iniciada usando la misma tarjeta."
+  ],
+  "after": [
+    "Documenté una compra para organizar mis zapatillas en el clóset. Recorrí búsqueda, comparación de medidas, entrega y pago.",
+    "Detecté categorías duplicadas y bloques que compiten en el Home, recorridos confusos y dudas sobre las medidas y la entrega. El pago falló como invitada y pude comprar con sesión iniciada usando la misma tarjeta."
+  ],
+  "scope": "Solo dos textos; 17 slides restantes, fuentes, notas, duración, estilos, portada y prototipo conservados.",
+  "browser": {
+    "url": "http://localhost:4173/index.html#recorrido",
+    "viewport": [
+      847,
+      803
+    ],
+    "slideCount": "5 / 18",
+    "textVerified": true,
+    "horizontalOverflow": false,
+    "observedConsoleWarnings": 0,
+    "observedConsoleErrors": 0
+  },
+  "screenshots": [
+    "review/journey-copy-20261130-v25/journey-corregido.jpg",
+    "review/journey-copy-20261130-v25/journey-corregido-detalle.jpg",
+    "review/journey-copy-20261130-v25/journey-pdf.png"
+  ],
+  "screenshotNote": "La captura completa conserva el inspector de comentarios del navegador sobre el pie; el detalle recorta esa superposición y conserva título y ambos párrafos.",
+  "syntax": "passed",
+  "pdf": {
+    "pages": 18,
+    "clipping": [],
+    "page5TextVerified": true,
+    "page5RenderedAndReviewed": true
+  },
+  "baseline": "v24 ZIP before repack",
+  "changedExistingFiles": [
+    "Presentacion-Sodimac.pdf",
+    "index.html",
+    "slides-data.js"
+  ],
+  "unchangedFileCount": 209,
+  "unchangedCriticalHashes": {
+    "prototype.js": "8a7aa87f2a876f4cdd6cec49aac3533b617592809647b297a4ae409abb9c47ae",
+    "prototipo.html": "797582163c9599c58e3ad7b1e99b0bb7973d2a56ed79d2275ab6a59fbad15862",
+    "prototype.css": "269b27039b1dcfb30ee52fa283da51bade647dfdf2a945977ffa24fbd445e1b6",
+    "prototype-current.css": "38abf3b35d4da9b1675e0be66f5632555f4ca75d132efc8188d67ea94f0702f7",
+    "presentation.js": "49fea60064074166080818bcfab2c213920cc390491e8c7220f625622eb8ed47",
+    "presentation.css": "38ca3b3e7b95cbcb32568d6f0f2e608f6e6728f28d626fb867b009375e6c138e",
+    "storytelling.css": "8dfe83ccc79d3e44e0f50b3d4e8b2b2d8240c41fcb0feae28e289fb13f5107a2",
+    "notas.html": "5aa98022c33c51a7f8f8d795441d7125bd2d31736f49c687ead993c7382b55c0"
+  },
+  "figmaModified": false,
+  "cacheVersionPresentation": "20261130-25",
+  "cacheVersionPrototype": "20261130-24"
+}

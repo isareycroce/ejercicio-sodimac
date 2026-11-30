@@ -1,0 +1,555 @@
+[
+  {
+    "oldId": "223:121",
+    "id": "648:1303",
+    "parent": "223:120",
+    "column": [
+      "648:1393"
+    ],
+    "beforeCount": 214,
+    "afterCount": 235,
+    "diffs": [
+      {
+        "index": 79,
+        "before": {
+          "name": "Contenido de campaña · Ordena y renueva",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Velo negro · 10%",
+          "type": "RECTANGLE",
+          "w": 172,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.10000000149011612,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      },
+      {
+        "index": 80,
+        "before": {
+          "name": "Titular",
+          "type": "TEXT",
+          "w": 88,
+          "text": "Ordena y renueva",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        },
+        "after": {
+          "name": "Contenido de campaña · Ordena y renueva",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        }
+      },
+      {
+        "index": 81,
+        "before": {
+          "name": "Contenido de campaña · Descuento 25%",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Titular",
+          "type": "TEXT",
+          "w": 88,
+          "text": "Ordena y renueva",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "index": 82,
+        "before": {
+          "name": "Hasta",
+          "type": "TEXT",
+          "w": 88,
+          "text": "HASTA",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        },
+        "after": {
+          "name": "Contenido de campaña · Descuento 25%",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "648:1378",
+        "name": "Producto / Silla Windsor de madera"
+      },
+      {
+        "id": "648:1379",
+        "name": "Producto / Mesa lateral Bruges blanca"
+      },
+      {
+        "id": "648:1391",
+        "name": "Producto / Lámpara de mesa Ankara 40 cm"
+      },
+      {
+        "id": "648:1394",
+        "name": "Producto / Mesa auxiliar Rio natural y negro"
+      },
+      {
+        "id": "648:1397",
+        "name": "Producto / Lámpara Touch Harlow 38 cm"
+      }
+    ]
+  },
+  {
+    "oldId": "223:736",
+    "id": "648:2227",
+    "parent": "223:735",
+    "column": [
+      "648:2317"
+    ],
+    "beforeCount": 214,
+    "afterCount": 235,
+    "diffs": [
+      {
+        "index": 49,
+        "before": {
+          "name": "Contenido de campaña · Todo en su lugar",
+          "type": "FRAME",
+          "w": 212,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Velo negro · 10%",
+          "type": "RECTANGLE",
+          "w": 386,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.10000000149011612,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      },
+      {
+        "index": 50,
+        "before": {
+          "name": "Titular",
+          "type": "TEXT",
+          "w": 212,
+          "text": "Todo en su lugar",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        },
+        "after": {
+          "name": "Contenido de campaña · Todo en su lugar",
+          "type": "FRAME",
+          "w": 212,
+          "fills": [],
+          "boundVariables": {}
+        }
+      },
+      {
+        "index": 51,
+        "before": {
+          "name": "Contenido de campaña · en organización",
+          "type": "FRAME",
+          "w": 212,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Titular",
+          "type": "TEXT",
+          "w": 212,
+          "text": "Todo en su lugar",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "index": 52,
+        "before": {
+          "name": "Contenido de campaña · Descuento 25%",
+          "type": "FRAME",
+          "w": 176,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Contenido de campaña · en organización",
+          "type": "FRAME",
+          "w": 212,
+          "fills": [],
+          "boundVariables": {}
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "648:2302",
+        "name": "Producto / Caja organizadora Wenco 45 L"
+      },
+      {
+        "id": "648:2303",
+        "name": "Producto / Baúl organizador Wenco 100 L"
+      },
+      {
+        "id": "648:2315",
+        "name": "Producto / Cajonera organizadora 11 L"
+      },
+      {
+        "id": "648:2318",
+        "name": "Producto / Set de 2 maceteros Himba"
+      },
+      {
+        "id": "648:2321",
+        "name": "Producto / Canasto de mimbre 34 × 34 cm"
+      }
+    ]
+  },
+  {
+    "oldId": "223:1278",
+    "id": "648:3151",
+    "parent": "223:1277",
+    "column": [
+      "648:3241"
+    ],
+    "beforeCount": 214,
+    "afterCount": 235,
+    "diffs": [
+      {
+        "index": 70,
+        "before": {
+          "name": "Contenido de campaña · Equipa tu obra",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Velo negro · 10%",
+          "type": "RECTANGLE",
+          "w": 172,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.10000000149011612,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      },
+      {
+        "index": 71,
+        "before": {
+          "name": "Titular",
+          "type": "TEXT",
+          "w": 88,
+          "text": "Equipa tu obra",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        },
+        "after": {
+          "name": "Contenido de campaña · Equipa tu obra",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        }
+      },
+      {
+        "index": 72,
+        "before": {
+          "name": "Contenido de campaña · Descuento 30%",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        },
+        "after": {
+          "name": "Titular",
+          "type": "TEXT",
+          "w": 88,
+          "text": "Equipa tu obra",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "index": 73,
+        "before": {
+          "name": "Hasta",
+          "type": "TEXT",
+          "w": 88,
+          "text": "HASTA",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:23:14"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:23:14"
+              }
+            ]
+          }
+        },
+        "after": {
+          "name": "Contenido de campaña · Descuento 30%",
+          "type": "FRAME",
+          "w": 88,
+          "fills": [],
+          "boundVariables": {}
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "648:3226",
+        "name": "Producto / Taladro percutor Bosch 18 V"
+      },
+      {
+        "id": "648:3227",
+        "name": "Producto / Kit de herramientas Bauker 39 piezas"
+      },
+      {
+        "id": "648:3239",
+        "name": "Producto / Cortadora de revestimientos 60 cm"
+      },
+      {
+        "id": "648:3242",
+        "name": "Producto / Cuñas niveladoras 100 unidades"
+      },
+      {
+        "id": "648:3245",
+        "name": "Producto / Set de herramientas Bauker 250 piezas"
+      }
+    ]
+  }
+]

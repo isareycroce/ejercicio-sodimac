@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "slides": 18,
+  "minutes": 40,
+  "observedViewports": [
+    "1280 × 720",
+    "390 × 844"
+  ],
+  "intermediateViewport": "No contado: la herramienta mantuvo 1280 × 720 al pedir 1024 × 768.",
+  "brokenImagesObserved": 0,
+  "consoleErrorsObserved": 0,
+  "prototypeCases": 7,
+  "flows": [
+    "registro → intención → intereses → Home nuevo sin historial",
+    "push → mapa → escáner → ficha",
+    "banner Home → mapa → escáner → ficha"
+  ],
+  "scannerNode": "427:5864",
+  "navbar": [
+    "Inicio",
+    "Categorías",
+    "Escanear",
+    "Listas",
+    "Cuenta"
+  ],
+  "photoAssetsChecked": 34,
+  "localPhotoAssetsReplaced": 18,
+  "animation": {
+    "holdSeconds": 5,
+    "transitionSeconds": 0.3,
+    "cycleSeconds": 10.6,
+    "direction": "arriba a abajo",
+    "offscreenPaused": true
+  },
+  "pdfPages": 18,
+  "optionalQaScriptsExecuted": false
+}

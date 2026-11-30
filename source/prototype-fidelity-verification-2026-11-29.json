@@ -1,0 +1,664 @@
+{
+  "date": "2026-11-29",
+  "version": 14,
+  "method": "Lectura del Figma vivo y verificación en la pestaña real de Chrome mediante CUA",
+  "figmaEdited": false,
+  "contexts": [
+    {
+      "context": "Diseño y decoración",
+      "expectedNode": "223:120",
+      "animatedTags": 4,
+      "body": 2005,
+      "brokenImages": [],
+      "header": 171,
+      "horizontalOverflow": false,
+      "masonry": {
+        "columns": [
+          {
+            "cards": [
+              {
+                "h": 206,
+                "title": "Espacios pequeños, grandes ideas",
+                "type": "pin "
+              },
+              {
+                "h": 273,
+                "title": "Silla Wishbone de madera",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "Una cocina para compartir",
+                "type": "pin "
+              }
+            ],
+            "w": 187
+          },
+          {
+            "cards": [
+              {
+                "h": 273,
+                "title": "Silla Wishbone de madera",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "El orden también se diseña",
+                "type": "pin "
+              },
+              {
+                "h": 225,
+                "title": "Renueva tu espacio",
+                "type": "pin video-pin"
+              }
+            ],
+            "w": 187
+          }
+        ],
+        "gap": "12px",
+        "height": 719,
+        "width": 386
+      },
+      "nav": {
+        "height": 90,
+        "labels": [
+          "Inicio",
+          "Categorías",
+          "Carrito",
+          "Listas",
+          "Cuenta"
+        ],
+        "overlap": false
+      },
+      "node": "223:120",
+      "productCards": 4,
+      "titles": [
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Explora categorías"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu proyecto"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu compra"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Inspírate y descubre nuevos productos"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Estás en Sodimac Ñuñoa"
+        }
+      ],
+      "video": {
+        "autoplay": true,
+        "controls": false,
+        "inline": true,
+        "loop": true,
+        "muted": true,
+        "overlays": 0
+      }
+    },
+    {
+      "context": "Compras cotidianas",
+      "expectedNode": "223:735",
+      "animatedTags": 4,
+      "body": 2005,
+      "brokenImages": [],
+      "header": 171,
+      "horizontalOverflow": false,
+      "masonry": {
+        "columns": [
+          {
+            "cards": [
+              {
+                "h": 189,
+                "title": "Cada cosa en su lugar",
+                "type": "pin "
+              },
+              {
+                "h": 273,
+                "title": "Caja organizadora 61 L",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "Soluciones que sí caben",
+                "type": "pin "
+              }
+            ],
+            "w": 187
+          },
+          {
+            "cards": [
+              {
+                "h": 273,
+                "title": "Taladro inalámbrico 20 V",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "Un rincón para desconectar",
+                "type": "pin "
+              },
+              {
+                "h": 225,
+                "title": "Orden que se nota",
+                "type": "pin video-pin"
+              }
+            ],
+            "w": 187
+          }
+        ],
+        "gap": "12px",
+        "height": 719,
+        "width": 386
+      },
+      "nav": {
+        "height": 90,
+        "labels": [
+          "Inicio",
+          "Categorías",
+          "Carrito",
+          "Listas",
+          "Cuenta"
+        ],
+        "overlap": false
+      },
+      "node": "223:735",
+      "productCards": 4,
+      "titles": [
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Explora categorías"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu proyecto"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu compra"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Inspírate y descubre nuevos productos"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Estás en Sodimac Ñuñoa"
+        }
+      ],
+      "video": {
+        "autoplay": true,
+        "controls": false,
+        "inline": true,
+        "loop": true,
+        "muted": true,
+        "overlays": 0
+      }
+    },
+    {
+      "context": "Construcción y oficio",
+      "expectedNode": "223:1277",
+      "animatedTags": 4,
+      "body": 2005,
+      "brokenImages": [],
+      "header": 171,
+      "horizontalOverflow": false,
+      "masonry": {
+        "columns": [
+          {
+            "cards": [
+              {
+                "h": 189,
+                "title": "Una cocina, de principio a fin",
+                "type": "pin "
+              },
+              {
+                "h": 273,
+                "title": "Taladro inalámbrico 20 V",
+                "type": "product"
+              },
+              {
+                "h": 206,
+                "title": "Terminaciones que hacen la diferencia",
+                "type": "pin "
+              }
+            ],
+            "w": 187
+          },
+          {
+            "cards": [
+              {
+                "h": 273,
+                "title": "Organizador 15 espacios",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "Todo a mano en la obra",
+                "type": "pin "
+              },
+              {
+                "h": 225,
+                "title": "Hazlo a tu manera",
+                "type": "pin video-pin"
+              }
+            ],
+            "w": 187
+          }
+        ],
+        "gap": "12px",
+        "height": 719,
+        "width": 386
+      },
+      "nav": {
+        "height": 90,
+        "labels": [
+          "Inicio",
+          "Categorías",
+          "Carrito",
+          "Listas",
+          "Cuenta"
+        ],
+        "overlap": false
+      },
+      "node": "223:1277",
+      "productCards": 4,
+      "titles": [
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Explora categorías"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu proyecto"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu compra"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Inspírate y descubre nuevos productos"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Estás en Sodimac Ñuñoa"
+        }
+      ],
+      "video": {
+        "autoplay": true,
+        "controls": false,
+        "inline": true,
+        "loop": true,
+        "muted": true,
+        "overlays": 0
+      }
+    },
+    {
+      "context": "Black Friday",
+      "expectedNode": "273:31225",
+      "animatedTags": 6,
+      "body": 2431,
+      "brokenImages": [],
+      "header": 171,
+      "horizontalOverflow": false,
+      "masonry": {
+        "columns": [
+          {
+            "cards": [
+              {
+                "h": 199,
+                "title": "Ordena y ahorra",
+                "type": "commercial-offer"
+              },
+              {
+                "h": 273,
+                "title": "Silla Wishbone de madera",
+                "type": "product"
+              },
+              {
+                "h": 273,
+                "title": "Caja organizadora 61 L",
+                "type": "product"
+              },
+              {
+                "h": 199,
+                "title": "Tu casa, tu estilo",
+                "type": "commercial-offer"
+              }
+            ],
+            "w": 187
+          },
+          {
+            "cards": [
+              {
+                "h": 273,
+                "title": "Organizador 15 espacios",
+                "type": "product"
+              },
+              {
+                "h": 273,
+                "title": "Taladro inalámbrico 20 V",
+                "type": "product"
+              },
+              {
+                "h": 199,
+                "title": "Listo para la obra",
+                "type": "commercial-offer"
+              },
+              {
+                "h": 252,
+                "title": "Black Friday",
+                "type": "commercial-offer"
+              }
+            ],
+            "w": 187
+          }
+        ],
+        "gap": "12px",
+        "height": 1045,
+        "width": 386
+      },
+      "nav": {
+        "height": 90,
+        "labels": [
+          "Inicio",
+          "Categorías",
+          "Carrito",
+          "Listas",
+          "Cuenta"
+        ],
+        "overlap": false
+      },
+      "node": "273:31225",
+      "productCards": 6,
+      "titles": [
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Black Friday por categoría"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu proyecto"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu compra"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Black Friday para tu casa"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Estás en Sodimac Ñuñoa"
+        }
+      ],
+      "video": null
+    },
+    {
+      "context": "Modo Tienda · Home",
+      "expectedNode": "291:3206",
+      "animatedTags": 4,
+      "body": 493,
+      "brokenImages": [],
+      "header": 171,
+      "horizontalOverflow": false,
+      "masonry": {
+        "columns": [
+          {
+            "cards": [
+              {
+                "h": 206,
+                "title": "Espacios pequeños, grandes ideas",
+                "type": "pin "
+              },
+              {
+                "h": 273,
+                "title": "Silla Wishbone de madera",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "Una cocina para compartir",
+                "type": "pin "
+              }
+            ],
+            "w": 187
+          },
+          {
+            "cards": [
+              {
+                "h": 273,
+                "title": "Silla Wishbone de madera",
+                "type": "product"
+              },
+              {
+                "h": 189,
+                "title": "El orden también se diseña",
+                "type": "pin "
+              },
+              {
+                "h": 225,
+                "title": "Renueva tu espacio",
+                "type": "pin video-pin"
+              }
+            ],
+            "w": 187
+          }
+        ],
+        "gap": "12px",
+        "height": 719,
+        "width": 386
+      },
+      "nav": {
+        "height": 90,
+        "labels": [
+          "Inicio",
+          "Categorías",
+          "Carrito",
+          "Listas",
+          "Cuenta"
+        ],
+        "overlap": false
+      },
+      "node": "291:3206",
+      "productCards": 4,
+      "titles": [
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Explora categorías"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu proyecto"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Sigue tu compra"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "Inspírate y descubre nuevos productos"
+        },
+        {
+          "font": "600 16px / 20px Lato, sans-serif",
+          "text": "¿Estás en una tienda?"
+        }
+      ],
+      "video": {
+        "autoplay": true,
+        "controls": false,
+        "inline": true,
+        "loop": true,
+        "muted": true,
+        "overlays": 0
+      }
+    },
+    {
+      "context": "Mapa de tienda",
+      "brokenImages": 0,
+      "navLabels": [
+        "Inicio",
+        "Categorías",
+        "Carrito",
+        "Listas",
+        "Cuenta"
+      ],
+      "node": "319:3919",
+      "segmentedFont": "600 16px / 20px Lato, sans-serif",
+      "titleFont": "600 16px / 20px Lato, sans-serif"
+    },
+    {
+      "context": "Ficha de producto",
+      "brokenImages": 0,
+      "node": "319:4146",
+      "titleFont": "700 20px / 24px Lato, sans-serif"
+    },
+    {
+      "context": "Video visible",
+      "before": {
+        "autoplay": true,
+        "controls": false,
+        "defaultMuted": true,
+        "inline": true,
+        "loop": true,
+        "muted": true,
+        "paused": false,
+        "rect": {
+          "bottom": 308.22882080078125,
+          "top": 187.89930725097656
+        },
+        "time": 10.304574
+      },
+      "after": {
+        "muted": true,
+        "paused": false,
+        "time": 10.394897
+      },
+      "timeAdvanced": true
+    },
+    {
+      "context": "Quiero diseñar y decorar",
+      "expectedInterestNode": "223:57",
+      "expectedHomeNode": "223:120",
+      "interest": {
+        "ctaColor": "rgb(0, 87, 168)",
+        "font": "700 32px / 36px Lato, sans-serif",
+        "node": "223:57",
+        "title": "¿Qué te interesa?",
+        "tracking": "normal"
+      },
+      "resultNode": "223:120"
+    },
+    {
+      "context": "Busco cosas para mi casa",
+      "expectedInterestNode": "223:78",
+      "expectedHomeNode": "223:735",
+      "interest": {
+        "ctaColor": "rgb(0, 87, 168)",
+        "font": "700 32px / 36px Lato, sans-serif",
+        "node": "223:78",
+        "title": "¿Qué te interesa?",
+        "tracking": "normal"
+      },
+      "resultNode": "223:735"
+    },
+    {
+      "context": "Trabajo en construcción",
+      "expectedInterestNode": "223:99",
+      "expectedHomeNode": "223:1277",
+      "interest": {
+        "ctaColor": "rgb(0, 87, 168)",
+        "font": "700 32px / 36px Lato, sans-serif",
+        "node": "223:99",
+        "title": "¿Qué te interesa?",
+        "tracking": "normal"
+      },
+      "resultNode": "223:1277"
+    },
+    {
+      "context": "Viewport móvil",
+      "device": {
+        "bottom": 836,
+        "height": 589.7734375,
+        "left": 59.3671875,
+        "right": 330.635986328125,
+        "top": 246.2265625,
+        "width": 271.268798828125,
+        "x": 59.3671875,
+        "y": 246.2265625
+      },
+      "horizontalOverflow": false,
+      "nav": {
+        "bottom": 836,
+        "height": 60.7318115234375,
+        "left": 59.3671875,
+        "right": 330.635986328125,
+        "top": 775.2681884765625,
+        "width": 271.268798828125,
+        "x": 59.3671875,
+        "y": 775.2681884765625
+      },
+      "verticalOverflow": false,
+      "viewport": {
+        "h": 844,
+        "w": 390
+      }
+    },
+    {
+      "context": "Demo embebida, ventana 1024 × 500",
+      "device": {
+        "bottom": 300,
+        "height": 300,
+        "left": 0.0078125,
+        "right": 137.9940948486328,
+        "top": 0,
+        "width": 137.9862823486328,
+        "x": 0.0078125,
+        "y": 0
+      },
+      "horizontalOverflow": false,
+      "nav": {
+        "bottom": 300,
+        "height": 30.892425537109375,
+        "left": 0.0078125,
+        "right": 137.9940948486328,
+        "top": 269.1075744628906,
+        "width": 137.9862823486328,
+        "x": 0.0078125,
+        "y": 269.1075744628906
+      },
+      "verticalOverflow": false,
+      "viewport": {
+        "h": 300,
+        "w": 138
+      }
+    },
+    {
+      "context": "Video fuera de vista",
+      "controls": false,
+      "muted": true,
+      "paused": true
+    }
+  ],
+  "consoleErrors": [],
+  "embeddedConsoleErrors": [],
+  "source": "prototype-figma-corrections-2026-11-29.json",
+  "intentionalDifferences": [
+    "Se conserva la animación oferta/Envío Plus+ en las 22 cards por el pedido previo de Isabel. Las cards que en Figma no tenían etiqueta reservan 22 px adicionales; el alto total del masonry sigue siendo 719 px.",
+    "El video sustituye el póster estático, sin controles ni superposiciones, por pedido de Isabel.",
+    "Primer ingreso conserva los estados vacíos autorizados; las listas e historial aparecen en los casos de regreso."
+  ],
+  "screenshots": [
+    "review/prototype-fidelity-2026-11-29/feed-navbar.jpg",
+    "review/prototype-fidelity-2026-11-29/video-navbar.jpg"
+  ]
+}
