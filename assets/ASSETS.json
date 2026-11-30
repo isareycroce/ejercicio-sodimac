@@ -1,0 +1,1361 @@
+{
+  "origin": "Figma vivo · Ejercicio Sodimac · 28 noviembre 2026",
+  "fileKey": "0DVaMz2eCLOybguADPNPCm",
+  "resources": [
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "229:2519",
+      "screen": "223:2",
+      "name": "Foto de portada · Living",
+      "width": 402,
+      "height": 260
+    },
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "223:39",
+      "screen": "223:30",
+      "name": "Photo/living",
+      "width": 86,
+      "height": 104
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "223:45",
+      "screen": "223:30",
+      "name": "Photo/pantry",
+      "width": 86,
+      "height": 104
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "223:51",
+      "screen": "223:30",
+      "name": "Photo/tools",
+      "width": 86,
+      "height": 104
+    },
+    {
+      "hash": "3eeaa31622a191c826249aed8d988f9f73dfee5f",
+      "nodeId": "319:4099",
+      "screen": "319:4062",
+      "name": "Vista de cámara con máscara",
+      "width": 378,
+      "height": 554
+    },
+    {
+      "hash": "313269ac39e6d70ce9d1b561f7c907e35971f6dd",
+      "nodeId": "I301:3871;309:3581",
+      "screen": "301:3778",
+      "name": "Ilustración 3D",
+      "width": 117,
+      "height": 76
+    },
+    {
+      "hash": "876efbf89714bfd3471c995de03b0089865d3777",
+      "nodeId": "301:4533",
+      "screen": "301:3778",
+      "name": "Ilustración 3D",
+      "width": 187,
+      "height": 105
+    },
+    {
+      "hash": "aa6b335e2bcdbc4b2ed8cbb6e10d64c10df1a716",
+      "nodeId": "301:4545",
+      "screen": "301:3778",
+      "name": "Ilustración 3D",
+      "width": 187,
+      "height": 105
+    },
+    {
+      "hash": "0622d51a39b56b227533fcf4a4206e36ff52b963",
+      "nodeId": "319:4176",
+      "screen": "319:4146",
+      "name": "Tornillos referenciales",
+      "width": 378,
+      "height": 222
+    },
+    {
+      "hash": "fe158ed11fbf5aed2c9613725ca93b1e17657277",
+      "nodeId": "I319:3968;319:3913",
+      "screen": "319:3919",
+      "name": "Foto de familia de producto",
+      "width": 73.5,
+      "height": 58
+    },
+    {
+      "hash": "ec095c6b60084a19bcd6b883335a9df66411a8a2",
+      "nodeId": "I319:3973;319:3913",
+      "screen": "319:3919",
+      "name": "Foto de familia de producto",
+      "width": 73.5,
+      "height": 58
+    },
+    {
+      "hash": "feb19bee2381acfb5f4615db61a1714acf438768",
+      "nodeId": "I319:3978;319:3913",
+      "screen": "319:3919",
+      "name": "Foto de familia de producto",
+      "width": 73.5,
+      "height": 58
+    },
+    {
+      "hash": "adac843f8987db0e28817961026407cb3014db13",
+      "nodeId": "I319:3983;319:3913",
+      "screen": "319:3919",
+      "name": "Foto de familia de producto",
+      "width": 73.5,
+      "height": 58
+    },
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "I223:67;81:201",
+      "screen": "223:57",
+      "name": "Photo",
+      "width": 171,
+      "height": 112
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I223:68;81:201",
+      "screen": "223:57",
+      "name": "Photo",
+      "width": 171,
+      "height": 112
+    },
+    {
+      "hash": "784d9c9c8ea4903623ab07ee9731d58b29705dff",
+      "nodeId": "I223:70;81:195",
+      "screen": "223:57",
+      "name": "Photo",
+      "width": 171,
+      "height": 112
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "I223:71;81:195",
+      "screen": "223:57",
+      "name": "Photo",
+      "width": 171,
+      "height": 112
+    },
+    {
+      "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+      "nodeId": "I223:73;81:201",
+      "screen": "223:57",
+      "name": "Photo",
+      "width": 171,
+      "height": 112
+    },
+    {
+      "hash": "3c15c7e195d99f4945b413aaf53db67d4c674d44",
+      "nodeId": "I223:74;81:195",
+      "screen": "223:57",
+      "name": "Photo",
+      "width": 171,
+      "height": 112
+    },
+    {
+      "hash": "e6aff11c7aa597dcd98812d6fa9108803642b168",
+      "nodeId": "273:31661",
+      "screen": "273:31225",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "279dc1fb877dd6077f051971db837029f0dad188",
+      "nodeId": "273:31672",
+      "screen": "273:31225",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "a0a08b04b70d4feb1222ee1d2de9b2436f2d60a8",
+      "nodeId": "273:31681",
+      "screen": "273:31225",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "f44adc9a0d79b5ef27d6ceda4f5afdbb9ed2db1e",
+      "nodeId": "273:31690",
+      "screen": "273:31225",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I273:31705;155:16585",
+      "screen": "273:31225",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "784d9c9c8ea4903623ab07ee9731d58b29705dff",
+      "nodeId": "I273:31706;155:16585",
+      "screen": "273:31225",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "I273:31707;155:16585",
+      "screen": "273:31225",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "I273:31708;155:16585",
+      "screen": "273:31225",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I273:31713;155:16577",
+      "screen": "273:31225",
+      "name": "Photo",
+      "width": 52,
+      "height": 52
+    },
+    {
+      "hash": "e6aff11c7aa597dcd98812d6fa9108803642b168",
+      "nodeId": "273:31739",
+      "screen": "273:31225",
+      "name": "Campaña Black Friday en el feed",
+      "width": 386,
+      "height": 92
+    },
+    {
+      "hash": "279dc1fb877dd6077f051971db837029f0dad188",
+      "nodeId": "286:83488",
+      "screen": "273:31225",
+      "name": "Banner de ofertas / organización",
+      "width": 187,
+      "height": 199
+    },
+    {
+      "hash": "a0a08b04b70d4feb1222ee1d2de9b2436f2d60a8",
+      "nodeId": "286:83503",
+      "screen": "273:31225",
+      "name": "Banner de ofertas / muebles",
+      "width": 187,
+      "height": 199
+    },
+    {
+      "hash": "f44adc9a0d79b5ef27d6ceda4f5afdbb9ed2db1e",
+      "nodeId": "286:83518",
+      "screen": "273:31225",
+      "name": "Banner de ofertas / herramientas",
+      "width": 187,
+      "height": 199
+    },
+    {
+      "hash": "e6aff11c7aa597dcd98812d6fa9108803642b168",
+      "nodeId": "286:83533",
+      "screen": "273:31225",
+      "name": "Banner de ofertas / productos seleccionados",
+      "width": 187,
+      "height": 252
+    },
+    {
+      "hash": "f15cfe86365f9a4e5de5520d1b75452754045672",
+      "nodeId": "I273:31754;234:23619",
+      "screen": "273:31225",
+      "name": "Ilustración 3D",
+      "width": 187,
+      "height": 105
+    },
+    {
+      "hash": "c667c25578ce9535d4a3334ae1d3c73875590106",
+      "nodeId": "I273:31755;234:23629",
+      "screen": "273:31225",
+      "name": "Ilustración 3D",
+      "width": 187,
+      "height": 105
+    },
+    {
+      "hash": "5cba35bfc230c84cb9345fb8bbe72043a6ae2a37",
+      "nodeId": "291:3177",
+      "screen": "291:3177",
+      "name": "Paisaje de la pantalla push",
+      "width": 402,
+      "height": 874,
+      "file": "assets/figma/5cba35bfc230c84cb9345fb8bbe72043a6ae2a37.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "45b0d1d1b17159a965c1a07e9fdb87a2f7195b30",
+      "nodeId": "360:3694",
+      "screen": "319:4062",
+      "name": "SPAX en mano · Escena ilustrativa",
+      "width": 378,
+      "height": 680,
+      "file": "assets/figma/45b0d1d1b17159a965c1a07e9fdb87a2f7195b30.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "8d2a1db111fbd62eeca82b2c26221d11b3ff57e4",
+      "nodeId": "319:4176",
+      "screen": "319:4146",
+      "name": "Foto oficial SPAX 4 × 40 mm / 400 un.",
+      "width": 378,
+      "height": 222,
+      "file": "assets/figma/8d2a1db111fbd62eeca82b2c26221d11b3ff57e4.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "9ee3e604b418e4f21dc54127c8b9f5da25b945e3",
+      "nodeId": "I319:3968;319:3913",
+      "screen": "319:3919",
+      "name": "Foto oficial SPAX 4 × 30 mm / 50 un.",
+      "width": 73.5,
+      "height": 58,
+      "file": "assets/figma/9ee3e604b418e4f21dc54127c8b9f5da25b945e3.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "8d2a1db111fbd62eeca82b2c26221d11b3ff57e4",
+      "nodeId": "I319:3973;319:3913",
+      "screen": "319:3919",
+      "name": "Foto oficial SPAX 4 × 40 mm / 400 un.",
+      "width": 73.5,
+      "height": 58,
+      "file": "assets/figma/8d2a1db111fbd62eeca82b2c26221d11b3ff57e4.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "4213a5e8bb22466c9e2e0e4c180f74f8c6d40ae7",
+      "nodeId": "I319:3978;319:3913",
+      "screen": "319:3919",
+      "name": "Foto oficial SPAX 4 × 50 mm / 250 un.",
+      "width": 73.5,
+      "height": 58,
+      "file": "assets/figma/4213a5e8bb22466c9e2e0e4c180f74f8c6d40ae7.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "1232d054da95498a57850219e47ae277b5782360",
+      "nodeId": "I319:3983;319:3913",
+      "screen": "319:3919",
+      "name": "Foto oficial SPAX 5 × 60 mm / 25 un.",
+      "width": 73.5,
+      "height": 58,
+      "file": "assets/figma/1232d054da95498a57850219e47ae277b5782360.png",
+      "verified": "2026-11-28"
+    },
+    {
+      "hash": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b",
+      "nodeId": "566:1193",
+      "component": "566:1183",
+      "screen": "Todos los Homes",
+      "name": "Tienda exterior isométrica · Card de ingreso elegida por Isabel",
+      "width": 112,
+      "height": 88,
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "scaleMode": "CROP",
+      "imageTransform": [
+        [
+          0.7481462359428406,
+          0,
+          0.16699694097042084
+        ],
+        [
+          0,
+          0.585016667842865,
+          0.20225003361701965
+        ]
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+      "nodeId": "I223:1820;222:24257;219:22581",
+      "screen": "223:1819",
+      "name": "Caja organizadora Wenco 45 L",
+      "sku": "110226030",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+      "nodeId": "I223:1820;222:24279;219:22581",
+      "screen": "223:1819",
+      "name": "Baúl organizador Wenco 100 L",
+      "sku": "110256773",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+      "nodeId": "I223:1820;222:24301;219:22581",
+      "screen": "223:1819",
+      "name": "Silla Windsor de madera",
+      "sku": "152521847",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+      "nodeId": "I223:1820;222:24345;219:22581",
+      "screen": "223:1819",
+      "name": "Set de 2 maceteros Himba",
+      "sku": "110385417",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+      "nodeId": "I223:1820;222:24323;219:22581",
+      "screen": "223:1819",
+      "name": "Taladro percutor Bosch 18 V",
+      "sku": "117733600",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+      "nodeId": "I223:1820;222:24367;219:22581",
+      "screen": "223:1819",
+      "name": "Kit de herramientas Bauker 39 piezas",
+      "sku": "131706406",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+      "nodeId": "I254:30837;219:22581",
+      "screen": "235:2564",
+      "name": "Caja organizadora Wenco 45 L",
+      "sku": "110226030",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+      "nodeId": "I254:30838;219:22581",
+      "screen": "235:2564",
+      "name": "Baúl organizador Wenco 100 L",
+      "sku": "110256773",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+      "nodeId": "I254:30851;219:22581",
+      "screen": "235:2564",
+      "name": "Silla Windsor de madera",
+      "sku": "152521847",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+      "nodeId": "I254:30852;219:22581",
+      "screen": "235:2564",
+      "name": "Set de 2 maceteros Himba",
+      "sku": "110385417",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+      "nodeId": "I254:30855;219:22581",
+      "screen": "235:2564",
+      "name": "Taladro percutor Bosch 18 V",
+      "sku": "117733600",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+      "nodeId": "I254:30856;219:22581",
+      "screen": "235:2564",
+      "name": "Kit de herramientas Bauker 39 piezas",
+      "sku": "131706406",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+      "nodeId": "I273:31729;219:22581",
+      "screen": "273:31225",
+      "name": "Caja organizadora Wenco 45 L",
+      "sku": "110226030",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+      "nodeId": "I273:31730;219:22581",
+      "screen": "273:31225",
+      "name": "Baúl organizador Wenco 100 L",
+      "sku": "110256773",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+      "nodeId": "I273:31743;219:22581",
+      "screen": "273:31225",
+      "name": "Silla Windsor de madera",
+      "sku": "152521847",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+      "nodeId": "I273:31744;219:22581",
+      "screen": "273:31225",
+      "name": "Set de 2 maceteros Himba",
+      "sku": "110385417",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+      "nodeId": "I273:31747;219:22581",
+      "screen": "273:31225",
+      "name": "Taladro percutor Bosch 18 V",
+      "sku": "117733600",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+      "nodeId": "I273:31748;219:22581",
+      "screen": "273:31225",
+      "name": "Kit de herramientas Bauker 39 piezas",
+      "sku": "131706406",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+      "nodeId": "I291:3330;219:22581",
+      "screen": "291:3206",
+      "name": "Silla Windsor de madera",
+      "sku": "152521847",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+      "nodeId": "I291:3331;219:22581",
+      "screen": "291:3206",
+      "name": "Mesa lateral Bruges blanca",
+      "sku": "151522269",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+      "nodeId": "I291:3339;219:22581",
+      "screen": "291:3206",
+      "name": "Lámpara de mesa Ankara 40 cm",
+      "sku": "110108917",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+      "nodeId": "I291:3342;219:22581",
+      "screen": "291:3206",
+      "name": "Mesa auxiliar Rio natural y negro",
+      "sku": "146582011",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835",
+      "nodeId": "I636:2811;219:22581",
+      "screen": "291:3206",
+      "name": "Lámpara Touch Harlow 38 cm",
+      "sku": "110132226",
+      "width": 171,
+      "height": 128
+    },
+    {
+      "hash": "d1717fd98b348ccd83e025cbd3203192a1f29878",
+      "nodeId": "648:1309",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "3f40ab53cfaffa922d2d4aa24df979a81278fa04",
+      "nodeId": "I648:1318;394:1113",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "08bec6b4d45768a6bbe71d0d123ec133624b5136",
+      "nodeId": "648:1321",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "85c95e46216914341c8e2414331499c8c474084e",
+      "nodeId": "648:1330",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "671dbbbbabd57a9580c9a197a34ab8cc5f1d14f4",
+      "nodeId": "648:1339",
+      "screen": "223:120",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "I648:1354;155:16585",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+      "nodeId": "I648:1355;155:16585",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+      "nodeId": "I648:1356;155:16585",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I648:1357;155:16585",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "I648:1362;155:16577",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 52,
+      "height": 52
+    },
+    {
+      "hash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0",
+      "nodeId": "I648:1378;219:22581",
+      "screen": "223:120",
+      "name": "Silla Windsor de madera",
+      "width": 171,
+      "height": 128,
+      "sku": "152521847"
+    },
+    {
+      "hash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763",
+      "nodeId": "I648:1379;219:22581",
+      "screen": "223:120",
+      "name": "Mesa lateral Bruges blanca",
+      "width": 171,
+      "height": 128,
+      "sku": "151522269"
+    },
+    {
+      "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+      "nodeId": "I648:1390;155:16561",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "a9f61e8709b9a1ee0dc6a982f0f3bdb0f3f0d286",
+      "nodeId": "I648:1391;219:22581",
+      "screen": "223:120",
+      "name": "Lámpara de mesa Ankara 40 cm",
+      "width": 171,
+      "height": 128,
+      "sku": "110108917"
+    },
+    {
+      "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+      "nodeId": "I648:1392;155:16561",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "e9437cf6498c56b977ebea820aa2f15725484eff",
+      "nodeId": "I648:1394;219:22581",
+      "screen": "223:120",
+      "name": "Mesa auxiliar Rio natural y negro",
+      "width": 171,
+      "height": 128,
+      "sku": "146582011"
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I648:1395;155:16561",
+      "screen": "223:120",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+      "nodeId": "I648:1396;155:16568",
+      "screen": "223:120",
+      "name": "Photo/tools",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "a177a59ce6406cbc9040eb8e293d8276e8cf9835",
+      "nodeId": "I653:2812;219:22581",
+      "screen": "223:120",
+      "name": "Lámpara Touch Harlow 38 cm",
+      "width": 171,
+      "height": 128,
+      "sku": "110132226"
+    },
+    {
+      "hash": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b",
+      "nodeId": "I648:1398;566:1193",
+      "screen": "223:120",
+      "name": "Tienda exterior isométrica · Ilustración para card horizontal",
+      "width": 112,
+      "height": 88
+    },
+    {
+      "hash": "3f40ab53cfaffa922d2d4aa24df979a81278fa04",
+      "nodeId": "648:2233",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "d1717fd98b348ccd83e025cbd3203192a1f29878",
+      "nodeId": "I648:2242;394:1113",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "6f9bdfe6d9ce6b58891a218406895aeda918de63",
+      "nodeId": "648:2245",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "82f8479ab5bb7f8f0d126f4de3ac2aaa979da6e0",
+      "nodeId": "648:2254",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "5629c61cb01f46e9921d2da8d9ee90b7ad6ca59f",
+      "nodeId": "648:2263",
+      "screen": "223:735",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I648:2278;155:16585",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "784d9c9c8ea4903623ab07ee9731d58b29705dff",
+      "nodeId": "I648:2279;155:16585",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "I648:2280;155:16585",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "75dfcc3e0ceab6b62c432785efc078faaa06d97a",
+      "nodeId": "I648:2281;155:16585",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I648:2286;155:16577",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 52,
+      "height": 52
+    },
+    {
+      "hash": "32d3a9c84c68ecf736963a8fb827add04b098f53",
+      "nodeId": "I648:2302;219:22581",
+      "screen": "223:735",
+      "name": "Caja organizadora Wenco 45 L",
+      "width": 171,
+      "height": 128,
+      "sku": "110226030"
+    },
+    {
+      "hash": "0fa0a14c4fa2722971d05385ee3e3eb162b67fc2",
+      "nodeId": "I648:2303;219:22581",
+      "screen": "223:735",
+      "name": "Baúl organizador Wenco 100 L",
+      "width": 171,
+      "height": 128,
+      "sku": "110256773"
+    },
+    {
+      "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+      "nodeId": "I648:2314;155:16561",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "7c0189794e5c8f6f2f1b16815b83715802a923e0",
+      "nodeId": "I648:2315;219:22581",
+      "screen": "223:735",
+      "name": "Cajonera organizadora 11 L",
+      "width": 171,
+      "height": 128,
+      "sku": "110602382"
+    },
+    {
+      "hash": "04c22fe734ac814d5a95171637466700ef175a97",
+      "nodeId": "I648:2316;155:16561",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "3c7554fb9f79794944154c3f7ad633b7b03132a5",
+      "nodeId": "I648:2318;219:22581",
+      "screen": "223:735",
+      "name": "Set de 2 maceteros Himba",
+      "width": 171,
+      "height": 128,
+      "sku": "110385417"
+    },
+    {
+      "hash": "784d9c9c8ea4903623ab07ee9731d58b29705dff",
+      "nodeId": "I648:2319;155:16561",
+      "screen": "223:735",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+      "nodeId": "I648:2320;155:16568",
+      "screen": "223:735",
+      "name": "Photo/tools",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "ba1aaa85ad34363173989c5e055f3d04562adf98",
+      "nodeId": "I653:2834;219:22581",
+      "screen": "223:735",
+      "name": "Canasto de mimbre 34 × 34 cm",
+      "width": 171,
+      "height": 128,
+      "sku": "148172827"
+    },
+    {
+      "hash": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b",
+      "nodeId": "I648:2322;566:1193",
+      "screen": "223:735",
+      "name": "Tienda exterior isométrica · Ilustración para card horizontal",
+      "width": 112,
+      "height": 88
+    },
+    {
+      "hash": "7a84ea2d0df007c47df778b3e497ba28c2b61a5c",
+      "nodeId": "648:3157",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "3f40ab53cfaffa922d2d4aa24df979a81278fa04",
+      "nodeId": "I648:3166;394:1113",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 386,
+      "height": 164
+    },
+    {
+      "hash": "821b37bf5afa0db964baca358c56cfce18609c2f",
+      "nodeId": "648:3169",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "c5713c66d58aa559d307b3cb1c8c4806644234c2",
+      "nodeId": "648:3178",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "32027020d0579cfbbe927eee3fa72a794efc48e0",
+      "nodeId": "648:3187",
+      "screen": "223:1277",
+      "name": "Foto de fondo",
+      "width": 172,
+      "height": 132
+    },
+    {
+      "hash": "3c15c7e195d99f4945b413aaf53db67d4c674d44",
+      "nodeId": "I648:3202;155:16585",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "977d1869f534b97f92de1bb09b78570de86dae28",
+      "nodeId": "I648:3203;155:16585",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+      "nodeId": "I648:3204;155:16585",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "I648:3205;155:16585",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 90,
+      "height": 80
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "I648:3210;155:16577",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 52,
+      "height": 52
+    },
+    {
+      "hash": "bf98bde761807633de9fc6eed160c364e51921d5",
+      "nodeId": "I648:3226;219:22581",
+      "screen": "223:1277",
+      "name": "Taladro percutor Bosch 18 V",
+      "width": 171,
+      "height": 128,
+      "sku": "117733600"
+    },
+    {
+      "hash": "230b862992cc09fa08ad992eb611cd0994dc6d71",
+      "nodeId": "I648:3227;219:22581",
+      "screen": "223:1277",
+      "name": "Kit de herramientas Bauker 39 piezas",
+      "width": 171,
+      "height": 128,
+      "sku": "131706406"
+    },
+    {
+      "hash": "b5461ec8e171eec35b6c3f652039fdf33e332e8b",
+      "nodeId": "I648:3238;155:16561",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "cdb6e9ec6d71b1345379887d75d01ae43051a9da",
+      "nodeId": "I648:3239;219:22581",
+      "screen": "223:1277",
+      "name": "Cortadora de revestimientos 60 cm",
+      "width": 171,
+      "height": 128,
+      "sku": "141031537"
+    },
+    {
+      "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+      "nodeId": "I648:3240;155:16561",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "12b5fea579f60124a25a1fa8016d790036b368a4",
+      "nodeId": "I648:3242;219:22581",
+      "screen": "223:1277",
+      "name": "Cuñas niveladoras 100 unidades",
+      "width": 171,
+      "height": 128,
+      "sku": "141032003"
+    },
+    {
+      "hash": "d7f9aa58a4aad1636ae460e1cb1671cc12cb8df7",
+      "nodeId": "I648:3243;155:16561",
+      "screen": "223:1277",
+      "name": "Photo",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "acbbb5be228fb24f80575c911f811019289cfbf0",
+      "nodeId": "I648:3244;155:16568",
+      "screen": "223:1277",
+      "name": "Photo/tools",
+      "width": 187,
+      "height": 168
+    },
+    {
+      "hash": "ecd8a950e4750dd43b672c6896db5e8511972a6c",
+      "nodeId": "I653:2856;219:22581",
+      "screen": "223:1277",
+      "name": "Set de herramientas Bauker 250 piezas",
+      "width": 171,
+      "height": 128,
+      "sku": "130607595"
+    },
+    {
+      "hash": "dc59945cb32f4f3095a2651f7d81ccdc024e2c0b",
+      "nodeId": "I648:3246;566:1193",
+      "screen": "223:1277",
+      "name": "Tienda exterior isométrica · Ilustración para card horizontal",
+      "width": 112,
+      "height": 88
+    }
+  ],
+  "notes": "Recursos individuales locales del diseño. Las capturas completas de references son evidencia para exposición y QA; no son la interfaz clicable. El inventario conserva recursos de versiones anteriores. La lectura actual de Modo Tienda y sus slots está en source/figma-store-current-2026-11-28.json.",
+  "vectors": [
+    {
+      "file": "assets/logo.svg",
+      "nodeId": "223:11",
+      "role": "Marca original"
+    },
+    {
+      "file": "assets/status-levels.svg",
+      "nodeId": "I226:4816;5465:16811",
+      "role": "Indicadores de estado"
+    },
+    {
+      "file": "assets/scanner-guides.svg",
+      "nodeId": "319:4104",
+      "role": "Guías de escaneo originales"
+    },
+    {
+      "file": "assets/store-map.svg",
+      "nodeId": "319:3992",
+      "role": "Plano vectorial original con ruta y rótulos"
+    },
+    {
+      "file": "assets/store-payment-icon.svg",
+      "nodeId": "224:23585",
+      "role": "Icono original de Códigos de pago en Más"
+    },
+    {
+      "file": "assets/store-product/location.svg",
+      "nodeId": "319:4185",
+      "screen": "319:4146",
+      "role": "Ubicación en tienda",
+      "width": 20,
+      "height": 20,
+      "verifiedDate": "2026-11-30"
+    },
+    {
+      "file": "assets/store-product/plus.svg",
+      "nodeId": "I319:4194;219:22575",
+      "screen": "319:4146",
+      "role": "Agregar al carro",
+      "width": 18,
+      "height": 18,
+      "verifiedDate": "2026-11-30"
+    },
+    {
+      "file": "assets/store-product/heart.svg",
+      "nodeId": "I319:4199;219:22575",
+      "screen": "319:4146",
+      "role": "Guardar en favoritos",
+      "width": 18,
+      "height": 18,
+      "verifiedDate": "2026-11-30"
+    },
+    {
+      "file": "assets/store-product/payment-code.svg",
+      "nodeId": "I319:4194;219:22575",
+      "mainComponent": "224:23585",
+      "role": "Escáner blanco del CTA Agregar a códigos de pago",
+      "width": 18,
+      "height": 18,
+      "verifiedDate": "2026-11-30"
+    }
+  ],
+  "currentMap": {
+    "file": "assets/store-map-current.png",
+    "nodeId": "319:3992",
+    "width": 354,
+    "height": 354,
+    "role": "Exportación íntegra del plano arquitectónico vigente; ubicación ilustrativa.",
+    "verifiedDate": "2026-11-30",
+    "source": "source/figma-store-current-2026-11-30.json"
+  },
+  "fonts": [
+    {
+      "file": "assets/fonts/Lato-Light.ttf",
+      "weight": 300,
+      "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-Light.ttf"
+    },
+    {
+      "file": "assets/fonts/Lato-SemiBold.ttf",
+      "weight": 600,
+      "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-SemiBold.ttf"
+    }
+  ],
+  "currentStore": {
+    "date": "2026-11-30",
+    "page": "12:874",
+    "screens": [
+      "291:3177",
+      "291:3206",
+      "319:3919",
+      "427:5864",
+      "319:4146",
+      "583:11939"
+    ],
+    "header": "552:2099",
+    "menu": "583:11939",
+    "source": "source/figma-store-current-2026-11-30.json",
+    "figmaEdited": false
+  },
+  "catalogProducts": {
+    "date": "2026-11-30",
+    "source": "source/catalog-products-2026-11-30.json",
+    "count": 15,
+    "path": "assets/products/",
+    "note": "Fotos oficiales y precios públicos de internet sin CMR; no evidencia de funciones de la app."
+  },
+  "personalizedAds": {
+    "date": "2026-11-30",
+    "source": "source/feed-media-2026-11-30.json",
+    "clips": 6,
+    "posters": "Fotogramas locales del mismo clip",
+    "license": "https://www.pexels.com/license/"
+  },
+  "paymentCodeCTA": {
+    "date": "2026-11-30",
+    "screens": [
+      "319:4146",
+      "552:2258"
+    ],
+    "label": "Agregar a códigos de pago",
+    "source": "source/figma-payment-code-cta-2026-11-30.json",
+    "reference": "assets/references/319-4146.png"
+  },
+  "decorationVisitedProducts": {
+    "date": "2026-11-30",
+    "screen": "223:120",
+    "reference": "assets/references/223-120.png",
+    "referenceSize": [
+      402,
+      2151
+    ],
+    "products": [
+      {
+        "sku": "152521847",
+        "name": "Silla Windsor de madera",
+        "price": 39990,
+        "discount": "33% OFF",
+        "photo": "assets/products/152521847.jpg",
+        "imageHash": "d650bdc7b38d96e7e51e0a4f3fbc244bcddeddf0"
+      },
+      {
+        "sku": "151522269",
+        "name": "Mesa lateral Bruges blanca",
+        "price": 9990,
+        "discount": "23% OFF",
+        "photo": "assets/products/151522269.jpg",
+        "imageHash": "b6d7e40e3665b7d5b641f724f39bd58a2d876763"
+      }
+    ],
+    "verification": "source/figma-decoration-products-2026-11-30.json"
+  },
+  "homesCardsHomologation": {
+    "date": "2026-11-30",
+    "version": 33,
+    "page": "12:874",
+    "screens": [
+      {
+        "screen": "223:120",
+        "count": 5,
+        "skus": [
+          "152521847",
+          "151522269",
+          "110108917",
+          "146582011",
+          "110132226"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      },
+      {
+        "screen": "223:735",
+        "count": 5,
+        "skus": [
+          "110226030",
+          "110256773",
+          "110602382",
+          "110385417",
+          "148172827"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      },
+      {
+        "screen": "223:1277",
+        "count": 5,
+        "skus": [
+          "117733600",
+          "131706406",
+          "141031537",
+          "141032003",
+          "130607595"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      },
+      {
+        "screen": "223:1819",
+        "count": 6,
+        "skus": [
+          "110226030",
+          "110256773",
+          "152521847",
+          "110385417",
+          "117733600",
+          "131706406"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      },
+      {
+        "screen": "235:2564",
+        "count": 6,
+        "skus": [
+          "110226030",
+          "110256773",
+          "152521847",
+          "110385417",
+          "117733600",
+          "131706406"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      },
+      {
+        "screen": "273:31225",
+        "count": 6,
+        "skus": [
+          "110226030",
+          "110256773",
+          "152521847",
+          "110385417",
+          "117733600",
+          "131706406"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      },
+      {
+        "screen": "291:3206",
+        "count": 5,
+        "skus": [
+          "152521847",
+          "151522269",
+          "110108917",
+          "146582011",
+          "110132226"
+        ],
+        "duplicates": 0,
+        "nativeInstances": true,
+        "font": "Lato"
+      }
+    ],
+    "cardCount": 38,
+    "distinctBaseProfileSkus": 15,
+    "source": "prototype.js y catálogo documentado el 30/11; sin nueva validación de precios o stock",
+    "imageConversion": {
+      "sku": "141032003",
+      "originalFile": "assets/products/141032003.jpg",
+      "originalFormat": "WEBP",
+      "figmaFile": "assets/products/141032003-figma.png",
+      "imageHash": "12b5fea579f60124a25a1fa8016d790036b368a4",
+      "pixelsUnchanged": true
+    },
+    "localHomeContainers": {
+      "223:120": "648:1303",
+      "223:735": "648:2227",
+      "223:1277": "648:3151"
+    },
+    "note": "Cards como instancias de 219:22579. Punteros de todas las imágenes de los tres Homes actualizados desde la página viva; Black Friday comparte catálogo entre estilos y Modo Tienda comparte el de Camila."
+  }
+}
